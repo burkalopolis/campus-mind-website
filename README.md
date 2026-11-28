@@ -103,13 +103,14 @@ Grigora page created through the connection (page id c0458341-9351-4b0e-8d49-863
 ### Other pages
 
 - Blog: `sections/blog/archive.standalone.html` (archive by month).
+- Blog post template: `sections/blog/post-cta.html` (id cm-blog-cta, cream). Replaces the old student waitlist form at the end of every post: Join the pilot (faculty) and Check in now (anonymous, students).
 - Students: `sections/students/checkin-iframe.standalone.html` (check-in embed; a resize-to-fit script is a possible upgrade).
 
 ## Later
 
 - **Text widths:** headings run wider than the text under them (e.g. Students check-in, Faculty Development sections). Pick one rule for heading and subtext width and apply it across pages.
 - **Home syllabus form (native):** the "I'm also interested in the pilot" checkbox sits far right of the email field; move it under the field in Grigora.
-- **Search descriptions** via the Grigora connection: Students ("nothing saved" is outdated) and About (copy ready in the About Page doc).
+- **Search descriptions** via the Grigora connection: Students ("nothing saved" is outdated). About updated Nov 28.
 - **Statuses to confirm:** weekly check-in ("Coming next"); class trends and end-of-term summary ("Coming during the pilot").
 - Media page (new), redirects for old pages (/demo, /framework, /institution, /aboutold), Resend automation for the syllabus statement, hosting `cm-web.css` on campusmind.io.
 
