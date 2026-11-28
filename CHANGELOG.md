@@ -28,3 +28,4 @@
 - Blog post template call to action (styles v1.16): two cards, Join the pilot for faculty and Check in now (anonymous) for students, replacing the student waitlist form.
 - About search title and description updated through the Grigora connection: "About Campus Mind | Our story, founder and advisors"; description mentions the class check-in pilot.
 - Blog post call to action revised: "Where would you like to start for your college campus?", "For faculty or staff", "For students or peers", whole-person wellbeing wording, warm background #E8B484 (styles v1.17).
+- Blog call to action: student card now says results are matched to campus resources.
