@@ -103,7 +103,7 @@ Grigora page created through the connection (page id c0458341-9351-4b0e-8d49-863
 ### Other pages
 
 - Blog: `sections/blog/archive.standalone.html` (archive by month).
-- Blog post template: `sections/blog/post-cta.html` (id cm-blog-cta, cream). Replaces the old student waitlist form at the end of every post: Join the pilot (faculty) and Check in now (anonymous, students).
+- Blog post template: `sections/blog/post-cta.html` (id cm-blog-cta, warm #E8B484). Replaces the old student waitlist form at the end of every post: Join the pilot (faculty) and Check in now (anonymous, students).
 - Students: `sections/students/checkin-iframe.standalone.html` (check-in embed; a resize-to-fit script is a possible upgrade).
 
 ## Later
