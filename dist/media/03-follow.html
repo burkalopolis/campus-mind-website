@@ -243,8 +243,8 @@
         <h2 id="cm-media-follow-title" style="margin:0">From our Instagram</h2>
       </div>
       <div class="ig-nav" aria-hidden="false">
-        <button type="button" data-dir="-1" aria-label="Previous posts">‹</button>
-        <button type="button" data-dir="1" aria-label="Next posts">›</button>
+        <button type="button" data-dir="-1" aria-label="Previous posts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" data-dir="1" aria-label="Next posts"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
     </div>
     <!-- To add or change a post: copy one <li class="ig-card"> block. Set the post link (href),
@@ -298,10 +298,15 @@
 (function(){
   var s=document.getElementById('cm-media-03-follow'); if(!s) return;
   var track=s.querySelector('.ig-track');
+  /* Arrows loop: past the last post goes back to the first, and before the first goes to the last. */
   s.querySelectorAll('.ig-nav button').forEach(function(b){
     b.addEventListener('click',function(){
+      var dir=Number(b.getAttribute('data-dir'));
       var card=track.querySelector('.ig-card'); var step=card?card.getBoundingClientRect().width+24:300;
-      track.scrollBy({left:step*Number(b.getAttribute('data-dir')),behavior:'smooth'});
+      var max=track.scrollWidth-track.clientWidth;
+      if(dir>0 && track.scrollLeft>=max-4){track.scrollTo({left:0,behavior:'smooth'});return;}
+      if(dir<0 && track.scrollLeft<=4){track.scrollTo({left:max,behavior:'smooth'});return;}
+      track.scrollBy({left:step*dir,behavior:'smooth'});
     });
   });
 })();

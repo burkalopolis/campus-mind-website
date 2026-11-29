@@ -55,3 +55,4 @@
 - Media carousel: six reel links (tracking parameters removed) and captions added; images still to come.
 - Media carousel complete: six reel covers in `assets/instagram/` (WebP, served by jsDelivr from this repo), alt text, tall 9:16 cards (styles v1.29).
 - Media page live (checked: five sections, six Instagram cards, footer link to /media/).
+- Media fixes: news filters now hide cards on screen (card display style was overriding hidden; styles v1.30); carousel arrows larger with chevron icons and Grigora button styles overridden; arrows loop end to start; scrollbar hidden.
