@@ -1,11 +1,14 @@
 // Campus Mind · syllabus-signup
-// Receives the syllabus statement form on campusmind.org (Home page), saves the sign-up
-// and alerts the admin. Step 2 (later): email the statement PDF to the person.
+// Receives the syllabus statement form on campusmind.org (Home page), saves the sign-up,
+// emails the person the statement PDF and QR code, and alerts the admin.
 // Deployed with "Verify JWT" OFF (the form is public). Uses the existing RESEND_API_KEY secret.
 import { createClient } from "npm:@supabase/supabase-js@2.45.4";
 
 const FROM = "Campus Mind <hello@campusmind.io>";
 const ADMIN = Deno.env.get("ADMIN_EMAIL") ?? "stephen@campusmind.io";
+const INFO = Deno.env.get("INFO_EMAIL") ?? "info@campusmind.io";
+const FILES = "https://raw.githubusercontent.com/burkalopolis/campus-mind-website/main/assets/syllabus/";
+const SLIDE = "https://docs.google.com/presentation/d/1GU1O70MV9-uBWAPukzNpQlN3OM7M7nfuwiC9q-Rq8OQ/edit?usp=sharing";
 const ALLOWED = [/^https:\/\/(www\.)?campusmind\.org$/, /^https:\/\/[a-z0-9.-]+\.grigora\.(co|app)$/];
 
 function cors(origin: string) {
@@ -37,6 +40,33 @@ async function sendEmail(msg: Record<string, unknown>) {
     body: JSON.stringify({ from: FROM, ...msg }),
   });
   if (!r.ok) console.error("Resend error", r.status, await r.text());
+  return r.ok;
+}
+
+const P = (s: string) => `<p style="margin:0 0 16px">${s}</p>`;
+const A = (href: string, text: string) => `<a href="${href}" style="color:#4A6FA5;font-weight:700">${text}</a>`;
+
+function statementEmail(firstName: string, pilot: boolean) {
+  const pilotPara = pilot
+    ? `Thanks for your interest in the pilot. It's live now and free: ${A("https://campusmind.io/joinpilot", "join here")} to get a class code. In a 5-minute class activity, students check in privately, and once 5 have checked in, the class sees anonymous totals with discussion topics.`
+    : `Want to go a step further? Our class check-in pilot is live and free. Lead a 5-minute class activity and see anonymous totals with discussion topics. ${A("https://campusmind.io/joinpilot", "Join anytime")}.`;
+  return `<div style="background:#F7F4EE;padding:32px 16px;font-family:Arial,sans-serif;color:#2E3060">
+  <div style="max-width:560px;margin:0 auto;background:#fff;border-radius:16px;padding:32px;font-size:16px;line-height:1.6">
+  <div style="font-weight:800;font-size:18px;margin-bottom:20px"><span style="color:#4A6FA5">Campus</span> <span style="color:#D4A030">Mind</span></div>
+  ${P(`Hi${firstName ? " " + esc(firstName) : ""},`)}
+  ${P("Thanks for requesting the Campus Mind syllabus statement. It's attached as a PDF, with a QR code image for your slides.")}
+  ${P("Three quick steps:")}
+  <ol style="margin:0 0 16px;padding-left:22px">
+    <li style="margin:0 0 8px"><b>Paste the statement into your syllabus</b>, next to your campus's required statements. It works as written.</li>
+    <li style="margin:0 0 8px"><b>Add the QR code to your first-day slides.</b> Use the ${A(SLIDE, "ready-made slide")}, or drop the QR image into your own.</li>
+    <li style="margin:0"><b>Mention it on the first day.</b> A short script is inside.</li>
+  </ol>
+  ${P(`The QR code takes students to ${A("https://campusmind.io", "campusmind.io")} for a quick and private whole-person check-in on their own time, with results matched to campus resources. No class time needed. Try it yourself; it takes about two minutes.`)}
+  ${P(pilotPara)}
+  ${P("Questions or feedback? Just reply. I read every message.")}
+  <p style="margin:0">Stephen Burke<br>Founder and CEO, Campus Mind<br>${A("https://www.campusmind.org", "campusmind.org")}</p>
+  <p style="margin:28px 0 0;padding-top:16px;border-top:1px solid #DCE3EC;color:#5B5E7A;font-size:12px;line-height:1.5">You're receiving this because you requested the syllabus statement at campusmind.org. To stop hearing from us, reply "unsubscribe."<br>Campus Mind Inc. · 2108 N St, Ste N, Sacramento, CA 95816 · ${A("https://www.campusmind.org/privacy/", "Privacy")}</p>
+  </div></div>`;
 }
 
 Deno.serve(async (req) => {
@@ -50,6 +80,7 @@ Deno.serve(async (req) => {
   if (b.website) return reply({ ok: true }, 200, origin); // hidden spam-trap field was filled in
 
   const email = clean(b.email, 254).toLowerCase();
+  const firstName = clean(b.first_name, 100);
   const pilot = b.pilot === true;
   if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
     return reply({ error: "Please enter a valid email address." }, 400, origin);
@@ -68,22 +99,35 @@ Deno.serve(async (req) => {
   if ((dup ?? 0) > 0) return reply({ ok: true }, 200, origin);
 
   const str = (k: string) => (typeof b[k] === "string" ? clean(b[k], 300) || null : null);
-  const { error } = await db.from("syllabus_signups").insert({
-    email, pilot_interest: pilot,
+  const { data: row, error } = await db.from("syllabus_signups").insert({
+    email, first_name: firstName || null, pilot_interest: pilot,
     utm_source: str("utm_source"), utm_medium: str("utm_medium"), utm_campaign: str("utm_campaign"),
     utm_content: str("utm_content"), referrer: str("referrer"), landing_path: str("landing_path"),
-  });
+  }).select("id").single();
   if (error) {
     console.error(error);
     return reply({ error: "Something went wrong. Please try again." }, 500, origin);
   }
 
+  const sent = await sendEmail({
+    to: [email],
+    reply_to: INFO,
+    subject: "Your Campus Mind syllabus statement",
+    html: statementEmail(firstName, pilot),
+    attachments: [
+      { path: FILES + "Campus-Mind-Syllabus-Statement.pdf", filename: "Campus-Mind-Syllabus-Statement.pdf" },
+      { path: FILES + "campus-mind-checkin-qr.png", filename: "Campus-Mind-check-in-QR.png" },
+    ],
+  });
+  if (sent && row) await db.from("syllabus_signups").update({ statement_sent_at: new Date().toISOString() }).eq("id", row.id);
+
   await sendEmail({
     to: [ADMIN],
-    subject: `New syllabus statement sign-up${pilot ? " (pilot interest)" : ""}: ${email}`,
-    html: layout(`<p style="margin:0 0 16px"><b>${esc(email)}</b> asked for the syllabus statement on campusmind.org.</p>
+    reply_to: email,
+    subject: `New syllabus statement sign-up${pilot ? " (pilot interest)" : ""}: ${firstName ? firstName + ", " : ""}${email}`,
+    html: layout(`<p style="margin:0 0 16px"><b>${esc(firstName || "Someone")}</b> (${esc(email)}) asked for the syllabus statement on campusmind.org.</p>
       <p style="margin:0 0 16px">Interested in the pilot: <b>${pilot ? "Yes" : "No"}</b></p>
-      <p style="margin:0;color:#5B5E7A;font-size:14px">Send the statement by reply for now. Automatic sending is step 2.</p>`),
+      <p style="margin:0;color:#5B5E7A;font-size:14px">${sent ? "The statement was emailed automatically." : "The automatic email failed. Please send the statement by reply."}</p>`),
   });
 
   return reply({ ok: true }, 200, origin);
