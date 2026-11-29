@@ -231,22 +231,72 @@
 </style>
 <section class="cmw bg-mist" id="cm-media-03-follow" aria-labelledby="cm-media-follow-title">
   <div class="wrap">
-    <p class="eyebrow">Follow along</p>
-    <h2 id="cm-media-follow-title">See what we're sharing.</h2>
-    <ul class="cards two">
-      <li class="card">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span>
-        <h3>LinkedIn</h3>
-        <p>Company news, program updates and new articles for faculty and campus leaders.</p>
-        <div class="actions" style="margin-bottom:0"><a class="btn btn-secondary" href="https://www.linkedin.com/company/campus-mind/" target="_blank" rel="noopener">Follow Campus Mind</a></div>
+    <div class="ig-head">
+      <div>
+        <p class="eyebrow">Follow along</p>
+        <h2 id="cm-media-follow-title" style="margin:0">From our Instagram</h2>
+      </div>
+      <div class="ig-nav" aria-hidden="false">
+        <button type="button" data-dir="-1" aria-label="Previous posts">‹</button>
+        <button type="button" data-dir="1" aria-label="Next posts">›</button>
+      </div>
+    </div>
+    <!-- To add or change a post: copy one <li class="ig-card"> block. Set the post link (href),
+         the image (src, uploaded to Grigora Files), a short description of the image (alt)
+         and the first line of the caption. Newest first. -->
+    <ul class="ig-track" aria-label="Recent Instagram posts">
+      <li class="ig-card">
+        <a href="POST_URL_1" target="_blank" rel="noopener">
+          <img src="IMAGE_URL_1" alt="ALT_TEXT_1" loading="lazy">
+          <div class="ig-body"><div class="ig-cap">CAPTION_1</div><span class="ig-go">View on Instagram →</span></div>
+        </a>
       </li>
-      <li class="card">
-        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span>
-        <h3>Instagram</h3>
-        <p>@campus_mind: whole-person wellbeing tips for students and a look behind the scenes.</p>
-        <div class="actions" style="margin-bottom:0"><a class="btn btn-secondary" href="https://www.instagram.com/campus_mind/" target="_blank" rel="noopener">Follow @campus_mind</a></div>
+      <li class="ig-card">
+        <a href="POST_URL_2" target="_blank" rel="noopener">
+          <img src="IMAGE_URL_2" alt="ALT_TEXT_2" loading="lazy">
+          <div class="ig-body"><div class="ig-cap">CAPTION_2</div><span class="ig-go">View on Instagram →</span></div>
+        </a>
+      </li>
+      <li class="ig-card">
+        <a href="POST_URL_3" target="_blank" rel="noopener">
+          <img src="IMAGE_URL_3" alt="ALT_TEXT_3" loading="lazy">
+          <div class="ig-body"><div class="ig-cap">CAPTION_3</div><span class="ig-go">View on Instagram →</span></div>
+        </a>
+      </li>
+      <li class="ig-card">
+        <a href="POST_URL_4" target="_blank" rel="noopener">
+          <img src="IMAGE_URL_4" alt="ALT_TEXT_4" loading="lazy">
+          <div class="ig-body"><div class="ig-cap">CAPTION_4</div><span class="ig-go">View on Instagram →</span></div>
+        </a>
+      </li>
+      <li class="ig-card">
+        <a href="POST_URL_5" target="_blank" rel="noopener">
+          <img src="IMAGE_URL_5" alt="ALT_TEXT_5" loading="lazy">
+          <div class="ig-body"><div class="ig-cap">CAPTION_5</div><span class="ig-go">View on Instagram →</span></div>
+        </a>
+      </li>
+      <li class="ig-card">
+        <a href="POST_URL_6" target="_blank" rel="noopener">
+          <img src="IMAGE_URL_6" alt="ALT_TEXT_6" loading="lazy">
+          <div class="ig-body"><div class="ig-cap">CAPTION_6</div><span class="ig-go">View on Instagram →</span></div>
+        </a>
       </li>
     </ul>
-    <div class="muted" style="margin-top:24px">We link to our profiles instead of embedding feeds, so this site stays free of social media trackers.</div>
+    <div class="actions" style="margin-bottom:0">
+      <a class="btn btn-secondary" href="https://www.instagram.com/campus_mind/" target="_blank" rel="noopener">Follow @campus_mind</a>
+      <a class="link" href="https://www.linkedin.com/company/campus-mind/" target="_blank" rel="noopener">Follow us on LinkedIn →</a>
+    </div>
   </div>
 </section>
+<script>
+(function(){
+  var s=document.getElementById('cm-media-03-follow'); if(!s) return;
+  var track=s.querySelector('.ig-track');
+  s.querySelectorAll('.ig-nav button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var card=track.querySelector('.ig-card'); var step=card?card.getBoundingClientRect().width+24:300;
+      track.scrollBy({left:step*Number(b.getAttribute('data-dir')),behavior:'smooth'});
+    });
+  });
+})();
+</script>
