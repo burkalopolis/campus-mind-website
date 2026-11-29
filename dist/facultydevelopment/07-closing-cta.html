@@ -234,6 +234,48 @@
 .cmw .ig-nav button:hover{background:var(--blue) !important;color:#fff !important}
 .cmw .ig-nav button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
 .cmw .ig-track{scrollbar-width:none}.cmw .ig-track::-webkit-scrollbar{display:none}
+.cmw .mindmap{margin:40px 0 0}.cmw .mindmap svg{display:block;width:100%;height:auto}.cmw .mindmap .mm-small,.cmw .mindmap .mm-list{display:none}
+.cmw .mindmap .caption{margin:12px 0 0;text-align:center;font-size:14px;color:var(--ink)}
+.cmw .mm-list{list-style:none;padding:0;margin:24px 0 0;grid-template-columns:1fr 1fr;gap:10px}
+.cmw .mm-list li{display:flex;align-items:center;gap:8px;padding:10px 12px;border:1.5px solid var(--blue);border-radius:999px;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:14px;font-weight:700;line-height:1.25}
+.cmw .mm-list li i{flex:0 0 10px;width:10px;height:10px;border-radius:999px}
+.cmw .mm-list li.wide{grid-column:1/-1;justify-content:center}
+@media (max-width:700px){.cmw .mindmap .mm-full{display:none}.cmw .mindmap .mm-small{display:block;max-width:300px;margin:0 auto}.cmw .mindmap .mm-list{display:grid}}
+.cmw .view{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:40px;align-items:center;margin-top:32px}
+.cmw .view h3{margin:0 0 10px;font-size:22px}.cmw .view ul{margin:0 0 16px;padding-left:20px}.cmw .view li{margin:0 0 8px;font-size:16px}
+.cmw .view .pill{margin:0 0 12px;background:var(--white)}
+.cmw .frame{background:var(--white);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 32px rgba(46,48,96,.10)}
+.cmw .frame .bar{display:flex;gap:6px;padding:10px 14px;background:var(--cream);border-bottom:1px solid var(--line)}.cmw .frame .bar i{width:9px;height:9px;border-radius:9px;background:var(--line)}
+.cmw .frame img{display:block;width:100%;height:auto}
+.cmw .frame.phone-frame{max-width:300px;margin:0 auto;border-radius:28px;border:8px solid var(--night)}
+@media (max-width:900px){.cmw .view{grid-template-columns:1fr;gap:28px}}
+.cmw .compare{width:100%;border-collapse:separate;border-spacing:0;margin:32px 0 0;font-size:16px;line-height:1.5}
+.cmw .compare th,.cmw .compare td{padding:16px 18px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmw .compare thead th{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:14px;font-weight:800;color:var(--ink);border-bottom:2px solid var(--line)}
+.cmw .compare thead th.cm{color:var(--blue)}
+.cmw .compare tbody th{width:22%;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-weight:800;color:var(--night)}
+.cmw .compare td.cm{background:var(--mist);font-weight:600}
+.cmw .compare tbody tr:first-child td.cm{border-top-left-radius:12px;border-top-right-radius:12px}
+@media (max-width:700px){.cmw .compare thead{display:none}.cmw .compare,.cmw .compare tbody,.cmw .compare tr,.cmw .compare th,.cmw .compare td{display:block;width:100%}
+.cmw .compare tr{border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:0 0 16px}.cmw .compare tbody th{width:100%;background:var(--cream)}
+.cmw .compare td::before{content:attr(data-label);display:block;font-size:13px;font-weight:800;color:var(--ink);margin-bottom:4px}.cmw .compare td.cm::before{color:var(--blue)}
+.cmw .compare tbody tr:first-child td.cm{border-radius:0}.cmw .compare tr>*:last-child{border-bottom:0}}
+.cmw .faq{max-width:820px;margin:32px 0 0}
+.cmw .faq details{border-bottom:1px solid var(--line)}.cmw .faq details:first-child{border-top:1px solid var(--line)}
+.cmw .faq summary{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:20px 0;cursor:pointer;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:18px;font-weight:800;color:var(--night)}
+.cmw .faq summary::-webkit-details-marker{display:none}
+.cmw .faq summary::after{content:"+";flex:0 0 auto;font-size:24px;line-height:1;color:var(--blue)}.cmw .faq details[open] summary::after{content:"\2013"}
+.cmw .faq summary:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
+.cmw .faq details p{margin:0 0 20px !important;font-size:16px}
+.cmw .form-card.wide{max-width:780px}
+.cmw .choices{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 20px;border:0;padding:0}
+.cmw .choices legend{grid-column:1/-1;padding:0;margin:0 0 8px;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:14px;font-weight:700}
+.cmw .choice{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1.5px solid var(--line);border-radius:12px;cursor:pointer}
+.cmw .choice input{flex:0 0 20px;width:20px;height:20px;margin:2px 0 0;accent-color:var(--blue)}
+.cmw .choice strong{display:block;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:16px}.cmw .choice span{display:block;font-size:14px;color:var(--ink);line-height:1.45}
+.cmw .choice:has(input:checked){border-color:var(--blue);background:var(--mist)}
+@media (max-width:600px){.cmw .choices{grid-template-columns:1fr}.cmw .fields{grid-template-columns:1fr}}
+.cmw .choices legend .req{color:#B3261E;margin-left:2px}
 </style>
 <section class="cmw bg-white center" id="cm-fd-07-cta" aria-labelledby="cm-fd-cta-title">
   <div class="wrap">
