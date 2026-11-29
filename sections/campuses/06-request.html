@@ -1,0 +1,56 @@
+<section class="cmw bg-white" id="request-pilot" aria-labelledby="cm-campuses-request-title">
+  <div class="wrap">
+    <p class="eyebrow">Request a campus pilot</p>
+    <h2 id="cm-campuses-request-title">Bring Campus Mind to your campus.</h2>
+    <div class="measure">
+      <p>Tell us a little about your campus. You'll get an email right away with next steps, and we'll follow up within 3 business days.</p>
+    </div>
+    <form class="form-card wide" novalidate>
+      <fieldset class="choices">
+        <legend>I'm interested in<span class="req" aria-hidden="true">*</span></legend>
+        <label class="choice"><input type="radio" name="path" value="pilot" checked><span><strong>A free campus pilot</strong><span>Winter/spring 2027, about 10 faculty and 1,000 students.</span></span></label>
+        <label class="choice"><input type="radio" name="path" value="founding"><span><strong>Founding pricing</strong><span>A campus rollout for 2027–28, with a letter of intent.</span></span></label>
+      </fieldset>
+      <div class="fields">
+        <div class="field"><label for="cr-first">First name<span class="req" aria-hidden="true">*</span></label><input id="cr-first" name="first_name" autocomplete="given-name" required></div>
+        <div class="field"><label for="cr-last">Last name <span class="opt">(optional)</span></label><input id="cr-last" name="last_name" autocomplete="family-name"></div>
+        <div class="field full"><label for="cr-email">Work email<span class="req" aria-hidden="true">*</span></label><input id="cr-email" name="email" type="email" autocomplete="email" placeholder="name@campus.edu" required></div>
+        <div class="field"><label for="cr-role">Role</label>
+          <select id="cr-role" name="role"><option value="">Choose one</option><option>Faculty</option><option>Department chair or dean</option><option>Teaching center or faculty development</option><option>Student affairs</option><option>Health and wellness services</option><option>Basic needs or CARE</option><option>Administrator</option><option>Other</option></select></div>
+        <div class="field"><label for="cr-college">College or university<span class="req" aria-hidden="true">*</span></label><input id="cr-college" name="college" autocomplete="organization" required></div>
+        <div class="field"><label for="cr-faculty">Faculty who could take part</label>
+          <select id="cr-faculty" name="faculty_count"><option value="">Choose one</option><option>1–4</option><option>5–10</option><option>11–25</option><option>26 or more</option><option>Not sure yet</option></select></div>
+        <div class="field"><label for="cr-students">Students they teach</label>
+          <select id="cr-students" name="student_count"><option value="">Choose one</option><option>Under 500</option><option>500–1,000</option><option>1,000–5,000</option><option>Over 5,000</option><option>Not sure yet</option></select></div>
+        <div class="field full"><label for="cr-msg">Anything else? <span class="opt">(optional)</span></label><textarea id="cr-msg" name="message" maxlength="2000" placeholder="Goals, timing or questions."></textarea></div>
+      </div>
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button type="submit" class="btn btn-primary">Send request</button>
+      <div class="form-msg" role="status" aria-live="polite"></div>
+      <div class="fine">We'll only use this to follow up about Campus Mind. <a href="/privacy/" target="_top">Privacy</a></div>
+    </form>
+  </div>
+</section>
+<script>
+(function(){
+  var s=document.getElementById('request-pilot'); if(!s) return;
+  var f=s.querySelector('form'), msg=s.querySelector('.form-msg'), btn=f.querySelector('button');
+  var URL='https://yiiploottsvkhnkvgbqf.supabase.co/functions/v1/campus-request';
+  function say(t,ok){msg.textContent=t;msg.className='form-msg '+(ok?'ok':'err');}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(n){return f[n].value.trim();};
+    if(!v('first_name')){say('Please add your first name.',false);f.first_name.focus();return;}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))){say('Please enter a valid email address.',false);f.email.focus();return;}
+    if(!v('college')){say('Please add your college or university.',false);f.college.focus();return;}
+    var path=(f.querySelector('input[name=path]:checked')||{}).value||'pilot';
+    var body={path:path,first_name:v('first_name'),last_name:v('last_name'),email:v('email'),role:f.role.value,college:v('college'),faculty_count:f.faculty_count.value,student_count:f.student_count.value,message:v('message'),website:f.website.value,referrer:document.referrer||null,landing_path:location.pathname};
+    btn.disabled=true; say('Sending…',true);
+    fetch(URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+      .then(function(x){if(x.ok){f.reset();say("Thanks! Your request is in. Check your email for next steps.",true);if(window.gtag)gtag('event','generate_lead',{form:'campus_request',path:path});}else{say(x.j.error||'Something went wrong. Please try again.',false);}})
+      .catch(function(){say('Something went wrong. Please try again, or email Info@campusmind.io.',false);})
+      .then(function(){btn.disabled=false;});
+  });
+})();
+</script>

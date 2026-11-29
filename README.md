@@ -125,3 +125,15 @@ One block: `terms/00-terms-of-use.html` (id cm-terms, white). Replaces the whole
 - **Statuses to confirm:** weekly check-in ("Coming next"); class trends and end-of-term summary ("Coming during the pilot").
 - Media page (new), redirects for old pages (/demo, /framework, /institution, /aboutold), Resend automation for the syllabus statement, hosting `cm-web.css` on campusmind.io.
 
+
+## Campuses (`/campuses/`), draft
+
+| # | File | ID | Background |
+|---|---|---|---|
+| Hero | 00-hero.html | cm-campuses-00-hero | white |
+| 1 | 01-in-action.html | cm-campuses-01-action | mist |
+| 2 | 02-compare.html | cm-campuses-02-compare | white |
+| 3 | 03-rollout.html | cm-campuses-03-rollout | cream |
+| 4 | 04-trust.html | cm-campuses-04-trust | white |
+| 5 | 05-faq.html (with FAQ markup for Google) | cm-campuses-05-faq | mist |
+| 6 | 06-request.html (posts to `campus-request`) | request-pilot | white |
