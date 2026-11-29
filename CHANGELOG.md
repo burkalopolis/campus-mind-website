@@ -52,3 +52,4 @@
 - Terms of use as one coded block. Fixes from live: "Information you give us" held the unsubscribe paragraph and a stray "How long we keep it" heading (now one line pointing to the Privacy Policy); check-in no longer described as "in pilot" (class check-in pilot named instead); postal address in Contact; effective date November 28, 2026.
 - Media page copy refreshed to current wording (quick and private, whole-person, 5-minute class activity); press kit adds the Campus Advisory Panel.
 - Media hero: "News and updates". Section 3 is now an Instagram picture-card carousel (styles v1.28) with six slots waiting on post links and images.
+- Media carousel: six reel links (tracking parameters removed) and captions added; images still to come.
