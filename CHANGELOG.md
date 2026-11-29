@@ -48,3 +48,4 @@
 - Syllabus step 2 prepared (function not yet redeployed): statement PDF rebuilt (campusmind.io link, new QR, two-minute student check-in, live pilot box) in `assets/syllabus/`; statement email with PDF and QR attachments and pilot paragraph by checkbox; optional first-name field (column added; form updated).
 - syllabus-signup v2 deployed: statement email with PDF and QR attachments, first name, pilot paragraph; tested live (statement_sent_at set); test row removed.
 - Syllabus statement PDF: document title set to "Campus Mind Faculty Syllabus Statement" (was a random ID).
+- Privacy policy as one coded block (styles v1.27). Same text as live except: syllabus form now mentions the optional first name; downloads line no longer says Google Drive; effective date November 28, 2026.

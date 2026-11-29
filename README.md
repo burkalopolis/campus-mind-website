@@ -103,6 +103,10 @@ Grigora page created through the connection (page id c0458341-9351-4b0e-8d49-863
 | Section 3 | `03-follow.html` | cm-media-03-follow | mist | LinkedIn and Instagram, linked (no embedded feeds, so no social trackers) | Code ready |
 | Section 4 | `04-contact.html` | cm-media-04-contact | white | Press kit facts and a contact card | Code ready |
 
+### Privacy, `/privacy/`
+
+One block: `privacy/00-privacy-policy.html` (id cm-privacy, white). Replaces the whole native page body. To update the policy later: edit this file, change the effective date, re-paste.
+
 ### Other pages
 
 - Blog: `sections/blog/archive.standalone.html` (archive by month).
