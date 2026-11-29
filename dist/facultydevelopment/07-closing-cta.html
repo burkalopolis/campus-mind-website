@@ -173,6 +173,20 @@
 @media (max-width:900px){.cmw .people.two{grid-template-columns:1fr}}
 @media (max-width:420px){.cmw .people.two .card{grid-template-columns:72px 1fr;gap:16px}.cmw .people.two .avatar{width:72px;height:72px}}
 .cmw .banner .source{display:block;margin-top:8px;font-size:14px;color:var(--ink)}
+.cmw .signup{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:8px auto 0;max-width:560px}
+.cmw .signup input[type=email]{flex:1 1 260px;min-height:48px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;font:16px "Nunito Sans",Arial,sans-serif;color:var(--night);background:var(--white)}
+.cmw .signup input[type=email]:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.cmw .signup button{min-height:48px;padding:0 24px;border-radius:999px;border:1.5px solid var(--blue);background:var(--blue);color:#fff;font:600 14px Nunito,"Nunito Sans",Arial,sans-serif;cursor:pointer}
+.cmw .signup button:hover{background:var(--blue-h)}
+.cmw .signup button[disabled]{opacity:.6;cursor:default}
+.cmw .check{display:flex;justify-content:center;align-items:center;gap:10px;margin:16px auto 0;font-size:15px;color:var(--ink)}
+.cmw .check input{width:20px;height:20px;accent-color:var(--blue)}
+.cmw .hp{position:absolute !important;left:-9999px !important;width:1px;height:1px;overflow:hidden}
+.cmw .form-msg{min-height:24px;margin:16px auto 0;font-size:15px;font-weight:700}
+.cmw .form-msg.ok{color:#2E7D4F}.cmw .form-msg.err{color:#B3261E}
+.cmw .fine{margin-top:8px;font-size:13px;color:var(--ink)}
+.cmw .fine a{color:var(--blue)}
+@media (max-width:600px){.cmw .signup button{width:100%}}
 </style>
 <section class="cmw bg-white center" id="cm-fd-07-cta" aria-labelledby="cm-fd-cta-title">
   <div class="wrap">
