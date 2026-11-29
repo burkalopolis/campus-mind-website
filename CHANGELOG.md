@@ -50,3 +50,4 @@
 - Syllabus statement PDF: document title set to "Campus Mind Faculty Syllabus Statement" (was a random ID).
 - Privacy policy as one coded block (styles v1.27). Same text as live except: syllabus form now mentions the optional first name; downloads line no longer says Google Drive; effective date November 28, 2026.
 - Terms of use as one coded block. Fixes from live: "Information you give us" held the unsubscribe paragraph and a stray "How long we keep it" heading (now one line pointing to the Privacy Policy); check-in no longer described as "in pilot" (class check-in pilot named instead); postal address in Contact; effective date November 28, 2026.
+- Media page copy refreshed to current wording (quick and private, whole-person, 5-minute class activity); press kit adds the Campus Advisory Panel.
