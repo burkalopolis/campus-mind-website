@@ -29,3 +29,7 @@
 - About search title and description updated through the Grigora connection: "About Campus Mind | Our story, founder and advisors"; description mentions the class check-in pilot.
 - Blog post call to action revised: "Where would you like to start for your college campus?", "For faculty or staff", "For students or peers", whole-person wellbeing wording, warm background #E8B484 (styles v1.17).
 - Blog call to action: student card now says results are matched to campus resources.
+
+## 2026-11-29
+
+- Styles v1.18: body text no longer capped (was 680px, or 820px inside `.measure`), so it runs the same width as headings. Fixes the narrow body text Burke flagged; applies to any block when it's re-pasted.

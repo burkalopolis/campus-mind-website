@@ -108,7 +108,7 @@ Grigora page created through the connection (page id c0458341-9351-4b0e-8d49-863
 
 ## Later
 
-- **Text widths:** headings run wider than the text under them (e.g. Students check-in, Faculty Development sections). Pick one rule for heading and subtext width and apply it across pages.
+- **Text widths:** fixed in styles v1.18 (body as wide as headings). Re-paste blocks on Home, Students, Faculty Development and Media to pick it up.
 - **Home syllabus form (native):** the "I'm also interested in the pilot" checkbox sits far right of the email field; move it under the field in Grigora.
 - **Search descriptions** via the Grigora connection: Students ("nothing saved" is outdated). About updated Nov 28.
 - **Statuses to confirm:** weekly check-in ("Coming next"); class trends and end-of-term summary ("Coming during the pilot").
