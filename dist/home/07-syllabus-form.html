@@ -202,11 +202,13 @@
 .cmw .form-card .form-msg{text-align:left;margin:16px 0 0}
 @media (max-width:600px){.cmw .fields{grid-template-columns:1fr}.cmw .form-card{padding:24px}}
 .cmw .field{min-width:0}.cmw .field input,.cmw .field select,.cmw .field textarea{width:100%;min-width:0;box-sizing:border-box}
+.cmw .signup{max-width:760px}.cmw .signup input[type=text]{flex:1 1 180px;min-height:48px;padding:0 18px;border:1.5px solid var(--line);border-radius:999px;font:16px "Nunito Sans",Arial,sans-serif;color:var(--night);background:var(--white)}.cmw .signup input[type=text]:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
 </style>
 <section class="cmw bg-mist" id="get-started" aria-label="Get the free syllabus statement">
   <div class="wrap center" style="padding-top:8px">
     <form class="signup-form" novalidate>
       <div class="signup">
+        <input id="cm-syl-name" type="text" name="first_name" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name (optional)" maxlength="100">
         <label for="cm-syl-email" class="hp">Email</label>
         <input id="cm-syl-email" type="email" name="email" placeholder="name@campus.edu" autocomplete="email" required aria-label="Your email">
         <button type="submit">Send me the syllabus statement</button>
@@ -228,7 +230,7 @@
     e.preventDefault();
     var email=f.email.value.trim();
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){say('Please enter a valid email address.',false);f.email.focus();return;}
-    var q=new URLSearchParams(location.search), body={email:email,pilot:f.pilot.checked,website:f.website.value,
+    var q=new URLSearchParams(location.search), body={email:email,first_name:f.first_name.value.trim(),pilot:f.pilot.checked,website:f.website.value,
       referrer:document.referrer||null,landing_path:location.pathname};
     ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){if(q.get(k))body[k]=q.get(k);});
     btn.disabled=true; say('Sending…',true);
