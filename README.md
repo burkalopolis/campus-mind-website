@@ -88,7 +88,7 @@ Revision v2 (Nov 29, company first; preview, not yet live). Old Section 1 kept i
 | Section 4 | `04-reach-early.html` | cm-fd-04-early | white | Classroom and transitions, nursing quote | Live |
 | Section 5 | `05-see-your-class.html` | cm-fd-05-results | cream | What faculty see; eight-parts animation | Live |
 | Section 6 | `06-advisory-panel.html` | cm-fd-06-cap | mist | CAP intro; leads into the native form | Live |
-| CAP form | native Grigora form | `join-CAP` | mist | Stays native | Keep |
+| CAP form | `06b-cap-form.html` | `join-CAP` | mist | Coded form posting to Supabase `cap-apply`; applications in `cap_applications`, confirmation to applicant, alert to stephen@. Replaces the native Grigora form | Code ready |
 | Section 7 | `07-closing-cta.html` | cm-fd-07-cta | white | Join the pilot, Join the CAP, share with a colleague | Live |
 
 ### Media (new), `/media/`

@@ -44,3 +44,4 @@
 - Faculty Development hero: second sentence now "Bring in your college's student support ecosystem."
 - Faculty Development hero: "Start with one class, then bring in your college's student support ecosystem."
 - Syllabus statement form moved off Grigora: `syllabus_signups` table and `syllabus-signup` Edge Function in campus-mind-mvp (reuses the Resend setup), coded form block `home/07-syllabus-form.html` (id get-started). Tested live from campusmind.org: validation, spam trap, save and admin alert; test row deleted.
+- CAP form moved off Grigora: `cap_applications` table and `cap-apply` Edge Function in campus-mind-mvp, coded form block `facultydevelopment/06b-cap-form.html` (id join-CAP). Tested live from campusmind.org; test row deleted.
