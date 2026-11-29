@@ -187,6 +187,20 @@
 .cmw .fine{margin-top:8px;font-size:13px;color:var(--ink)}
 .cmw .fine a{color:var(--blue)}
 @media (max-width:600px){.cmw .signup button{width:100%}}
+.cmw .form-card{max-width:640px;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:32px}
+.cmw .fields{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}
+.cmw .field{display:flex;flex-direction:column;gap:6px}
+.cmw .field.full{grid-column:1/-1}
+.cmw .field label{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:14px;font-weight:700;color:var(--night)}
+.cmw .field label .req{color:#B3261E;margin-left:2px}
+.cmw .field label .opt{font-weight:400;color:var(--ink)}
+.cmw .field input,.cmw .field select,.cmw .field textarea{min-height:48px;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;font:16px "Nunito Sans",Arial,sans-serif;color:var(--night);background:var(--white)}
+.cmw .field textarea{min-height:120px;resize:vertical}
+.cmw .field input:focus,.cmw .field select:focus,.cmw .field textarea:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.cmw .form-card .btn{margin-top:20px;cursor:pointer}
+.cmw .form-card .btn[disabled]{opacity:.6;cursor:default}
+.cmw .form-card .form-msg{text-align:left;margin:16px 0 0}
+@media (max-width:600px){.cmw .fields{grid-template-columns:1fr}.cmw .form-card{padding:24px}}
 </style>
 <section class="cmw bg-cream" id="cm-fd-05-results" aria-labelledby="cm-fd-results-title">
   <div class="wrap split">
