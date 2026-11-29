@@ -37,3 +37,4 @@
 - About v2 drafted (company first): What we do cards, Our journey timeline (styles v1.20), team lower, programs folded into the journey. Preview only.
 - About v2 hero: lead names the eight dimensions, resource matching, class totals at 5+, a nudge toward support; second line on faculty trust opening the door to the campus support system. Campuses card: "where students need and receive support".
 - About Section 4 (Who we are) as 1x2x2: founder; Campus Advisory Panel founding members (Reva Wittenberg, initials until a photo; Lorenzo Ortega); advisors (Mario Gorito, Obi Baratt). Heading now mentions campus leaders. Styles v1.21.
+- Reva's photo added to About Section 4, embedded in the block (6 KB WebP) because uploads to Grigora storage are blocked from Claude's workspace; source in `assets/people/`.
