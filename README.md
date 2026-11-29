@@ -22,6 +22,8 @@ Why each block carries its own styles: Grigora's Custom HTML block doesn't pick 
 
 ### Rules learned in Grigora
 
+- Each block's `<style>` applies to the whole page, not just its block. When blocks on one page carry different style versions, the later block wins. Re-paste every block on a page together, or mark a changed rule `!important`.
+
 - Put each block in a full-width Section with 0 padding and no frame.
 - Grigora overrides margins on `<p>` elements (v1.12 forces paragraph spacing inside `.wrap`). Use `<div>` (or `!important`) for anything that needs outer spacing or centering.
 - Links that leave the page use `target="_top"`.

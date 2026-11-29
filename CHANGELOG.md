@@ -33,3 +33,4 @@
 ## 2026-11-29
 
 - Styles v1.18: body text no longer capped (was 680px, or 820px inside `.measure`), so it runs the same width as headings. Fixes the narrow body text Burke flagged; applies to any block when it's re-pasted.
+- Styles v1.19: width rules marked !important. Found live: every block's <style> applies to the whole page, so older blocks later on the page (with the 680/820px caps) overrode the re-pasted hero.
