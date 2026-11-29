@@ -40,3 +40,4 @@
 - Reva's photo added to About Section 4, embedded in the block (6 KB WebP) because uploads to Grigora storage are blocked from Claude's workspace; source in `assets/people/`.
 - About Section 4: Reva's photo now loads from Grigora Files (rwittenberg-9hrfv1.avif) instead of being embedded; CAP link reads "Apply to join".
 - About v2 live (checked: six sections, new title and description, Reva's photo, Apply to join). Faculty Development Section 1 jump script now handles any #section link, so About's "Apply to join" lands on the Advisory Panel.
+- Faculty Development hero lead and demo note rewritten; Section 4 (Why early) intro, both cards and quote rewritten, quote source on its own line (styles v1.22).
