@@ -107,6 +107,10 @@ Grigora page created through the connection (page id c0458341-9351-4b0e-8d49-863
 
 One block: `privacy/00-privacy-policy.html` (id cm-privacy, white). Replaces the whole native page body. To update the policy later: edit this file, change the effective date, re-paste.
 
+### Terms, `/terms/`
+
+One block: `terms/00-terms-of-use.html` (id cm-terms, white). Replaces the whole native page body. To update: edit, change the effective date, re-paste.
+
 ### Other pages
 
 - Blog: `sections/blog/archive.standalone.html` (archive by month).
