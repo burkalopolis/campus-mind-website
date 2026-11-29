@@ -54,3 +54,4 @@
 - Media hero: "News and updates". Section 3 is now an Instagram picture-card carousel (styles v1.28) with six slots waiting on post links and images.
 - Media carousel: six reel links (tracking parameters removed) and captions added; images still to come.
 - Media carousel complete: six reel covers in `assets/instagram/` (WebP, served by jsDelivr from this repo), alt text, tall 9:16 cards (styles v1.29).
+- Media page live (checked: five sections, six Instagram cards, footer link to /media/).
