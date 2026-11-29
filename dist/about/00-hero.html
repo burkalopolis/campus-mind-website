@@ -152,14 +152,25 @@
 .cmw .paths .btn{align-self:flex-start}
 @media (max-width:900px){.cmw .paths{grid-template-columns:1fr}.cmw .paths .btn{align-self:stretch}}
 .cmw.bg-warm{background:#E8B484}
+.cmw .timeline{list-style:none;padding:0;margin:32px 0 0;position:relative}
+.cmw .timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.cmw .timeline li{position:relative;padding:0 0 28px 44px}
+.cmw .timeline li:last-child{padding-bottom:0}
+.cmw .timeline li::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:999px;background:var(--white);border:3px solid var(--blue)}
+.cmw .timeline li.now::before{background:var(--blue)}
+.cmw .timeline li.next::before{border-color:var(--line)}
+.cmw .timeline .when{display:block;font-size:14px;font-weight:700;color:var(--blue);margin-bottom:2px}
+.cmw .timeline li.next .when{color:var(--ink)}
+.cmw .timeline h3{margin:0 0 6px;font-size:19px}
+.cmw .timeline p{margin:0 !important;font-size:16px}
 </style>
 <section class="cmw bg-white" id="cm-about-00-hero" aria-labelledby="cm-about-hero-title">
   <div class="wrap">
     <p class="eyebrow">About Campus Mind</p>
     <h1 id="cm-about-hero-title">Faculty already care for the whole student. <span class="accent">We help that care last.</span></h1>
     <div class="measure">
-    <p class="lead">Campus Mind gives faculty a simple way to point students to a private check-in, gives students a space they own to understand their whole wellbeing, and gives campuses the anonymous insight they need to keep support going.</p>
-    <p>When students leave home for college, the adults they see most are often their instructors. We build for that relationship.</p>
+      <p class="lead">Campus Mind is a quick and private whole-person check-in for college classes. Faculty run it in about 5 minutes, students get results matched to campus resources, and campuses see only anonymous totals.</p>
+      <p>When students leave home for college, the adults they see most are often their instructors. We build for that relationship.</p>
     </div>
   </div>
 </section>

@@ -152,41 +152,46 @@
 .cmw .paths .btn{align-self:flex-start}
 @media (max-width:900px){.cmw .paths{grid-template-columns:1fr}.cmw .paths .btn{align-self:stretch}}
 .cmw.bg-warm{background:#E8B484}
+.cmw .timeline{list-style:none;padding:0;margin:32px 0 0;position:relative}
+.cmw .timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.cmw .timeline li{position:relative;padding:0 0 28px 44px}
+.cmw .timeline li:last-child{padding-bottom:0}
+.cmw .timeline li::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:999px;background:var(--white);border:3px solid var(--blue)}
+.cmw .timeline li.now::before{background:var(--blue)}
+.cmw .timeline li.next::before{border-color:var(--line)}
+.cmw .timeline .when{display:block;font-size:14px;font-weight:700;color:var(--blue);margin-bottom:2px}
+.cmw .timeline li.next .when{color:var(--ink)}
+.cmw .timeline h3{margin:0 0 6px;font-size:19px}
+.cmw .timeline p{margin:0 !important;font-size:16px}
 </style>
-<section class="cmw bg-white" id="cm-about-03-team" aria-labelledby="cm-about-team-title">
+<section class="cmw bg-cream" id="cm-about-03-journey" aria-labelledby="cm-about-journey-title">
   <div class="wrap">
-    <p class="eyebrow">Who we are</p>
-    <h2 id="cm-about-team-title">A founder who lived it, and advisors who've been here from the start.</h2>
-    <div class="founder">
-      <img class="avatar lg" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/picture1-o1ch2p.avif" alt="Stephen Burke" loading="lazy">
-      <div>
-        <div class="person-name">Stephen Burke</div>
-        <div class="person-role">Founder and CEO</div>
-        <p>Stephen started his first business young and has worked on people problems ever since, as a systems engineer, a yoga teacher and a shared-housing manager in Sacramento. Campus Mind is where those threads meet.</p>
-        <div class="quote">"I started Campus Mind because of my own move from home to college. Asking for help didn't feel familiar, so I waited until things reached a breaking point before looking for answers. If I'd had a way to see myself as a whole person, check in privately on what felt heavy and find support that fit, I would have acted long before then."</div>
-      </div>
+    <p class="eyebrow">Our journey</p>
+    <h2 id="cm-about-journey-title">We started by listening. Now we're in classrooms.</h2>
+    <div class="measure">
+      <p>Faculty were already checking in on students, often on their own time. What was missing was anything that lasted. Campus Mind is built to turn what faculty already do into something their campus can keep.</p>
     </div>
-    <h3 style="margin-top:48px">Advisors</h3>
-    <ul class="cards people">
-      <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/lortega-wyb7ui.avif" alt="Lorenzo Ortega" loading="lazy">
-        <div class="person-name">Lorenzo Ortega</div>
-        <div class="person-role">Compliance advisor</div>
-        <p>Brings a healthcare-faculty background and keeps student privacy at the center of what we build.</p>
+    <ol class="timeline">
+      <li>
+        <span class="when">2026</span>
+        <h3>NSF I-Corps, UC Davis Regional Hub</h3>
+        <p>Through the National Science Foundation's I-Corps program, we interviewed faculty and administrators across Northern California about what they already do for student wellbeing, and what gets in the way.</p>
       </li>
-      <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/mcorito-koniws.avif" alt="Mario Gorito" loading="lazy" style="filter:brightness(1.08)">
-        <div class="person-name">Mario Gorito</div>
-        <div class="person-role">Marketing advisor, The Mighty Quill</div>
-        <p>Leads our writing on advising, retention and student support.</p>
+      <li>
+        <span class="when">Fall 2026</span>
+        <h3>USI CDFI Bootcamp &amp; Pitch Challenge, Sacramento</h3>
+        <p>Completed the program in November, sharpening how Campus Mind grows and sustains itself.</p>
       </li>
-      <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/obib-12jxlu.avif" alt="Obi Baratt" loading="lazy">
-        <div class="person-name">Obi Baratt</div>
-        <div class="person-role">Technology advisor</div>
-        <p>Guides our product and technical decisions.</p>
+      <li class="now">
+        <span class="when">Now · Winter/spring 2027</span>
+        <h3>The class check-in is live</h3>
+        <p>Faculty in our free pilot run a quick and private class check-in, and students check in on their own any time. <a class="link" href="https://campusmind.io/joinpilot" target="_top">Join the pilot →</a></p>
       </li>
-    </ul>
-    <div class="muted" style="margin-top:24px">Each of our advisors has worked with Campus Mind for more than a year.</div>
+      <li class="next">
+        <span class="when">Next · 2027–28</span>
+        <h3>A full campus pilot</h3>
+        <p>A ready-to-use program for faculty courses, and our first campus-wide pilot.</p>
+      </li>
+    </ol>
   </div>
 </section>

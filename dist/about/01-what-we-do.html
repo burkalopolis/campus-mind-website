@@ -152,22 +152,38 @@
 .cmw .paths .btn{align-self:flex-start}
 @media (max-width:900px){.cmw .paths{grid-template-columns:1fr}.cmw .paths .btn{align-self:stretch}}
 .cmw.bg-warm{background:#E8B484}
+.cmw .timeline{list-style:none;padding:0;margin:32px 0 0;position:relative}
+.cmw .timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.cmw .timeline li{position:relative;padding:0 0 28px 44px}
+.cmw .timeline li:last-child{padding-bottom:0}
+.cmw .timeline li::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:999px;background:var(--white);border:3px solid var(--blue)}
+.cmw .timeline li.now::before{background:var(--blue)}
+.cmw .timeline li.next::before{border-color:var(--line)}
+.cmw .timeline .when{display:block;font-size:14px;font-weight:700;color:var(--blue);margin-bottom:2px}
+.cmw .timeline li.next .when{color:var(--ink)}
+.cmw .timeline h3{margin:0 0 6px;font-size:19px}
+.cmw .timeline p{margin:0 !important;font-size:16px}
 </style>
-<section class="cmw bg-cream" id="cm-about-01-story" aria-labelledby="cm-about-story-title">
+<section class="cmw bg-cream" id="cm-about-01-what" aria-labelledby="cm-about-what-title">
   <div class="wrap">
-    <p class="eyebrow">How we got here</p>
-    <h2 id="cm-about-story-title">We didn't start with an app. We started by listening.</h2>
-    <div class="measure">
-    <p>Through the National Science Foundation's I-Corps program, we interviewed faculty and administrators across Northern California. We asked what they were already doing for student wellbeing, and what got in the way.</p>
-    <p>We heard the same story again and again. Faculty were already checking in on students, often on their own time. One instructor had invented her own start-of-class check-in before we ever described ours. Others ran newsletters, set up peer mentoring, or kept track of students on a whiteboard.</p>
-    <p>The care was real. What was missing was anything that lasted. Programs ran on one-time grants and stipends, and when the person carrying the work moved on, the work went with them.</p>
-    <div class="statement">That changed our approach. Faculty aren't the problem to solve. They're the people to trust. Campus Mind is built to turn what faculty already do into something their campus can keep.</div>
-    <ul class="facts">
-      <li class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.4A8 8 0 1 1 21 12z"/></svg></span>Faculty and administrators interviewed</li>
-      <li class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5"/><path d="M8.5 13 7 21l5-3 5 3-1.5-8"/></svg></span>NSF I-Corps, UC Davis Regional Hub</li>
-      <li class="fact"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>Northern California campuses</li>
+    <p class="eyebrow">What we do</p>
+    <h2 id="cm-about-what-title">One check-in. Something for everyone in the room.</h2>
+    <ul class="cards">
+      <li class="card">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>For faculty and staff</h3>
+        <p>A simple way to point students to support, without becoming the counselor. Lead a class check-in and see anonymous totals with discussion topics.</p>
+      </li>
+      <li class="card">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
+        <h3>For students</h3>
+        <p>A space they own to understand their whole-person wellbeing, with results matched to campus resources. No name needed.</p>
+      </li>
+      <li class="card">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21v-6M15 21v-6M2 10l10-6 10 6"/></svg></span>
+        <h3>For campuses</h3>
+        <p>Anonymous insight into where students need support, so the programs that help can keep going.</p>
+      </li>
     </ul>
-    <div class="sources">What we heard matches the research. A review of studies on college instructors found that faculty already talk with and refer struggling students, and want training, clear policies and institutional backing to do it well (<a href="https://informahealthcare.com/doi/full/10.1080/07448481.2023.2253920" target="_blank" rel="noopener">source</a>). Research on grant-funded campus programs finds they continue only when institutions commit stable funding, leadership and alignment with campus priorities (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12923016" target="_blank" rel="noopener">source</a>).</div>
-    </div>
   </div>
 </section>

@@ -66,15 +66,16 @@ Also via the Grigora connection: the page's search description says "nothing sav
 
 ### About, `/about/`
 
-| Name | File | ID | Background | Notes | Status |
-|---|---|---|---|---|---|
-| Hero | `00-hero.html` | cm-about-00-hero | white | Approved copy; second sentence of the headline in blue | Live |
-| Section 1 | `01-how-we-got-here.html` | cm-about-01-story | cream | Story, statement, three facts with icons, research sources | Live |
-| Section 2 | `02-what-we-believe.html` | cm-about-02-beliefs | mist | Four cards (2×2); "Students own their story" links to /students/ | Live |
-| Section 3 | `03-who-we-are.html` | cm-about-03-team | white | Founder card (photo, bio, quote) and three advisor cards | Live |
-| Section 4 | `04-programs-and-contact.html` | cm-about-04-contact | cream | USI bootcamp now "completed". Let's talk: Join the pilot (primary), syllabus statement (secondary), two email links | Live |
+Revision v2 (Nov 29, company first; preview, not yet live). Old Section 1 kept in `drafts/about-v1/`.
 
-The "Completed NSF I-Corps · UC Davis" badge and footer stay native.
+| Name | File | ID | Background | Notes |
+|---|---|---|---|---|
+| Hero | `00-hero.html` | cm-about-00-hero | white | Same headline; lead says what Campus Mind is today |
+| Section 1 | `01-what-we-do.html` | cm-about-01-what | cream | Three cards: faculty and staff, students, campuses |
+| Section 2 | `02-what-we-believe.html` | cm-about-02-beliefs | mist | Unchanged |
+| Section 3 | `03-our-journey.html` | cm-about-03-journey | cream | Timeline: NSF I-Corps, USI CDFI, now (pilot live), next (2027–28) |
+| Section 4 | `04-who-we-are.html` | cm-about-04-team | white | Unchanged, moved lower |
+| Section 5 | `05-lets-talk.html` | cm-about-05-contact | cream | Programs paragraph moved into the journey |
 
 ### Faculty Development, `/facultydevelopment/`
 

@@ -152,6 +152,17 @@
 .cmw .paths .btn{align-self:flex-start}
 @media (max-width:900px){.cmw .paths{grid-template-columns:1fr}.cmw .paths .btn{align-self:stretch}}
 .cmw.bg-warm{background:#E8B484}
+.cmw .timeline{list-style:none;padding:0;margin:32px 0 0;position:relative}
+.cmw .timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.cmw .timeline li{position:relative;padding:0 0 28px 44px}
+.cmw .timeline li:last-child{padding-bottom:0}
+.cmw .timeline li::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:999px;background:var(--white);border:3px solid var(--blue)}
+.cmw .timeline li.now::before{background:var(--blue)}
+.cmw .timeline li.next::before{border-color:var(--line)}
+.cmw .timeline .when{display:block;font-size:14px;font-weight:700;color:var(--blue);margin-bottom:2px}
+.cmw .timeline li.next .when{color:var(--ink)}
+.cmw .timeline h3{margin:0 0 6px;font-size:19px}
+.cmw .timeline p{margin:0 !important;font-size:16px}
 </style>
 <section class="cmw bg-cream" id="cm-students-04-class" aria-labelledby="cm-students-class-title">
   <div class="wrap split">

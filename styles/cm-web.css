@@ -1,4 +1,4 @@
-/* Campus Mind section styles (cm-web) v1.19. Every rule is scoped to .cmw so nothing else on the site is affected. */
+/* Campus Mind section styles (cm-web) v1.20. Every rule is scoped to .cmw so nothing else on the site is affected. */
 .cmw{--blue:#4A6FA5;--blue-h:#3D5F8F;--gold:#D4A030;--night:#2E3060;--ink:#5B5E7A;--white:#FFFFFF;--cream:#F7F4EE;--mist:#EEF2F7;--line:#DCE3EC;box-sizing:border-box;width:100%;margin:0;font-family:"Nunito Sans",Arial,sans-serif;font-size:17px;line-height:1.6;color:var(--night);}
 .cmw *,.cmw *::before,.cmw *::after{box-sizing:inherit}
 .cmw.bg-white{background:var(--white)}.cmw.bg-cream{background:var(--cream)}.cmw.bg-mist{background:var(--mist)}
@@ -152,3 +152,14 @@
 .cmw .paths .btn{align-self:flex-start}
 @media (max-width:900px){.cmw .paths{grid-template-columns:1fr}.cmw .paths .btn{align-self:stretch}}
 .cmw.bg-warm{background:#E8B484}
+.cmw .timeline{list-style:none;padding:0;margin:32px 0 0;position:relative}
+.cmw .timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.cmw .timeline li{position:relative;padding:0 0 28px 44px}
+.cmw .timeline li:last-child{padding-bottom:0}
+.cmw .timeline li::before{content:"";position:absolute;left:4px;top:6px;width:16px;height:16px;border-radius:999px;background:var(--white);border:3px solid var(--blue)}
+.cmw .timeline li.now::before{background:var(--blue)}
+.cmw .timeline li.next::before{border-color:var(--line)}
+.cmw .timeline .when{display:block;font-size:14px;font-weight:700;color:var(--blue);margin-bottom:2px}
+.cmw .timeline li.next .when{color:var(--ink)}
+.cmw .timeline h3{margin:0 0 6px;font-size:19px}
+.cmw .timeline p{margin:0 !important;font-size:16px}
