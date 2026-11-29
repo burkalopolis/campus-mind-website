@@ -53,3 +53,4 @@
 - Media page copy refreshed to current wording (quick and private, whole-person, 5-minute class activity); press kit adds the Campus Advisory Panel.
 - Media hero: "News and updates". Section 3 is now an Instagram picture-card carousel (styles v1.28) with six slots waiting on post links and images.
 - Media carousel: six reel links (tracking parameters removed) and captions added; images still to come.
+- Media carousel complete: six reel covers in `assets/instagram/` (WebP, served by jsDelivr from this repo), alt text, tall 9:16 cards (styles v1.29).
