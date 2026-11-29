@@ -163,11 +163,20 @@
 .cmw .timeline li.next .when{color:var(--ink)}
 .cmw .timeline h3{margin:0 0 6px;font-size:19px}
 .cmw .timeline p{margin:0 !important;font-size:16px}
+.cmw .people.two{grid-template-columns:repeat(2,1fr)}
+.cmw .people.two .card{display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:start;text-align:left}
+.cmw .people.two .avatar{width:96px;height:96px;margin:0}
+.cmw .avatar.initials{display:flex;align-items:center;justify-content:center;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:30px;font-weight:800;color:var(--blue);background:var(--mist)}
+.cmw .group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:48px 0 0}
+.cmw .group-head h3{margin:0}
+.cmw .group-head .muted{font-size:15px}
+@media (max-width:900px){.cmw .people.two{grid-template-columns:1fr}}
+@media (max-width:420px){.cmw .people.two .card{grid-template-columns:72px 1fr;gap:16px}.cmw .people.two .avatar{width:72px;height:72px}}
 </style>
 <section class="cmw bg-white" id="cm-about-04-team" aria-labelledby="cm-about-team-title">
   <div class="wrap">
     <p class="eyebrow">Who we are</p>
-    <h2 id="cm-about-team-title">A founder who lived it, and advisors who've been here from the start.</h2>
+    <h2 id="cm-about-team-title">A founder who lived it, with campus leaders and advisors beside him.</h2>
     <div class="founder">
       <img class="avatar lg" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/picture1-o1ch2p.avif" alt="Stephen Burke" loading="lazy">
       <div>
@@ -177,27 +186,49 @@
         <div class="quote">"I started Campus Mind because of my own move from home to college. Asking for help didn't feel familiar, so I waited until things reached a breaking point before looking for answers. If I'd had a way to see myself as a whole person, check in privately on what felt heavy and find support that fit, I would have acted long before then."</div>
       </div>
     </div>
-    <h3 style="margin-top:48px">Advisors</h3>
-    <ul class="cards people">
+    <div class="group-head">
+      <h3>Campus Advisory Panel · founding members</h3>
+      <span class="muted">Faculty, staff and administrators who shape Campus Mind as it's built. <a class="link" href="/facultydevelopment/#cm-fd-06-cap" target="_top">Join the panel →</a></span>
+    </div>
+    <ul class="cards people two">
       <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/lortega-wyb7ui.avif" alt="Lorenzo Ortega" loading="lazy">
-        <div class="person-name">Lorenzo Ortega</div>
-        <div class="person-role">Compliance advisor</div>
-        <p>Brings a healthcare-faculty background and keeps student privacy at the center of what we build.</p>
+        <div class="avatar initials" role="img" aria-label="Reva Wittenberg">RW</div>
+        <div>
+          <div class="person-name">Reva Wittenberg</div>
+          <div class="person-role">Founding member</div>
+          <p>Former associate director for campus wellness at Sacramento State, where she led Wellness in the Classroom, a program that helped faculty support students' wellbeing.</p>
+        </div>
       </li>
       <li class="card">
+        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/lortega-wyb7ui.avif" alt="Lorenzo Ortega" loading="lazy">
+        <div>
+          <div class="person-name">Lorenzo Ortega</div>
+          <div class="person-role">Founding member · Compliance advisor</div>
+          <p>Brings a healthcare-faculty background and keeps student privacy at the center of what we build.</p>
+        </div>
+      </li>
+    </ul>
+    <div class="group-head">
+      <h3>Advisors</h3>
+    </div>
+    <ul class="cards people two">
+      <li class="card">
         <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/mcorito-koniws.avif" alt="Mario Gorito" loading="lazy" style="filter:brightness(1.08)">
-        <div class="person-name">Mario Gorito</div>
-        <div class="person-role">Marketing advisor, The Mighty Quill</div>
-        <p>Leads our writing on advising, retention and student support.</p>
+        <div>
+          <div class="person-name">Mario Gorito</div>
+          <div class="person-role">Marketing advisor, The Mighty Quill</div>
+          <p>Leads our writing on advising, retention and student support.</p>
+        </div>
       </li>
       <li class="card">
         <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/obib-12jxlu.avif" alt="Obi Baratt" loading="lazy">
-        <div class="person-name">Obi Baratt</div>
-        <div class="person-role">Technology advisor</div>
-        <p>Guides our product and technical decisions.</p>
+        <div>
+          <div class="person-name">Obi Baratt</div>
+          <div class="person-role">Technology advisor</div>
+          <p>Guides our product and technical decisions.</p>
+        </div>
       </li>
     </ul>
-    <div class="muted" style="margin-top:24px">Each of our advisors has worked with Campus Mind for more than a year.</div>
+    <div class="muted" style="margin-top:24px">Lorenzo, Mario and Obi have each worked with Campus Mind for more than a year.</div>
   </div>
 </section>

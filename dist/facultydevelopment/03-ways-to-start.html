@@ -163,6 +163,15 @@
 .cmw .timeline li.next .when{color:var(--ink)}
 .cmw .timeline h3{margin:0 0 6px;font-size:19px}
 .cmw .timeline p{margin:0 !important;font-size:16px}
+.cmw .people.two{grid-template-columns:repeat(2,1fr)}
+.cmw .people.two .card{display:grid;grid-template-columns:96px 1fr;gap:20px;align-items:start;text-align:left}
+.cmw .people.two .avatar{width:96px;height:96px;margin:0}
+.cmw .avatar.initials{display:flex;align-items:center;justify-content:center;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:30px;font-weight:800;color:var(--blue);background:var(--mist)}
+.cmw .group-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin:48px 0 0}
+.cmw .group-head h3{margin:0}
+.cmw .group-head .muted{font-size:15px}
+@media (max-width:900px){.cmw .people.two{grid-template-columns:1fr}}
+@media (max-width:420px){.cmw .people.two .card{grid-template-columns:72px 1fr;gap:16px}.cmw .people.two .avatar{width:72px;height:72px}}
 </style>
 <section class="cmw bg-mist" id="cm-fd-03-start" aria-labelledby="cm-fd-start-title">
   <div class="wrap">

@@ -36,3 +36,4 @@
 - Styles v1.19: width rules marked !important. Found live: every block's <style> applies to the whole page, so older blocks later on the page (with the 680/820px caps) overrode the re-pasted hero.
 - About v2 drafted (company first): What we do cards, Our journey timeline (styles v1.20), team lower, programs folded into the journey. Preview only.
 - About v2 hero: lead names the eight dimensions, resource matching, class totals at 5+, a nudge toward support; second line on faculty trust opening the door to the campus support system. Campuses card: "where students need and receive support".
+- About Section 4 (Who we are) as 1x2x2: founder; Campus Advisory Panel founding members (Reva Wittenberg, initials until a photo; Lorenzo Ortega); advisors (Mario Gorito, Obi Baratt). Heading now mentions campus leaders. Styles v1.21.

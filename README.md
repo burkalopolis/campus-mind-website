@@ -74,7 +74,7 @@ Revision v2 (Nov 29, company first; preview, not yet live). Old Section 1 kept i
 | Section 1 | `01-what-we-do.html` | cm-about-01-what | cream | Three cards: faculty and staff, students, campuses |
 | Section 2 | `02-what-we-believe.html` | cm-about-02-beliefs | mist | Unchanged |
 | Section 3 | `03-our-journey.html` | cm-about-03-journey | cream | Timeline: NSF I-Corps, USI CDFI, now (pilot live), next (2027–28) |
-| Section 4 | `04-who-we-are.html` | cm-about-04-team | white | Unchanged, moved lower |
+| Section 4 | `04-who-we-are.html` | cm-about-04-team | white | Founder, then CAP founding members (Reva, Lorenzo), then advisors (Mario, Obi) |
 | Section 5 | `05-lets-talk.html` | cm-about-05-contact | cream | Programs paragraph moved into the journey |
 
 ### Faculty Development, `/facultydevelopment/`
