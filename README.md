@@ -48,7 +48,7 @@ Status (Nov 27, 2026): Home, Students, About and Faculty Development are live as
 | Section 4 | `04-in-the-classroom.html` | cm-home-05-classroom | white | Live (set the same ID on its Grigora Section) |
 | Section 5 | `05-why-it-matters.html` | cm-home-06-why | cream | Live |
 | Section 6 | `06-closing-cta.html` | cm-home-07-cta | mist | Live. Leads into the native syllabus form |
-| Syllabus form | native Grigora form | `get-started` | mist | Stays native (leads tracked in Grigora, emails to Burke) until Resend automation exists |
+| Syllabus form | `07-syllabus-form.html` | `get-started` | mist | Coded form posting to Supabase `syllabus-signup` (campus-mind-mvp); sign-ups in `syllabus_signups`, alert to stephen@. Replaces the native Grigora form. Step 2: auto-email the PDF |
 
 Calls to action on Home: Hero (Try it in your class), Section 4 (Try it in your class), Section 6 (Join the pilot, Try the check-in yourself, syllabus form).
 

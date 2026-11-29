@@ -43,3 +43,4 @@
 - Faculty Development hero lead and demo note rewritten; Section 4 (Why early) intro, both cards and quote rewritten, quote source on its own line (styles v1.22).
 - Faculty Development hero: second sentence now "Bring in your college's student support ecosystem."
 - Faculty Development hero: "Start with one class, then bring in your college's student support ecosystem."
+- Syllabus statement form moved off Grigora: `syllabus_signups` table and `syllabus-signup` Edge Function in campus-mind-mvp (reuses the Resend setup), coded form block `home/07-syllabus-form.html` (id get-started). Tested live from campusmind.org: validation, spam trap, save and admin alert; test row deleted.
