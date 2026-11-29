@@ -39,3 +39,4 @@
 - About Section 4 (Who we are) as 1x2x2: founder; Campus Advisory Panel founding members (Reva Wittenberg, initials until a photo; Lorenzo Ortega); advisors (Mario Gorito, Obi Baratt). Heading now mentions campus leaders. Styles v1.21.
 - Reva's photo added to About Section 4, embedded in the block (6 KB WebP) because uploads to Grigora storage are blocked from Claude's workspace; source in `assets/people/`.
 - About Section 4: Reva's photo now loads from Grigora Files (rwittenberg-9hrfv1.avif) instead of being embedded; CAP link reads "Apply to join".
+- About v2 live (checked: six sections, new title and description, Reva's photo, Apply to join). Faculty Development Section 1 jump script now handles any #section link, so About's "Apply to join" lands on the Advisory Panel.

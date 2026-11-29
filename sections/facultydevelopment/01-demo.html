@@ -29,8 +29,8 @@
 (function(){
   var v=document.querySelector('#cm-fd-01-demo video');
   if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
-  /* Grigora builds the page after the browser tries the jump, so retry the jump once the page has loaded. */
-  function jump(){if(location.hash==='#cm-fd-01-demo'){var s=document.getElementById('cm-fd-01-demo');if(s)s.scrollIntoView({block:'start'});}}
+  /* Grigora builds the page after the browser tries the jump, so retry it once the page has loaded. Works for any #section link to this page. */
+  function jump(){var id=decodeURIComponent(location.hash.slice(1));var s=id&&document.getElementById(id);if(s)s.scrollIntoView({block:'start'});}
   window.addEventListener('load',function(){setTimeout(jump,300);});
   window.addEventListener('hashchange',jump);
 })();
