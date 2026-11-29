@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-11-29: Drafts for a new /campuses page: mind map hero and cohort-level campus view (sample data), in drafts/campuses/.
+
 ## 2026-11-27
 
 - Section system started. Home page rebuilt as coded sections: Hero, Sections 1 to 6. The syllabus form stays a native Grigora form.
