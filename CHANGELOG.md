@@ -42,3 +42,4 @@
 - About v2 live (checked: six sections, new title and description, Reva's photo, Apply to join). Faculty Development Section 1 jump script now handles any #section link, so About's "Apply to join" lands on the Advisory Panel.
 - Faculty Development hero lead and demo note rewritten; Section 4 (Why early) intro, both cards and quote rewritten, quote source on its own line (styles v1.22).
 - Faculty Development hero: second sentence now "Bring in your college's student support ecosystem."
+- Faculty Development hero: "Start with one class, then bring in your college's student support ecosystem."
