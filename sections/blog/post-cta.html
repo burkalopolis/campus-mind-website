@@ -6,15 +6,29 @@
       <li class="card">
         <div class="eyebrow">For faculty or staff</div>
         <h3>Run a class check-in</h3>
-        <p>A private check-in your students take on their phones in about 5 minutes. You see anonymous class totals only. Free during the winter/spring pilot.</p>
-        <a class="btn btn-primary" href="https://campusmind.io/joinpilot" target="_top">Join the pilot</a>
+        <p>Take 5 minutes at the start of the semester for a whole-person class check-in. Fully anonymous, with class totals, discussion topics and campus resources picked for your class.</p>
+        <div class="actions" style="margin:0;justify-content:flex-start !important;gap:12px 24px">
+          <a class="btn btn-primary" href="/facultydevelopment/" target="_top" data-cta="blog_faculty_pilot">See how the free pilot works</a>
+          <a class="link" href="/facultydevelopment/#cm-fd-01-demo" target="_top" data-cta="blog_faculty_demo">Watch the 35-second demo →</a>
+        </div>
       </li>
       <li class="card">
         <div class="eyebrow">For students or peers</div>
         <h3>Check in on yourself</h3>
-        <p>40 quick statements on your whole-person wellbeing as a college student. No name needed. Your results come right away, matched to campus resources that fit.</p>
-        <a class="btn btn-secondary" href="https://campusmind.io/" target="_top">Check in now (anonymous)</a>
+        <p>Quick and private check-in on your whole-person wellbeing as a college student. No name needed. Your results come right away, matched to campus resources that fit.</p>
+        <div class="actions" style="margin:0;justify-content:flex-start !important;gap:12px 24px">
+          <a class="btn btn-secondary" href="/students/" target="_top" data-cta="blog_student_checkin">Try the free check-in</a>
+        </div>
       </li>
     </ul>
   </div>
 </section>
+<script>
+(function(){
+  var s=document.getElementById('cm-blog-cta'); if(!s) return;
+  /* Count which button readers use, and from which post. */
+  s.querySelectorAll('[data-cta]').forEach(function(a){
+    a.addEventListener('click',function(){if(window.gtag)gtag('event','blog_cta_click',{cta:a.getAttribute('data-cta'),post:location.pathname});});
+  });
+})();
+</script>

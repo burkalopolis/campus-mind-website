@@ -1,6 +1,7 @@
 # Changelog
 
 - 2026-11-29: Drafts for a new /campuses page: mind map hero and cohort-level campus view (sample data), in drafts/campuses/.
+- 2026-11-30: Blog post call to action now points to Faculty Development (pilot, demo) and the Students page (check-in), with click tracking.
 - 2026-11-29: Brand data for Google (`snippets/brand-schema.html`), for the site-wide head.
 - 2026-11-29: Campuses page (`/campuses/`) built as coded sections: Hero (mind map) + 6. Styles v1.31 (mind map, views, comparison table, FAQ, choice cards). Request form posts to a new `campus-request` function (written, not yet deployed).
 
