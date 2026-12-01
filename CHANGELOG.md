@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-30: Home Section 2: "You're the connector." in blue; new lead (refer in crisis, start earlier with a live class check-in).
 - 2026-11-30: Home Section 1 lead now names the problem (office hour becomes a counseling session; worrying behavior in class; little to no training).
 - 2026-11-30: Home Sections 1 to 3 get motion (styles v1.33): Sound familiar cards fade up in turn; How it works steps are coded screens (dots tick, wheel spins, bubbles pop in) joined by a drawn line, replacing the three step images; Who sees what shows full detail for the student, a 1-to-5 counter that unlocks class bars for faculty, and a count-up total for the campus (sample numbers). Each plays once in view, under 2 seconds, and is off with reduced motion.
 - 2026-11-30: Home hero: new headline and 2-minute sub-line, "Watch the 30-second demo", pilot line; wheel video (assets/home/) replaces the phone picture, with "What your students see" and a Pause button. Poster and WebM served from Grigora; MP4 fallback pending upload. Styles v1.32.
