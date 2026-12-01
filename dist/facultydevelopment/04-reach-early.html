@@ -400,24 +400,92 @@
 .cmw.mo-ready .ws-week i[class]{transform:scale(0)}
 .cmw.mo-in .ws-week i[class]{transform:scale(1);transition:transform .3s ease}
 .cmw.mo-in .ws-week span:nth-child(1) i{transition-delay:.9s}.cmw.mo-in .ws-week span:nth-child(2) i{transition-delay:1.05s}.cmw.mo-in .ws-week span:nth-child(3) i{transition-delay:1.2s}.cmw.mo-in .ws-week span:nth-child(4) i{transition-delay:1.35s}
+.cmw .tl{position:relative;margin:40px 0 0;padding:58px 0 112px}.cmw #cm-fd-04-early h2{text-wrap:balance}
+.cmw .tl-bar{position:relative;height:12px;border-radius:999px;background:var(--mist)}
+.cmw .tl-early{position:absolute;left:0;top:0;bottom:0;width:19%;border-radius:999px;background:var(--blue);transform-origin:left center}
+.cmw .tl-late{position:absolute;left:44%;right:0;top:0;bottom:0;border-radius:999px;background:repeating-linear-gradient(135deg,#C4CAD6 0 6px,#DCE1EA 6px 12px)}
+.cmw .tl-items{list-style:none;margin:0;padding:0}
+.cmw .tl-mark{position:absolute;top:0;left:var(--at);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;font-size:13px;white-space:nowrap}
+.cmw .tl-mark b{font-weight:700;color:var(--night)}
+.cmw .tl-mark::after{content:"";width:2px;height:22px;margin-top:6px;background:var(--night)}
+.cmw .tl-end{transform:translateX(-100%);align-items:flex-end}
+.cmw .tl-weeks{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;font-weight:700;color:var(--ink)}
+.cmw .tl-zone{position:absolute;top:120px;left:var(--at);max-width:300px;padding-left:12px;border-left:4px solid var(--blue)}
+.cmw .tl-zone b{display:block;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:18px;color:var(--blue)}
+.cmw .tl-zone span{display:block;font-size:15px;color:var(--night)}
+.cmw .tl-z-late{border-left-color:#AEB5C4}.cmw .tl-z-late b{color:var(--ink)}
+.cmw .tl-note{margin:0 !important;font-size:13px;color:var(--ink)}
+.cmw .vs{margin-top:28px;display:grid;gap:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.cmw .vs-row{display:grid;grid-template-columns:1fr 1.2fr 1.2fr}
+.cmw .vs-row>span{padding:14px 18px;font-size:16px;border-top:1px solid var(--line)}
+.cmw .vs-row:first-child>span{border-top:0}
+.cmw .vs-row>span:first-child{font-weight:700;color:var(--ink);background:var(--white)}
+.cmw .vs-e{background:#E3EAF4;color:var(--night);font-weight:700}
+.cmw .vs-l{background:#F2F3F6;color:var(--ink)}
+.cmw .vs-head>span{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:17px;font-weight:800}
+.cmw .vs-head .vs-e{background:var(--blue);color:#fff}.cmw .vs-head .vs-l{background:#C9CED9;color:var(--night)}
+.cmw .vs-note{margin:12px 0 0 !important;font-size:14px;color:var(--ink);text-align:right}
+.cmw #cm-fd-04-early .banner{margin-top:40px}
+@media (max-width:760px){
+.cmw .tl{padding:0}
+.cmw .tl-bar,.cmw .tl-weeks{display:none}
+.cmw .tl-items{position:relative;padding-left:22px;border-left:3px solid var(--mist)}
+.cmw .tl-mark,.cmw .tl-zone{position:relative;top:auto;left:auto;transform:none;max-width:none;margin:0 0 14px;white-space:normal}
+.cmw .tl-mark{flex-direction:row;font-size:14px}
+.cmw .tl-mark::after{display:none}
+.cmw .tl-mark::before{content:"";position:absolute;left:-29px;top:6px;width:11px;height:11px;border-radius:999px;background:var(--night)}
+.cmw .tl-zone{padding:10px 12px;border-left:0;border-radius:10px;background:#E3EAF4}
+.cmw .tl-z-late{background:#F2F3F6}
+.cmw .tl-note{margin-top:8px !important}
+.cmw .vs-row{grid-template-columns:1fr 1fr 1fr}.cmw .vs-row>span{padding:10px 10px;font-size:14px}.cmw .vs-head>span{font-size:14px}
+.cmw .vs-note{text-align:left}}
+.cmw.mo-ready .tl-early{transform:scaleX(0)}
+.cmw.mo-in .tl-early{transform:scaleX(1);transition:transform .7s ease .1s}
+.cmw.mo-ready .tl-late,.cmw.mo-ready .tl-zone{opacity:0}
+.cmw.mo-in .tl-z-early{opacity:1;transition:opacity .4s ease .5s}
+.cmw.mo-in .tl-late,.cmw.mo-in .tl-z-late{opacity:1;transition:opacity .5s ease 1.2s}
+.cmw.mo-ready .tl-mark{opacity:0;margin-top:-10px}
+.cmw.mo-in .tl-mark{opacity:1;margin-top:0;transition:opacity .3s ease,margin-top .3s ease;transition-delay:calc(.4s + var(--i)*.25s)}
+.cmw.mo-ready .vs-row{opacity:0}
+.cmw.mo-in .vs-row{opacity:1;transition:opacity .4s ease 1.4s}
 </style>
 <section class="cmw bg-white" id="cm-fd-04-early" aria-labelledby="cm-fd-early-title">
   <div class="wrap">
     <p class="eyebrow">Why early</p>
-    <h2 id="cm-fd-early-title">Reach students before small worries grow.</h2>
+    <h2 id="cm-fd-early-title">By the time you refer, it's late. <span class="accent">Start before there's a reason to.</span></h2>
     <div class="measure">
-      <p>Most students wait to ask for help until something has already gone wrong. A quick check-in early in the term lets them name what feels heavy while it's still small.</p>
+      <p>Early-alert flags and referrals are built for when something has already gone wrong: missed classes, a failed exam, a student in distress. By then, it's often too late. A class check-in in the first weeks gives students a way to name what feels heavy while there's still time to adjust.</p>
     </div>
-    <ul class="cards two">
-      <li class="card">
-        <h3>In the first week of class</h3>
-        <p>Add the syllabus statement and run a class check-in in week 1. Students learn you're someone they can talk to before the first assignment is due.</p>
-      </li>
-      <li class="card">
-        <h3>When students start something new</h3>
-        <p>A first semester, a first year in campus housing, a transfer or a move far from home. These are the moments students most need to know where to start.</p>
-      </li>
-    </ul>
+    <div class="tl" role="img" aria-label="A 16-week semester. A check-in happens in the first weeks, before the add/drop deadline. Flags and referrals usually come after week 7, after midterms, close to the withdrawal deadline and finals.">
+      <div class="tl-bar" aria-hidden="true"><span class="tl-early"></span><span class="tl-late"></span></div>
+      <ol class="tl-items" aria-hidden="true">
+        <li class="tl-zone tl-z-early" style="--at:0%"><b>Check-in</b><span>Students name what feels heavy and find support.</span></li>
+        <li class="tl-mark" style="--at:15%;--i:0"><b>Add/drop deadline</b></li>
+        <li class="tl-zone tl-z-late" style="--at:44%"><b>Flag or referral</b><span>Something has already happened.</span></li>
+        <li class="tl-mark" style="--at:50%;--i:1"><b>Midterms</b></li>
+        <li class="tl-mark" style="--at:72%;--i:2"><b>Withdrawal deadline</b></li>
+        <li class="tl-mark tl-end" style="--at:100%;--i:3"><b>Finals</b></li>
+      </ol>
+      <div class="tl-weeks" aria-hidden="true"><span>Week 1</span><span>Week 8</span><span>Week 16</span></div>
+    </div>
+    <p class="tl-note">A typical 16-week semester. Deadlines vary by campus.</p>
+    <div class="vs" role="table" aria-label="Early check-in compared with a late flag or referral">
+      <div class="vs-row vs-head" role="row"><span role="columnheader"></span><span class="vs-e" role="columnheader">Early: a check-in</span><span class="vs-l" role="columnheader">Late: a flag or referral</span></div>
+      <div class="vs-row" role="row"><span role="rowheader">Who starts it</span><span class="vs-e" role="cell">The student</span><span class="vs-l" role="cell">You, or the system</span></div>
+      <div class="vs-row" role="row"><span role="rowheader">What's happened</span><span class="vs-e" role="cell">A worry</span><span class="vs-l" role="cell">A problem</span></div>
+      <div class="vs-row" role="row"><span role="rowheader">Options</span><span class="vs-e" role="cell">Many</span><span class="vs-l" role="cell">Few</span></div>
+      <div class="vs-row" role="row"><span role="rowheader">What you hear back</span><span class="vs-e" role="cell">They come to you</span><span class="vs-l" role="cell">Often nothing</span></div>
+    </div>
+    <p class="vs-note">Referrals still matter. For urgent concerns, follow your campus process. Campus Mind doesn't replace it, and never flags students.</p>
     <div class="banner">"Make sure you have support systems in place to help you be successful in this program."<span class="source">A Sacramento State nursing faculty leader, to students before day one</span></div>
   </div>
 </section>
+<script>
+(function(){
+  var s=document.getElementById('cm-fd-04-early');if(!s||!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  s.classList.add('mo-ready');
+  var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){s.classList.add('mo-in');io.disconnect();}},{threshold:.15});
+  io.observe(s);
+})();
+</script>

@@ -400,6 +400,54 @@
 .cmw.mo-ready .ws-week i[class]{transform:scale(0)}
 .cmw.mo-in .ws-week i[class]{transform:scale(1);transition:transform .3s ease}
 .cmw.mo-in .ws-week span:nth-child(1) i{transition-delay:.9s}.cmw.mo-in .ws-week span:nth-child(2) i{transition-delay:1.05s}.cmw.mo-in .ws-week span:nth-child(3) i{transition-delay:1.2s}.cmw.mo-in .ws-week span:nth-child(4) i{transition-delay:1.35s}
+.cmw .tl{position:relative;margin:40px 0 0;padding:58px 0 112px}.cmw #cm-fd-04-early h2{text-wrap:balance}
+.cmw .tl-bar{position:relative;height:12px;border-radius:999px;background:var(--mist)}
+.cmw .tl-early{position:absolute;left:0;top:0;bottom:0;width:19%;border-radius:999px;background:var(--blue);transform-origin:left center}
+.cmw .tl-late{position:absolute;left:44%;right:0;top:0;bottom:0;border-radius:999px;background:repeating-linear-gradient(135deg,#C4CAD6 0 6px,#DCE1EA 6px 12px)}
+.cmw .tl-items{list-style:none;margin:0;padding:0}
+.cmw .tl-mark{position:absolute;top:0;left:var(--at);transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;font-size:13px;white-space:nowrap}
+.cmw .tl-mark b{font-weight:700;color:var(--night)}
+.cmw .tl-mark::after{content:"";width:2px;height:22px;margin-top:6px;background:var(--night)}
+.cmw .tl-end{transform:translateX(-100%);align-items:flex-end}
+.cmw .tl-weeks{display:flex;justify-content:space-between;margin-top:8px;font-size:12px;font-weight:700;color:var(--ink)}
+.cmw .tl-zone{position:absolute;top:120px;left:var(--at);max-width:300px;padding-left:12px;border-left:4px solid var(--blue)}
+.cmw .tl-zone b{display:block;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:18px;color:var(--blue)}
+.cmw .tl-zone span{display:block;font-size:15px;color:var(--night)}
+.cmw .tl-z-late{border-left-color:#AEB5C4}.cmw .tl-z-late b{color:var(--ink)}
+.cmw .tl-note{margin:0 !important;font-size:13px;color:var(--ink)}
+.cmw .vs{margin-top:28px;display:grid;gap:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.cmw .vs-row{display:grid;grid-template-columns:1fr 1.2fr 1.2fr}
+.cmw .vs-row>span{padding:14px 18px;font-size:16px;border-top:1px solid var(--line)}
+.cmw .vs-row:first-child>span{border-top:0}
+.cmw .vs-row>span:first-child{font-weight:700;color:var(--ink);background:var(--white)}
+.cmw .vs-e{background:#E3EAF4;color:var(--night);font-weight:700}
+.cmw .vs-l{background:#F2F3F6;color:var(--ink)}
+.cmw .vs-head>span{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:17px;font-weight:800}
+.cmw .vs-head .vs-e{background:var(--blue);color:#fff}.cmw .vs-head .vs-l{background:#C9CED9;color:var(--night)}
+.cmw .vs-note{margin:12px 0 0 !important;font-size:14px;color:var(--ink);text-align:right}
+.cmw #cm-fd-04-early .banner{margin-top:40px}
+@media (max-width:760px){
+.cmw .tl{padding:0}
+.cmw .tl-bar,.cmw .tl-weeks{display:none}
+.cmw .tl-items{position:relative;padding-left:22px;border-left:3px solid var(--mist)}
+.cmw .tl-mark,.cmw .tl-zone{position:relative;top:auto;left:auto;transform:none;max-width:none;margin:0 0 14px;white-space:normal}
+.cmw .tl-mark{flex-direction:row;font-size:14px}
+.cmw .tl-mark::after{display:none}
+.cmw .tl-mark::before{content:"";position:absolute;left:-29px;top:6px;width:11px;height:11px;border-radius:999px;background:var(--night)}
+.cmw .tl-zone{padding:10px 12px;border-left:0;border-radius:10px;background:#E3EAF4}
+.cmw .tl-z-late{background:#F2F3F6}
+.cmw .tl-note{margin-top:8px !important}
+.cmw .vs-row{grid-template-columns:1fr 1fr 1fr}.cmw .vs-row>span{padding:10px 10px;font-size:14px}.cmw .vs-head>span{font-size:14px}
+.cmw .vs-note{text-align:left}}
+.cmw.mo-ready .tl-early{transform:scaleX(0)}
+.cmw.mo-in .tl-early{transform:scaleX(1);transition:transform .7s ease .1s}
+.cmw.mo-ready .tl-late,.cmw.mo-ready .tl-zone{opacity:0}
+.cmw.mo-in .tl-z-early{opacity:1;transition:opacity .4s ease .5s}
+.cmw.mo-in .tl-late,.cmw.mo-in .tl-z-late{opacity:1;transition:opacity .5s ease 1.2s}
+.cmw.mo-ready .tl-mark{opacity:0;margin-top:-10px}
+.cmw.mo-in .tl-mark{opacity:1;margin-top:0;transition:opacity .3s ease,margin-top .3s ease;transition-delay:calc(.4s + var(--i)*.25s)}
+.cmw.mo-ready .vs-row{opacity:0}
+.cmw.mo-in .vs-row{opacity:1;transition:opacity .4s ease 1.4s}
 </style>
 <section class="cmw bg-cream" id="cm-home-02-familiar" aria-labelledby="cm-home-familiar-title">
   <div class="wrap">
