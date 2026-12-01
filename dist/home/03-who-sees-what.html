@@ -277,28 +277,117 @@
 @media (max-width:600px){.cmw .choices{grid-template-columns:1fr}.cmw .fields{grid-template-columns:1fr}}
 .cmw .choices legend .req{color:#B3261E;margin-left:2px}
 .cmw .hero-phone{margin:0 auto}.cmw .hero-phone video{aspect-ratio:680/1400;background:var(--white)}.cmw .hero-phone figcaption{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px;font-size:14px;font-weight:700;color:var(--ink);white-space:nowrap}.cmw .vid-toggle{min-height:32px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font:inherit;font-size:13px;color:var(--night);cursor:pointer}.cmw .vid-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.cmw.mo-ready .mo-rise>li{opacity:0;transform:translateY(16px)}
+.cmw.mo-in .mo-rise>li{opacity:1;transform:none;transition:opacity .5s ease,transform .5s ease}
+.cmw.mo-in .mo-rise>li:nth-child(2){transition-delay:.15s}.cmw.mo-in .mo-rise>li:nth-child(3){transition-delay:.3s}
+.cmw .mo-steps{position:relative}
+.cmw .mo-steps .step{position:relative;display:flex;flex-direction:column;align-items:center}
+.cmw .mo-num{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:999px;background:var(--blue);color:#fff;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-weight:800;font-size:16px;margin:0 0 16px;box-shadow:0 0 0 6px var(--white)}
+.cmw .mo-steps::before{content:"";position:absolute;top:17px;left:16.66%;right:16.66%;border-top:2px dashed var(--line);transform-origin:left center}
+.cmw .mo-screen{width:100%;max-width:300px;height:280px;border:1px solid var(--line);border-radius:20px;background:var(--white);box-shadow:0 8px 24px rgba(46,48,96,.08);padding:20px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.cmw .mo-q{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-weight:800;font-size:17px;margin:0 !important;text-align:center}
+.cmw .mo-dots{display:grid;grid-template-columns:repeat(4,36px);gap:12px 16px}
+.cmw .mo-dots span{position:relative;width:36px;height:36px;border-radius:999px}
+.cmw .mo-tick{box-shadow:0 0 0 3px var(--white),0 0 0 5px var(--night)}
+.cmw .mo-tick::after{content:"";position:absolute;left:12px;top:8px;width:9px;height:15px;border:solid var(--night);border-width:0 3px 3px 0;transform:rotate(45deg)}
+.cmw .mo-picked{display:flex;gap:8px;margin:0 !important}
+.cmw .mo-picked span{padding:2px 10px;border-radius:999px;background:var(--cream);font-size:13px;font-weight:700}
+.cmw .mo-wheel{width:170px;height:170px}
+.cmw .mo-spin{transform-box:view-box;transform-origin:100px 112px;transform:rotate(-36deg)}
+.cmw .mo-result{display:flex;align-items:center;gap:8px;margin:0 !important;padding:6px 14px;border-radius:999px;background:var(--cream);font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-weight:800;font-size:15px}
+.cmw .mo-result span{width:12px;height:12px;border-radius:999px}
+.cmw .mo-result b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--blue);color:#fff;font-size:12px}
+.cmw .mo-chat{align-items:stretch}
+.cmw .mo-bubble{max-width:85%;margin:0 !important;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.4}
+.cmw .mo-them{align-self:flex-start;background:var(--cream);border-bottom-left-radius:4px}
+.cmw .mo-you{align-self:flex-end;background:#E3EAF4;border-bottom-right-radius:4px}
+.cmw .mo-steps .step-label{margin-top:16px}
+.cmw.mo-ready .mo-steps::before{transform:scaleX(0)}
+.cmw.mo-in .mo-steps::before{transform:scaleX(1);transition:transform 1.2s ease}
+.cmw.mo-ready .mo-tick{box-shadow:none}.cmw.mo-ready .mo-tick::after{opacity:0}.cmw.mo-ready .mo-picked span{opacity:0}
+.cmw.mo-in .mo-tick{box-shadow:0 0 0 3px var(--white),0 0 0 5px var(--night);transition:box-shadow .25s ease .2s}
+.cmw.mo-in .mo-tick::after{opacity:1;transition:opacity .2s ease .3s}
+.cmw.mo-in .mo-t2{transition-delay:.55s}.cmw.mo-in .mo-t2::after{transition-delay:.65s}
+.cmw.mo-in .mo-picked span{opacity:1;transition:opacity .3s ease .4s}.cmw.mo-in .mo-picked span+span{transition-delay:.75s}
+.cmw.mo-ready .mo-spin{transform:rotate(-576deg)}.cmw.mo-ready .mo-result{opacity:0;transform:translateY(8px)}
+.cmw.mo-in .mo-spin{transform:rotate(-36deg);transition:transform 1.3s cubic-bezier(.2,.7,.2,1) .35s}
+.cmw.mo-in .mo-result{opacity:1;transform:none;transition:opacity .3s ease 1.55s,transform .3s ease 1.55s}
+.cmw.mo-ready .mo-bubble{opacity:0;transform:translateY(10px) scale(.96)}
+.cmw.mo-in .mo-bubble{opacity:1;transform:none;transition:opacity .3s ease 1.1s,transform .3s ease 1.1s}.cmw.mo-in .mo-you{transition-delay:1.5s}
+@media (max-width:900px){.cmw .mo-steps::before{display:none}.cmw .mo-steps .step + .step{padding-top:40px}}
+.cmw .mo-who>li{position:relative}
+.cmw .mo-viz{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--mist);min-height:112px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.cmw .mo-viz p{display:flex;align-items:center;gap:8px;margin:0 !important;font-size:15px;font-weight:700}
+.cmw .mo-viz p span{width:12px;height:12px;border-radius:999px;flex:0 0 12px}
+.cmw .mo-full b{margin-left:auto;color:var(--blue)}
+.cmw .mo-open{color:var(--blue)}
+.cmw .mo-count b,.cmw .mo-big b{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.cmw .mo-bars{display:flex;align-items:flex-end;gap:8px;height:52px}
+.cmw .mo-bars span{flex:1;height:var(--h);border-radius:4px 4px 0 0;transform-origin:bottom}
+.cmw .mo-big{font-size:15px}.cmw .mo-big b{font-size:30px;line-height:1;color:var(--night)}
+.cmw .mo-sample{margin:12px 0 0 !important;text-align:right;font-size:13px;color:var(--ink)}
+@media (min-width:901px){.cmw .mo-who>li+li::before{content:"";position:absolute;left:-17px;top:50%;width:10px;height:10px;border:solid var(--blue);border-width:2px 2px 0 0;transform:translateY(-50%) rotate(45deg)}}
+.cmw.mo-ready .mo-who>li+li::before{opacity:0}
+.cmw.mo-in .mo-who>li:nth-child(2)::before{opacity:1;transition:opacity .3s ease .2s}.cmw.mo-in .mo-who>li:nth-child(3)::before{opacity:1;transition:opacity .3s ease .6s}
+.cmw.mo-ready .mo-full p{opacity:0}.cmw.mo-in .mo-full p{opacity:1;transition:opacity .3s ease}.cmw.mo-in .mo-full p:nth-child(2){transition-delay:.12s}.cmw.mo-in .mo-full p:nth-child(3){transition-delay:.24s}
+.cmw.mo-ready .mo-bars span{transform:scaleY(0)}
+.cmw.mo-unlock .mo-bars span{transform:scaleY(1);transition:transform .5s ease}
+.cmw.mo-in .mo-shield svg{animation:cm-pulse .6s ease 1.6s 1}
+@keyframes cm-pulse{50%{transform:scale(1.25)}}
 </style>
 <section class="cmw bg-mist" id="cm-home-04-who-sees" aria-labelledby="cm-home-who-title">
   <div class="wrap">
     <p class="eyebrow">Who sees what</p>
     <h2 id="cm-home-who-title">Students own their information.</h2>
-    <ul class="cards">
+    <ul class="cards mo-who">
       <li class="card">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg></span>
         <h3>The student</h3>
         <p>Everything: what feels heavy, any closer look and the resources they open. It's theirs to keep, and theirs to share.</p>
+        <div class="mo-viz mo-full" aria-hidden="true">
+          <p><span class="d-emotional"></span>Emotional<b>✓</b></p>
+          <p><span class="d-financial"></span>Financial<b>✓</b></p>
+          <p class="mo-open">Opened: Talk to a counselor ↗</p>
+        </div>
       </li>
       <li class="card">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M8 20h8M12 16v4"/></svg></span>
         <h3>You, the faculty</h3>
         <p>No individual results, ever. If your class checks in together, you see anonymous class totals once at least 5 students take part.</p>
+        <div class="mo-viz mo-class" aria-hidden="true">
+          <p class="mo-count"><b class="mo-n">5</b> of 5 checked in</p>
+          <div class="mo-bars">
+            <span class="d-emotional" style="--h:80%"></span><span class="d-financial" style="--h:62%"></span><span class="d-physical" style="--h:45%"></span><span class="d-social" style="--h:30%"></span><span class="d-occupational" style="--h:22%"></span>
+          </div>
+        </div>
       </li>
       <li class="card">
         <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V10M19 21V10M9 21v-6M15 21v-6M2 10l10-6 10 6"/></svg></span>
         <h3>The campus</h3>
         <p>Anonymous totals only, such as how many students picked Financial this term. Never names.</p>
+        <div class="mo-viz mo-total" aria-hidden="true">
+          <p><span class="d-financial"></span>Financial</p>
+          <p class="mo-big"><b class="mo-c" data-to="128">128</b> this term</p>
+        </div>
       </li>
     </ul>
-    <p class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/></svg>Designed so students stay in control. No one is flagged.</p>
+    <p class="mo-sample">Sample numbers</p>
+    <p class="note mo-shield"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/></svg>Designed so students stay in control. No one is flagged.</p>
   </div>
 </section>
+<script>
+(function(){
+  var s=document.getElementById('cm-home-04-who-sees');if(!s||!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var n=s.querySelector('.mo-n'),c=s.querySelector('.mo-c'),to=+c.getAttribute('data-to');
+  s.classList.add('mo-ready');n.textContent='1';c.textContent='0';
+  function go(){
+    s.classList.add('mo-in');
+    var k=1,t=setInterval(function(){k++;n.textContent=k;if(k>=5){clearInterval(t);s.classList.add('mo-unlock');}},170);
+    var t0=null;function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/1100,1);c.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step);}
+    setTimeout(function(){requestAnimationFrame(step);},500);
+  }
+  var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();io.disconnect();}},{threshold:.12});
+  io.observe(s);
+})();
+</script>
