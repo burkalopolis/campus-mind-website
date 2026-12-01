@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-30: Home Section 2 step 3: chat bubbles replaced by the class screen (QR code inside the eight-color wheel, live count to 18 checked in). Styles v1.34.
 - 2026-11-30: Home Section 2: "You're the connector." in blue; new lead (refer in crisis, start earlier with a live class check-in).
 - 2026-11-30: Home Section 1 lead now names the problem (office hour becomes a counseling session; worrying behavior in class; little to no training).
 - 2026-11-30: Home Sections 1 to 3 get motion (styles v1.33): Sound familiar cards fade up in turn; How it works steps are coded screens (dots tick, wheel spins, bubbles pop in) joined by a drawn line, replacing the three step images; Who sees what shows full detail for the student, a 1-to-5 counter that unlocks class bars for faculty, and a count-up total for the campus (sample numbers). Each plays once in view, under 2 seconds, and is off with reduced motion.

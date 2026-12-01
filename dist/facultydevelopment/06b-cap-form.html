@@ -297,10 +297,6 @@
 .cmw .mo-result{display:flex;align-items:center;gap:8px;margin:0 !important;padding:6px 14px;border-radius:999px;background:var(--cream);font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-weight:800;font-size:15px}
 .cmw .mo-result span{width:12px;height:12px;border-radius:999px}
 .cmw .mo-result b{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:999px;background:var(--blue);color:#fff;font-size:12px}
-.cmw .mo-chat{align-items:stretch}
-.cmw .mo-bubble{max-width:85%;margin:0 !important;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.4}
-.cmw .mo-them{align-self:flex-start;background:var(--cream);border-bottom-left-radius:4px}
-.cmw .mo-you{align-self:flex-end;background:#E3EAF4;border-bottom-right-radius:4px}
 .cmw .mo-steps .step-label{margin-top:16px}
 .cmw.mo-ready .mo-steps::before{transform:scaleX(0)}
 .cmw.mo-in .mo-steps::before{transform:scaleX(1);transition:transform 1.2s ease}
@@ -312,8 +308,6 @@
 .cmw.mo-ready .mo-spin{transform:rotate(-576deg)}.cmw.mo-ready .mo-result{opacity:0;transform:translateY(8px)}
 .cmw.mo-in .mo-spin{transform:rotate(-36deg);transition:transform 1.3s cubic-bezier(.2,.7,.2,1) .35s}
 .cmw.mo-in .mo-result{opacity:1;transform:none;transition:opacity .3s ease 1.55s,transform .3s ease 1.55s}
-.cmw.mo-ready .mo-bubble{opacity:0;transform:translateY(10px) scale(.96)}
-.cmw.mo-in .mo-bubble{opacity:1;transform:none;transition:opacity .3s ease 1.1s,transform .3s ease 1.1s}.cmw.mo-in .mo-you{transition-delay:1.5s}
 @media (max-width:900px){.cmw .mo-steps::before{display:none}.cmw .mo-steps .step + .step{padding-top:40px}}
 .cmw .mo-who>li{position:relative}
 .cmw .mo-viz{margin-top:16px;padding:14px 16px;border-radius:12px;background:var(--mist);min-height:112px;display:flex;flex-direction:column;justify-content:center;gap:6px}
@@ -334,6 +328,13 @@
 .cmw.mo-unlock .mo-bars span{transform:scaleY(1);transition:transform .5s ease}
 .cmw.mo-in .mo-shield svg{animation:cm-pulse .6s ease 1.6s 1}
 @keyframes cm-pulse{50%{transform:scale(1.25)}}
+.cmw .mo-join{width:170px;height:170px}
+.cmw .mo-live{display:flex;align-items:center;gap:6px;margin:0 !important;font-size:15px;font-weight:700}
+.cmw .mo-live b{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-variant-numeric:tabular-nums;min-width:1.2em;text-align:right}
+.cmw .mo-live span{width:8px;height:8px;border-radius:999px;background:#3E9B5C}
+.cmw.mo-ready .mo-arc{opacity:0}
+.cmw.mo-in .mo-arc{opacity:1;transition:opacity .25s ease calc(1s + var(--i)*.08s)}
+.cmw.mo-in .mo-live span{animation:cm-pulse .6s ease 1.9s 1}
 </style>
 <section class="cmw bg-mist" id="join-CAP" aria-label="Apply to join the Campus Advisory Panel">
   <div class="wrap" style="padding-top:16px">
