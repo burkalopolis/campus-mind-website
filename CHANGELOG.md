@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-30: Home Section 2 steps reordered: 1 You lead a class check-in (QR), 2 They name what feels heavy, 3 They explore campus support; wheel now Financial, landing on Talk to a success advisor (Section 3 student card matches). Styles v1.35.
 - 2026-11-30: Home Section 2 step 3: chat bubbles replaced by the class screen (QR code inside the eight-color wheel, live count to 18 checked in). Styles v1.34.
 - 2026-11-30: Home Section 2: "You're the connector." in blue; new lead (refer in crisis, start earlier with a live class check-in).
 - 2026-11-30: Home Section 1 lead now names the problem (office hour becomes a counseling session; worrying behavior in class; little to no training).
