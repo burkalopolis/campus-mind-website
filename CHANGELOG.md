@@ -1,6 +1,6 @@
 # Changelog
 
-- 2026-11-30: Home hero: new headline and 2-minute sub-line, "Watch the 30-second demo", pilot line; wheel video (assets/home/) replaces the phone picture, with "What your students see" and a Pause button. Video URLs are placeholders until the files are on Grigora. Styles v1.32.
+- 2026-11-30: Home hero: new headline and 2-minute sub-line, "Watch the 30-second demo", pilot line; wheel video (assets/home/) replaces the phone picture, with "What your students see" and a Pause button. Poster and WebM served from Grigora; MP4 fallback pending upload. Styles v1.32.
 - 2026-11-29: Drafts for a new /campuses page: mind map hero and cohort-level campus view (sample data), in drafts/campuses/.
 - 2026-11-30: Blog post call to action now points to Faculty Development (pilot, demo) and the Students page (check-in), with click tracking.
 - 2026-11-29: Brand data for Google (`snippets/brand-schema.html`), for the site-wide head.
