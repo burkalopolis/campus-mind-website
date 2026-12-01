@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-30: Faculty Development What we heard and Ways to start redesigned (styles v1.37). What we heard: blue second half of heading, proof strip (20 interviews count-up), pattern tags, gold quote marks, a program-ends diagram and a referral-goes-quiet diagram. Ways to start: steps rise left to right, pilot card in brand blue, dashed Coming next card, clock times, a syllabus page, the QR ring and a week of check-ins. Scroll-in motion, off with reduced motion.
 - 2026-11-30: Home Section 3 heading adds "Campuses learn what helps."; campus card now "which resources students open most this term" with a Most opened graphic; "Never names" dropped.
 - 2026-11-30: Home Section 3: graphic boxes pinned to the card bottoms at one height so they line up when wide; student box reads "Opened: Success advisor". Styles v1.36.
 - 2026-11-30: Home Section 2 steps reordered: 1 You lead a class check-in (QR), 2 They name what feels heavy, 3 They explore campus support; wheel now Financial, landing on Talk to a success advisor (Section 3 student card matches). Styles v1.35.
