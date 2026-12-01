@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-30: Faculty Development order changed in Grigora: closing call to action (Join the pilot / Campus Advisory Panel) now sits after See your class and before the panel details and form. Files renumbered to match (06-closing-cta, 07-advisory-panel, 07b-cap-form).
 - 2026-11-30: Faculty Development Why early rebuilt (styles v1.39): heading "By the time you refer, it's late. Start before there's a reason to."; semester timeline (check-in early; add/drop, midterms, withdrawal, finals; flag or referral late) and an early-vs-late comparison table replace the two cards; referral note; quote kept. Timeline stacks vertically on phones.
 - 2026-11-30: Faculty Development What we heard: proof strip now 6 live class check-ins, 100+ student check-ins, 4 patterns; intro spells out the National Science Foundation's I-Corps program.
 - 2026-11-30: Styles v1.38: Ways to start and What we heard card rules made more specific, because later blocks on the page (older style copies) were overriding them in Grigora (blue pilot card showed white).
