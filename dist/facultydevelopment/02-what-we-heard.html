@@ -406,11 +406,11 @@
     <p class="eyebrow">What we heard</p>
     <h2 id="cm-fd-heard-title">Faculty already do this work. <span class="accent">The structure around them doesn't hold.</span></h2>
     <div class="measure">
-      <p>Interviews with faculty and administrators across California, through NSF I-Corps, kept surfacing the same four patterns.</p>
+      <p>Through the National Science Foundation's I-Corps program, we talked with faculty and staff across California. Four patterns kept coming up.</p>
     </div>
     <ul class="wh-proof">
-      <li><b class="wh-n" data-to="20">20</b><span>faculty and staff interviews</span></li>
-      <li><b>NSF</b><span>I-Corps customer discovery</span></li>
+      <li><b class="wh-n" data-to="6">6</b><span>live class check-ins run</span></li>
+      <li><b class="wh-n" data-to="100" data-plus="+">100+</b><span>student check-ins</span></li>
       <li><b>4</b><span>patterns that kept coming up</span></li>
     </ul>
     <ul class="cards four wh-cards">
@@ -463,10 +463,12 @@
 (function(){
   var s=document.getElementById('cm-fd-02-heard');if(!s||!('IntersectionObserver' in window))return;
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  var n=s.querySelector('.wh-n'),to=+n.getAttribute('data-to');
-  s.classList.add('mo-ready');n.textContent='0';
+  var ns=[].slice.call(s.querySelectorAll('.wh-n'));
+  s.classList.add('mo-ready');ns.forEach(function(n){n.textContent='0';});
   function go(){s.classList.add('mo-in');var t0=null;
-    function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/900,1);n.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step);}
+    function step(ts){if(!t0)t0=ts;var p=Math.min((ts-t0)/900,1),e=1-Math.pow(1-p,3);
+      ns.forEach(function(n){n.textContent=Math.round(+n.getAttribute('data-to')*e)+(p<1?'':(n.getAttribute('data-plus')||''));});
+      if(p<1)requestAnimationFrame(step);}
     requestAnimationFrame(step);}
   var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){go();io.disconnect();}},{threshold:.12});
   io.observe(s);

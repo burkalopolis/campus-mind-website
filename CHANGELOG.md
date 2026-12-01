@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-30: Faculty Development What we heard: proof strip now 6 live class check-ins, 100+ student check-ins, 4 patterns; intro spells out the National Science Foundation's I-Corps program.
 - 2026-11-30: Styles v1.38: Ways to start and What we heard card rules made more specific, because later blocks on the page (older style copies) were overriding them in Grigora (blue pilot card showed white).
 - 2026-11-30: Faculty Development What we heard and Ways to start redesigned (styles v1.37). What we heard: blue second half of heading, proof strip (20 interviews count-up), pattern tags, gold quote marks, a program-ends diagram and a referral-goes-quiet diagram. Ways to start: steps rise left to right, pilot card in brand blue, dashed Coming next card, clock times, a syllabus page, the QR ring and a week of check-ins. Scroll-in motion, off with reduced motion.
 - 2026-11-30: Home Section 3 heading adds "Campuses learn what helps."; campus card now "which resources students open most this term" with a Most opened graphic; "Never names" dropped.
