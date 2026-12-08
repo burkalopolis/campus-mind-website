@@ -60,7 +60,7 @@ function confirmEmail(first: string, college: string, path: string) {
     <li style="margin:0 0 8px"><b>On the call</b>, we'll talk through your goals, which faculty might take part and the campus resources students should see.</li>
     <li style="margin:0"><b>Then we plan your start</b>, from onboarding faculty to sharing anonymous totals at the end of the term.</li>
   </ol>
-  ${P(`In the meantime, try the student check-in yourself at ${A("https://campusmind.io", "campusmind.io")} (about two minutes), or watch the ${A("https://www.campusmind.org/facultydevelopment/#cm-fd-01-demo", "35-second class demo")}. Faculty can also start on their own today: ${A("https://campusmind.io/joinpilot", "campusmind.io/joinpilot")}.`)}
+  ${P(`In the meantime, try the student check-in yourself at ${A("https://campusmind.io", "campusmind.io")} (about two minutes), or watch the ${A("https://www.campusmind.org/faculty/#cm-fd-01-demo", "35-second class demo")}. Faculty can also start on their own today: ${A("https://campusmind.io/joinpilot", "campusmind.io/joinpilot")}.`)}
   ${P("Questions before then? Just reply. I read every message.")}
   ${SIGN}`);
 }
