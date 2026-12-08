@@ -556,40 +556,22 @@
 .cmw .hx-q{margin:auto 0;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:28px;font-weight:800;line-height:1.3;color:var(--blue);text-wrap:balance}
 @media (max-width:600px){.cmw .hx-q{font-size:24px}}
 </style>
-<section class="cmw bg-cream" id="cm-fd-01-demo" aria-labelledby="cm-fd-demo-title">
+<section class="cmw bg-mist" id="cm-fd-matters" aria-labelledby="cm-fd-matters-title">
   <div class="wrap">
-    <p class="eyebrow">See it in a class</p>
-    <h2 id="cm-fd-demo-title">Check in together. See that no one is alone.</h2>
-    <div class="measure">
-      <p class="lead">In about 5 minutes of class time, students check in privately on their phones. Once at least 5 have checked in, your screen shows anonymous class totals, so everyone sees they're not alone.</p>
-    </div>
-    <div class="split-video">
-      <div>
-        <span class="pill" style="background:#fff">Live now · free during the winter/spring pilot</span>
-        <ol class="checklist">
-          <li><span class="num">1</span><div><h3>Create a class code</h3><p>Pilot faculty make one in My classes. It takes a minute.</p></div></li>
-          <li><span class="num">2</span><div><h3>Students scan and check in</h3><p>One QR code on the projector. 40 quick statements, no names.</p></div></li>
-          <li><span class="num">3</span><div><h3>Talk about what feels heavy</h3><p>Class totals come with prompts and campus resources to start the conversation.</p></div></li>
-        </ol>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://campusmind.io/joinpilot" target="_top">Try it in your class</a>
-        </div>
-        <div class="muted">You see class totals only, never anyone's answers.</div>
-      </div>
-      <figure class="video">
-        <video src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/videos/2026/12/1/slide4howitworksv9-p71smrsh.mp4#t=0.1" autoplay muted loop playsinline controls preload="metadata" aria-label="35-second demo of the Campus Mind class check-in: students join with a QR code, and the class sees anonymous totals once 5 have checked in."></video>
-        <figcaption>Sample data · 35 seconds · captions, no sound</figcaption>
-      </figure>
-    </div>
+    <p class="eyebrow">Why it matters</p>
+    <h2 id="cm-fd-matters-title">Less on your shoulders. <span class="accent">More in their hands.</span></h2>
+    <ul class="cards two">
+      <li class="card">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg></span>
+        <h3>If you're already carrying it</h3>
+        <p>Students bring you more than coursework, and it adds up. The check-in gives them somewhere to start, so you're not the only place they turn.</p>
+      </li>
+      <li class="card">
+        <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg></span>
+        <h3>If you've been steering clear</h3>
+        <p>Not sure what to say? You don't have to be the expert. Share the check-in, and let students bring back what they choose.</p>
+      </li>
+    </ul>
+    <div class="banner"><strong>Help that outlasts the semester:</strong> anonymous totals show which support students turn to, so your campus learns what's helping.</div>
   </div>
 </section>
-<script>
-(function(){
-  var v=document.querySelector('#cm-fd-01-demo video');
-  if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
-  /* Grigora builds the page after the browser tries the jump, so retry it once the page has loaded. Works for any #section link to this page. */
-  function jump(){var id=decodeURIComponent(location.hash.slice(1));var s=id&&document.getElementById(id);if(s)s.scrollIntoView({block:'start'});}
-  window.addEventListener('load',function(){setTimeout(jump,300);});
-  window.addEventListener('hashchange',jump);
-})();
-</script>

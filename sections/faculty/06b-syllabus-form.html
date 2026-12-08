@@ -1,0 +1,40 @@
+<section class="cmw bg-white" id="get-started" aria-label="Get the free syllabus statement">
+  <div class="wrap center" style="padding-top:8px">
+    <form class="signup-form" novalidate>
+      <div class="signup">
+        <input id="cm-syl-name" type="text" name="first_name" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name (optional)" maxlength="100">
+        <label for="cm-syl-email" class="hp">Email</label>
+        <input id="cm-syl-email" type="email" name="email" placeholder="name@campus.edu" autocomplete="email" required aria-label="Your email">
+        <button type="submit">Send me the syllabus statement</button>
+      </div>
+      <label class="check"><input type="checkbox" name="pilot"> I'm also interested in the pilot.</label>
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div class="form-msg" role="status" aria-live="polite"></div>
+      <div class="fine">We'll email the statement and a few short follow-ups. Unsubscribe anytime. <a href="/privacy/" target="_top">Privacy</a></div>
+    </form>
+  </div>
+</section>
+<script>
+(function(){
+  var s=document.getElementById('get-started'); if(!s) return;
+  var f=s.querySelector('form'), msg=s.querySelector('.form-msg'), btn=f.querySelector('button');
+  var URL='https://yiiploottsvkhnkvgbqf.supabase.co/functions/v1/syllabus-signup';
+  function say(t,ok){msg.textContent=t;msg.className='form-msg '+(ok?'ok':'err');}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=f.email.value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){say('Please enter a valid email address.',false);f.email.focus();return;}
+    var q=new URLSearchParams(location.search), body={email:email,first_name:f.first_name.value.trim(),pilot:f.pilot.checked,website:f.website.value,
+      referrer:document.referrer||null,landing_path:location.pathname};
+    ['utm_source','utm_medium','utm_campaign','utm_content'].forEach(function(k){if(q.get(k))body[k]=q.get(k);});
+    btn.disabled=true; say('Sending…',true);
+    fetch(URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+      .then(function(x){if(x.ok){f.reset();say("Thanks! We'll email your syllabus statement shortly.",true);if(window.gtag)gtag('event','generate_lead',{form:'syllabus_statement'});}else{say(x.j.error||'Something went wrong. Please try again.',false);}})
+      .catch(function(){say('Something went wrong. Please try again, or email Info@campusmind.io.',false);})
+      .then(function(){btn.disabled=false;});
+  });
+  /* Grigora builds the page after the browser tries the jump, so retry #get-started links once loaded. */
+  window.addEventListener('load',function(){setTimeout(function(){if(location.hash==='#get-started')s.scrollIntoView({block:'start'});},300);});
+})();
+</script>
