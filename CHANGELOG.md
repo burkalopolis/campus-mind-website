@@ -1,6 +1,6 @@
 # Changelog
 
-- 2026-12-08: Faculty page rebuilt as 8 sections: hero with the check-in slideshow, How it works, Check in together, Less on your shoulders, Why early, What we heard, Start next semester with the syllabus form, Campus Advisory Panel. Ways to start, See your class and Start small moved to `drafts/faculty-retired/`. Not live yet.
+- 2026-12-08: Faculty page rebuilt as 8 sections: hero with the check-in slideshow, How it works, Check in together, Less on your shoulders, Why early, What we heard, Start next semester with the syllabus form, Campus Advisory Panel. What we heard spacing and labels fixed (styles v1.45, heading margins now forced); Ways to start kept as Section 5b. See your class and Start small moved to `drafts/faculty-retired/`. Not live yet.
 - 2026-12-08: Eight-parts student handout rebuilt in code: `assets/students/eight-parts.html` prints to a two-page Letter PDF (`campus-mind-eight-parts.pdf`, same name as the one in Grigora Files). Same wording. Not uploaded yet.
 - 2026-12-08: Faculty Development renamed Faculty (`/faculty/`); folder is now `faculty/` and all section links point to `/faculty/`. Hero: "For faculty", 30-second demo. Redirect from /facultydevelopment pending. Not live yet.
 - 2026-12-08: New audience Home (styles v1.42), six sections in `home-audience/`: hero with three paths, faculty, students, campuses, privacy, where to start. The campus view shows which support is used, never what feels heavy. Not live yet; `home/` stays as the source of today's Home and the future /faculty page.
