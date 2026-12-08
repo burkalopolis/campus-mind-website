@@ -579,6 +579,16 @@
 @media (max-width:760px){.cmw .cx-stack li{flex-direction:column;align-items:stretch;gap:16px;padding:22px}.cmw .cx-stack .btn{min-width:0}.cmw .wrap .cx-h3{font-size:24px}}
 .cmw .wrap #cm-campus-hero-title{max-width:none !important;text-wrap:wrap}
 @media (min-width:901px){.cmw .wrap #cm-campus-hero-title{white-space:nowrap;font-size:min(50px,4.5vw)}}
+.cmw .cj{margin-top:24px}.cmw .cj-stage{position:relative}.cmw .cj canvas{display:block;width:100%;touch-action:manipulation}
+.cmw .cj-places{position:absolute;inset:0;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .4s}.cmw .cj-places.is-on{opacity:1;visibility:visible}.cmw .cj-places.is-on .cj-place{pointer-events:auto}
+.cmw .cj-place{position:absolute;width:max-content;transform:translateX(-50%);margin:0 !important;padding:5px 12px !important;border:2px solid var(--c) !important;border-radius:12px !important;background:#fff !important;color:var(--night) !important;font:700 14px/1.2 "Nunito Sans",Arial,sans-serif !important;text-align:center;cursor:pointer;white-space:nowrap;box-shadow:0 3px 10px rgba(46,48,96,.12)}
+.cmw .cj-place small,.cmw .cj-place span{display:block;color:inherit}.cmw .cj-place small{font-size:12px;font-weight:600;color:var(--ink)}
+.cmw .cj-place:hover{background:var(--mist) !important}.cmw .cj-place[aria-pressed=true]{background:var(--night) !important;border-color:var(--night) !important;color:#fff !important}.cmw .cj-place[aria-pressed=true] small{color:#fff}
+.cmw .wrap .cj-say{margin:16px auto !important;text-align:center;max-width:640px;font-weight:700;min-height:1.6em}
+.cmw .cj-ctrl{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.cmw .cj-ctrl button{margin:0 !important;min-height:44px;padding:8px 18px !important;border:1px solid var(--line) !important;border-radius:999px !important;background:#fff !important;color:var(--night) !important;font:700 15px/1.2 "Nunito Sans",Arial,sans-serif !important;cursor:pointer}
+.cmw .cj-ctrl button:hover{background:var(--mist) !important}.cmw .cj-ctrl button[aria-pressed=true]{background:var(--night) !important;border-color:var(--night) !important;color:#fff !important}
+@media (max-width:700px){.cmw .cj-place{padding:4px 7px !important;font-size:12px !important;border-radius:9px !important;white-space:normal;max-width:92px}.cmw .cj-place small{display:none}}
 </style>
 <section class="cmw bg-white" id="cm-campus-compare" aria-labelledby="cm-campus-compare-title">
   <div class="wrap">
