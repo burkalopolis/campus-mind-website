@@ -142,7 +142,7 @@ One block: `terms/00-terms-of-use.html` (id cm-terms, white). Replaces the whole
 
 ## Campus (`/campus/`), ready to paste
 
-The request form needs the `campus_requests` table and `campus-request` function (both in `supabase/`, neither deployed). Campus sees which support is used, never what feels heavy.
+The request form saves to `campus_requests` through the `campus-request` function (both live since 2026-12-08). Campus sees which support is used, never what feels heavy.
 
 | Section | File | Background |
 |---|---|---|

@@ -1,7 +1,7 @@
 # Changelog
 
 - 2026-12-08: Campus hero headline runs full width on one line on desktop (v1.47).
-- 2026-12-08: Campus page (`/campus/`, folder renamed from `campuses/`) rebuilt to follow the new Home (styles v1.46): mind map hero, three views, what helps, comparison, pilot, FAQ, stacked calls to action, request form, Campus Advisory Panel. The campus sees which support is used, never what feels heavy. Not live; the request form still needs its Supabase table and function.
+- 2026-12-08: Campus page (`/campus/`, folder renamed from `campuses/`) rebuilt to follow the new Home (styles v1.46): mind map hero, three views, what helps, comparison, pilot, FAQ, stacked calls to action, request form, Campus Advisory Panel. The campus sees which support is used, never what feels heavy. The request form's Supabase table and function are live.
 - 2026-12-08: Faculty page rebuilt as 8 sections: hero with the check-in slideshow, How it works, Check in together, Less on your shoulders, Why early, What we heard, Start next semester with the syllabus form, Campus Advisory Panel. What we heard spacing and labels fixed (styles v1.45, heading margins now forced); Ways to start kept as Section 5b. See your class and Start small moved to `drafts/faculty-retired/`. Not live yet.
 - 2026-12-08: Eight-parts student handout rebuilt in code: `assets/students/eight-parts.html` prints to a two-page Letter PDF (`campus-mind-eight-parts.pdf`, same name as the one in Grigora Files). Same wording. Not uploaded yet.
 - 2026-12-08: Faculty Development renamed Faculty (`/faculty/`); folder is now `faculty/` and all section links point to `/faculty/`. Hero: "For faculty", 30-second demo. Redirect from /facultydevelopment pending. Not live yet.

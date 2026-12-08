@@ -1,3 +1,4 @@
+-- Applied to campus-mind-mvp (yiiploottsvkhnkvgbqf) on 2026-12-08 as create_campus_requests.
 -- Campus Mind · campus pilot and founding pricing requests from campusmind.org/campus
 -- Written only by the campus-request edge function (service role). RLS on, no public policies.
 create table if not exists public.campus_requests (
