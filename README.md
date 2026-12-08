@@ -52,6 +52,19 @@ Status (Nov 27, 2026): Home, Students, About and Faculty Development are live as
 
 Calls to action on Home: Hero (Try it in your class), Section 4 (Try it in your class), Section 6 (Join the pilot, Try the check-in yourself, syllabus form).
 
+### New Home by audience, `/` (folder `home-audience/`, not live)
+
+Needs /faculty first (a duplicate of today's Home). Campus buttons go to /facultydevelopment/ until /campuses/ is live.
+
+| Section | File | ID | Background |
+|---|---|---|---|
+| Hero | `00-hero.html` | cm-home-hero | white |
+| Section 1 | `01-faculty.html` | for-faculty | cream |
+| Section 2 | `02-students.html` | for-students | white |
+| Section 3 | `03-campuses.html` | for-campuses | mist |
+| Section 4 | `04-privacy.html` | cm-home-privacy | white |
+| Section 5 | `05-start.html` | cm-home-start | cream |
+
 ### Students, `/students/`
 
 | Name | File | ID | Background | Plan | Status |
