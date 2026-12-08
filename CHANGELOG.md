@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Students check-in now says about 2 minutes, go with your first thought (class time stays 5). Not live yet.
 - 2026-12-07: Home spinner retired (styles v1.41). Hero video replaced by a coded four-screen slideshow (check in, results, start, matched) with a soft line behind the hero; How it works step 3 is now a Picked for you card; Who sees what says Basic needs center. Hero keeps 2 minutes (student); class time stays 5 minutes. Not live yet.
 - 2026-12-07: Students hero wheel is interactive (styles v1.40): tap a part for a short prompt, a link to the resources embed filtered to that part, and the check-in. Keyboard support; plain wheel without scripts. Live.
 - 2026-12-07: Students Section 2b, Resources: header and embedded campusmind.io/resources below the check-in. Live.
