@@ -448,59 +448,15 @@
 .cmw.mo-in .tl-mark{opacity:1;margin-top:0;transition:opacity .3s ease,margin-top .3s ease;transition-delay:calc(.4s + var(--i)*.25s)}
 .cmw.mo-ready .vs-row{opacity:0}
 .cmw.mo-in .vs-row{opacity:1;transition:opacity .4s ease 1.4s}
-.cmw .res-pills,.cmw .res-cards{list-style:none !important;padding:0 !important;margin:24px 0 0 !important}
-.cmw .res-pills li,.cmw .res-cards li{margin:0 !important}
-.cmw .res-pills{display:flex;flex-wrap:wrap;gap:10px}
-.cmw .res-pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:15px;font-weight:700;color:var(--night) !important;text-decoration:none !important;transition:border-color .15s}
-.cmw .res-pill:hover{border-color:var(--blue)}
-.cmw .res-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.cmw .res-card{position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px 24px 16px 30px}
-.cmw .res-bar{position:absolute;left:0;top:0;bottom:0;width:6px}
-.cmw .res-dim{margin:0 0 6px;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:14px;font-weight:700;color:var(--ink)}
-.cmw .res-card h3{margin:0 0 8px}
-.cmw .res-text{flex:1;font-size:16px}
-.cmw .res-links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px;font-size:15px}
-.cmw .res-links a{display:inline-flex;align-items:center;min-height:44px}
-@media (max-width:900px){.cmw .res-cards{grid-template-columns:1fr;gap:16px}}
 </style>
-<section class="cmw bg-cream" id="explore-resources" aria-labelledby="cm-students-resources-title">
+<section class="cmw bg-white" id="explore-resources" aria-labelledby="cm-students-resources-title">
   <div class="wrap">
-    <p class="eyebrow">Resources</p>
     <h2 id="cm-students-resources-title">Not ready for a check-in? <span class="accent">Explore resources below.</span></h2>
-    <p class="lead">Tools, podcasts, courses and quizzes for whole-person wellbeing as a college student. Pick a part of life to start.</p>
-    <ul class="res-pills" aria-label="Resources by part of life">
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Physical" target="_blank" rel="noopener"><span class="dot d-physical" aria-hidden="true"></span>Physical</a></li>
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Emotional" target="_blank" rel="noopener"><span class="dot d-emotional" aria-hidden="true"></span>Emotional</a></li>
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Intellectual" target="_blank" rel="noopener"><span class="dot d-intellectual" aria-hidden="true"></span>Intellectual</a></li>
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Social" target="_blank" rel="noopener"><span class="dot d-social" aria-hidden="true"></span>Social</a></li>
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Spiritual" target="_blank" rel="noopener"><span class="dot d-spiritual" aria-hidden="true"></span>Spiritual</a></li>
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Environmental" target="_blank" rel="noopener"><span class="dot d-environmental" aria-hidden="true"></span>Environmental</a></li>
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Occupational" target="_blank" rel="noopener"><span class="dot d-occupational" aria-hidden="true"></span>Occupational</a></li>
-      <li><a class="res-pill" href="https://campusmind.io/resources?dim=Financial" target="_blank" rel="noopener"><span class="dot d-financial" aria-hidden="true"></span>Financial</a></li>
-    </ul>
-    <ul class="res-cards">
-      <li class="res-card"><span class="res-bar d-financial" aria-hidden="true"></span>
-        <div class="res-dim">Financial</div>
-        <h3>Food and housing help</h3>
-        <div class="res-text">Campus basic needs centers can help with groceries, emergency housing and more.</div>
-        <div class="res-links"><a class="link" href="https://www.calstate.edu/impact-of-the-csu/student-success/basic-needs-initiative/Pages/campus-resources.aspx" target="_blank" rel="noopener">Find it at a CSU ↗</a><a class="link" href="https://basicneeds.ucop.edu/resources/campus-centers.html" target="_blank" rel="noopener">Find it at a UC ↗</a></div>
-      </li>
-      <li class="res-card"><span class="res-bar d-emotional" aria-hidden="true"></span>
-        <div class="res-dim">Emotional</div>
-        <h3>Greater Good in Action</h3>
-        <div class="res-text">Quick, research-tested exercises for gratitude, kindness and calm, from UC Berkeley.</div>
-        <div class="res-links"><a class="link" href="https://ggia.berkeley.edu/" target="_blank" rel="noopener">Try one ↗</a></div>
-      </li>
-      <li class="res-card"><span class="res-bar d-intellectual" aria-hidden="true"></span>
-        <div class="res-dim">Intellectual</div>
-        <h3>Study tips and tools</h3>
-        <div class="res-text">Tip sheets on office hours, test prep and planning your semester, from UNC.</div>
-        <div class="res-links"><a class="link" href="https://learningcenter.unc.edu/tips-and-tools/" target="_blank" rel="noopener">Get the tips ↗</a></div>
-      </li>
-    </ul>
+    <div class="embed">
+      <iframe src="https://campusmind.io/resources?embed=1" title="Campus Mind student resources" loading="lazy" style="height:900px;max-height:85vh;border:1px solid #DCE3EC;border-radius:16px"></iframe>
+    </div>
     <div class="actions">
-      <a class="btn btn-primary" href="https://campusmind.io/resources" target="_blank" rel="noopener">See all resources</a>
-      <a class="link" href="#check-in">Ready now? Take the check-in ↑</a>
+      <a class="link" href="https://campusmind.io/resources" target="_blank" rel="noopener">Open resources full screen ↗</a>
     </div>
   </div>
 </section>
