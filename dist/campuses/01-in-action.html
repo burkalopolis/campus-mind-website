@@ -448,6 +448,24 @@
 .cmw.mo-in .tl-mark{opacity:1;margin-top:0;transition:opacity .3s ease,margin-top .3s ease;transition-delay:calc(.4s + var(--i)*.25s)}
 .cmw.mo-ready .vs-row{opacity:0}
 .cmw.mo-in .vs-row{opacity:1;transition:opacity .4s ease 1.4s}
+.cmw .wz svg{overflow:visible}
+.cmw .wz [hidden]{display:none !important}
+.cmw .wz.wz-on .wz-slice{cursor:pointer;outline:none;transition:transform .25s ease;-webkit-tap-highlight-color:transparent;animation:wz-in .4s ease both;animation-delay:calc(var(--i)*70ms)}
+.cmw .wz .wz-slice path{transition:opacity .25s ease}
+.cmw .wz .wz-slice text{pointer-events:none;user-select:none}
+@media (hover:hover){.cmw .wz.wz-on .wz-slice:hover{transform:translate(calc(var(--x)*.5),calc(var(--y)*.5))}}
+.cmw .wz.wz-on .wz-slice.is-on{transform:translate(var(--x),var(--y))}
+.cmw .wz.wz-has .wz-slice:not(.is-on) path{opacity:.4}
+.cmw .wz .wz-slice:focus-visible path{stroke:var(--night);stroke-width:4}
+.cmw .wz-cap>div{min-height:124px}
+@media (max-width:600px){.cmw .wz-cap>div{min-height:165px}}
+.cmw .wz-cue,.cmw .wz-line{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:18px;font-weight:700;line-height:1.4;color:var(--night)}
+.cmw .wz-note{margin-top:4px;font-size:14px}
+.cmw .wz-links{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;font-size:16px}
+.cmw .wz-links a{display:inline-flex;align-items:center;min-height:44px}
+.cmw .wz-988{font-size:14px}
+@keyframes wz-in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.cmw .wz .wz-slice{animation:none !important}}
 </style>
 <section class="cmw bg-mist" id="cm-campuses-01-action" aria-labelledby="cm-campuses-action-title">
   <div class="wrap">
