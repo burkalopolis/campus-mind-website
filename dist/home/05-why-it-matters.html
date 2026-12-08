@@ -448,6 +448,20 @@
 .cmw.mo-in .tl-mark{opacity:1;margin-top:0;transition:opacity .3s ease,margin-top .3s ease;transition-delay:calc(.4s + var(--i)*.25s)}
 .cmw.mo-ready .vs-row{opacity:0}
 .cmw.mo-in .vs-row{opacity:1;transition:opacity .4s ease 1.4s}
+.cmw .res-pills,.cmw .res-cards{list-style:none !important;padding:0 !important;margin:24px 0 0 !important}
+.cmw .res-pills li,.cmw .res-cards li{margin:0 !important}
+.cmw .res-pills{display:flex;flex-wrap:wrap;gap:10px}
+.cmw .res-pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:var(--white);font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:15px;font-weight:700;color:var(--night) !important;text-decoration:none !important;transition:border-color .15s}
+.cmw .res-pill:hover{border-color:var(--blue)}
+.cmw .res-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cmw .res-card{position:relative;overflow:hidden;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:16px;padding:24px 24px 16px 30px}
+.cmw .res-bar{position:absolute;left:0;top:0;bottom:0;width:6px}
+.cmw .res-dim{margin:0 0 6px;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:14px;font-weight:700;color:var(--ink)}
+.cmw .res-card h3{margin:0 0 8px}
+.cmw .res-text{flex:1;font-size:16px}
+.cmw .res-links{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:8px;font-size:15px}
+.cmw .res-links a{display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:900px){.cmw .res-cards{grid-template-columns:1fr;gap:16px}}
 </style>
 <section class="cmw bg-cream" id="cm-home-06-why" aria-labelledby="cm-home-why-title">
   <div class="wrap">
