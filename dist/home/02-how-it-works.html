@@ -543,6 +543,18 @@
 .cmw .hx-start{gap:24px}.cmw .hx-start li{display:flex;flex-direction:column;gap:10px;padding:28px;border-radius:16px;background:var(--white)}.cmw .hx-start h3{margin:0;font-size:22px;font-weight:800}.cmw .hx-start li>div{flex:1}.cmw .hx-start .btn{margin-top:10px}
 @media (max-width:900px){.cmw .hx-picks,.cmw .hx-split,.cmw .hx-three,.cmw .hx-start{grid-template-columns:1fr}.cmw .hx-split{gap:40px}.cmw .hx-flip>div{order:0}.cmw .hx-hero h1{font-size:44px}.cmw .hx-h2,.cmw .hx-mid{font-size:30px}.cmw .hx-lg{font-size:34px}}
 @media (max-width:600px){.cmw .hx-hero h1{font-size:36px}.cmw .hx-beats{font-size:22px}.cmw .hx-sub{font-size:17px;margin-bottom:32px}.cmw .hx-picks{gap:14px}.cmw a.hx-pick{padding:20px}.cmw .hx-class{padding:22px}.cmw .hx-eco{gap:8px}.cmw .hx-eco li{min-height:84px;font-size:15px}.cmw .hx-eco li.hx-me{font-size:17px}}
+.cmw .hx-class [hidden]{display:none !important}
+.cmw .hx-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 0 24px;padding:4px;border-radius:999px;background:var(--mist)}
+.cmw .hx-tabs button{min-height:44px !important;padding:0 8px !important;border:0 !important;border-radius:999px !important;background:transparent !important;font-family:Nunito,"Nunito Sans",Arial,sans-serif !important;font-size:15px !important;font-weight:700 !important;color:var(--night) !important;cursor:pointer;transition:background-color .15s}
+.cmw .hx-tabs button[aria-selected="true"]{background:var(--blue) !important;color:#fff !important}
+.cmw .hx-tabs button:focus-visible{outline:2px solid var(--night) !important;outline-offset:2px}
+.cmw .hx-stage{display:grid}
+.cmw .hx-panel{grid-area:1/1;min-width:0;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s .25s}
+.cmw .hx-panel.is-on{opacity:1;visibility:visible;transition:opacity .25s ease}
+.cmw .hx-panel .hx-fine{margin-top:auto;padding-top:20px}
+.cmw .hx-qr{display:block;width:176px;height:176px;margin:0 auto}
+.cmw .hx-q{margin:auto 0;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:28px;font-weight:800;line-height:1.3;color:var(--blue);text-wrap:balance}
+@media (max-width:600px){.cmw .hx-q{font-size:24px}}
 </style>
 <section class="cmw bg-white" id="cm-home-03-how" aria-labelledby="cm-home-how-title">
   <div class="wrap">

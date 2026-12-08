@@ -543,6 +543,18 @@
 .cmw .hx-start{gap:24px}.cmw .hx-start li{display:flex;flex-direction:column;gap:10px;padding:28px;border-radius:16px;background:var(--white)}.cmw .hx-start h3{margin:0;font-size:22px;font-weight:800}.cmw .hx-start li>div{flex:1}.cmw .hx-start .btn{margin-top:10px}
 @media (max-width:900px){.cmw .hx-picks,.cmw .hx-split,.cmw .hx-three,.cmw .hx-start{grid-template-columns:1fr}.cmw .hx-split{gap:40px}.cmw .hx-flip>div{order:0}.cmw .hx-hero h1{font-size:44px}.cmw .hx-h2,.cmw .hx-mid{font-size:30px}.cmw .hx-lg{font-size:34px}}
 @media (max-width:600px){.cmw .hx-hero h1{font-size:36px}.cmw .hx-beats{font-size:22px}.cmw .hx-sub{font-size:17px;margin-bottom:32px}.cmw .hx-picks{gap:14px}.cmw a.hx-pick{padding:20px}.cmw .hx-class{padding:22px}.cmw .hx-eco{gap:8px}.cmw .hx-eco li{min-height:84px;font-size:15px}.cmw .hx-eco li.hx-me{font-size:17px}}
+.cmw .hx-class [hidden]{display:none !important}
+.cmw .hx-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:0 0 24px;padding:4px;border-radius:999px;background:var(--mist)}
+.cmw .hx-tabs button{min-height:44px !important;padding:0 8px !important;border:0 !important;border-radius:999px !important;background:transparent !important;font-family:Nunito,"Nunito Sans",Arial,sans-serif !important;font-size:15px !important;font-weight:700 !important;color:var(--night) !important;cursor:pointer;transition:background-color .15s}
+.cmw .hx-tabs button[aria-selected="true"]{background:var(--blue) !important;color:#fff !important}
+.cmw .hx-tabs button:focus-visible{outline:2px solid var(--night) !important;outline-offset:2px}
+.cmw .hx-stage{display:grid}
+.cmw .hx-panel{grid-area:1/1;min-width:0;display:flex;flex-direction:column;opacity:0;visibility:hidden;transition:opacity .25s ease,visibility 0s .25s}
+.cmw .hx-panel.is-on{opacity:1;visibility:visible;transition:opacity .25s ease}
+.cmw .hx-panel .hx-fine{margin-top:auto;padding-top:20px}
+.cmw .hx-qr{display:block;width:176px;height:176px;margin:0 auto}
+.cmw .hx-q{margin:auto 0;font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:28px;font-weight:800;line-height:1.3;color:var(--blue);text-wrap:balance}
+@media (max-width:600px){.cmw .hx-q{font-size:24px}}
 </style>
 <section class="cmw bg-cream" id="for-faculty" aria-labelledby="cm-home-faculty-title">
   <div class="wrap hx-split">
@@ -556,16 +568,48 @@
       </div>
       <div class="muted">Free during the winter/spring pilot.</div>
     </div>
-    <div class="hx-class" role="img" aria-label="Sample class screen: 18 students checked in. Emotional and Financial feel heavy for the most students.">
-      <div class="hx-class-top"><strong>What feels heavy in class</strong><span>18 checked in</span></div>
-      <div class="hx-bars">
+    <div class="hx-class" id="cm-home-class">
+      <div class="hx-tabs" role="tablist" aria-label="How a class check-in works" hidden><button type="button" role="tab" id="hx-t1" aria-controls="hx-p1" aria-selected="false" tabindex="-1">1. Scan</button><button type="button" role="tab" id="hx-t2" aria-controls="hx-p2" aria-selected="true" tabindex="0">2. See</button><button type="button" role="tab" id="hx-t3" aria-controls="hx-p3" aria-selected="false" tabindex="-1">3. Talk</button></div>
+      <div class="hx-stage">
+        <div class="hx-panel" id="hx-p1" aria-labelledby="hx-t1">
+          <div class="hx-class-top"><strong>Scan to check in</strong><span>18 checked in</span></div>
+          <svg class="hx-qr" viewBox="0 0 200 200" aria-hidden="true">
+            <circle cx="100" cy="100" r="80" fill="none" stroke="#D4897A" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(-86.8 100 100)" style="--i:0"/><circle cx="100" cy="100" r="80" fill="none" stroke="#E8B484" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(-41.8 100 100)" style="--i:1"/><circle cx="100" cy="100" r="80" fill="none" stroke="#E8D98A" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(3.2 100 100)" style="--i:2"/><circle cx="100" cy="100" r="80" fill="none" stroke="#94C48A" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(48.2 100 100)" style="--i:3"/><circle cx="100" cy="100" r="80" fill="none" stroke="#90C8D8" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(93.2 100 100)" style="--i:4"/><circle cx="100" cy="100" r="80" fill="none" stroke="#8A9AC4" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(138.2 100 100)" style="--i:5"/><circle cx="100" cy="100" r="80" fill="none" stroke="#A886B8" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(183.2 100 100)" style="--i:6"/><circle cx="100" cy="100" r="80" fill="none" stroke="#D4A0B8" stroke-width="16" stroke-dasharray="55.8 446.8" transform="rotate(228.2 100 100)" style="--i:7"/>
+            <g transform="translate(100 100) scale(1.22) translate(-100 -100)"><rect x="56.2" y="56.2" width="87.6" height="87.6" rx="8" fill="#fff"/>
+            <path d="M62.2 62.2h3.6v3.6h-3.6zM65.8 62.2h3.6v3.6h-3.6zM69.4 62.2h3.6v3.6h-3.6zM73.0 62.2h3.6v3.6h-3.6zM76.6 62.2h3.6v3.6h-3.6zM80.2 62.2h3.6v3.6h-3.6zM83.8 62.2h3.6v3.6h-3.6zM91.0 62.2h3.6v3.6h-3.6zM94.6 62.2h3.6v3.6h-3.6zM101.8 62.2h3.6v3.6h-3.6zM112.6 62.2h3.6v3.6h-3.6zM116.2 62.2h3.6v3.6h-3.6zM119.8 62.2h3.6v3.6h-3.6zM123.4 62.2h3.6v3.6h-3.6zM127.0 62.2h3.6v3.6h-3.6zM130.6 62.2h3.6v3.6h-3.6zM134.2 62.2h3.6v3.6h-3.6zM62.2 65.8h3.6v3.6h-3.6zM83.8 65.8h3.6v3.6h-3.6zM91.0 65.8h3.6v3.6h-3.6zM94.6 65.8h3.6v3.6h-3.6zM101.8 65.8h3.6v3.6h-3.6zM105.4 65.8h3.6v3.6h-3.6zM112.6 65.8h3.6v3.6h-3.6zM134.2 65.8h3.6v3.6h-3.6zM62.2 69.4h3.6v3.6h-3.6zM69.4 69.4h3.6v3.6h-3.6zM73.0 69.4h3.6v3.6h-3.6zM76.6 69.4h3.6v3.6h-3.6zM83.8 69.4h3.6v3.6h-3.6zM91.0 69.4h3.6v3.6h-3.6zM94.6 69.4h3.6v3.6h-3.6zM98.2 69.4h3.6v3.6h-3.6zM105.4 69.4h3.6v3.6h-3.6zM112.6 69.4h3.6v3.6h-3.6zM119.8 69.4h3.6v3.6h-3.6zM123.4 69.4h3.6v3.6h-3.6zM127.0 69.4h3.6v3.6h-3.6zM134.2 69.4h3.6v3.6h-3.6zM62.2 73.0h3.6v3.6h-3.6zM69.4 73.0h3.6v3.6h-3.6zM73.0 73.0h3.6v3.6h-3.6zM76.6 73.0h3.6v3.6h-3.6zM83.8 73.0h3.6v3.6h-3.6zM91.0 73.0h3.6v3.6h-3.6zM105.4 73.0h3.6v3.6h-3.6zM112.6 73.0h3.6v3.6h-3.6zM119.8 73.0h3.6v3.6h-3.6zM123.4 73.0h3.6v3.6h-3.6zM127.0 73.0h3.6v3.6h-3.6zM134.2 73.0h3.6v3.6h-3.6zM62.2 76.6h3.6v3.6h-3.6zM69.4 76.6h3.6v3.6h-3.6zM73.0 76.6h3.6v3.6h-3.6zM76.6 76.6h3.6v3.6h-3.6zM83.8 76.6h3.6v3.6h-3.6zM94.6 76.6h3.6v3.6h-3.6zM101.8 76.6h3.6v3.6h-3.6zM105.4 76.6h3.6v3.6h-3.6zM112.6 76.6h3.6v3.6h-3.6zM119.8 76.6h3.6v3.6h-3.6zM123.4 76.6h3.6v3.6h-3.6zM127.0 76.6h3.6v3.6h-3.6zM134.2 76.6h3.6v3.6h-3.6zM62.2 80.2h3.6v3.6h-3.6zM83.8 80.2h3.6v3.6h-3.6zM91.0 80.2h3.6v3.6h-3.6zM94.6 80.2h3.6v3.6h-3.6zM101.8 80.2h3.6v3.6h-3.6zM112.6 80.2h3.6v3.6h-3.6zM134.2 80.2h3.6v3.6h-3.6zM62.2 83.8h3.6v3.6h-3.6zM65.8 83.8h3.6v3.6h-3.6zM69.4 83.8h3.6v3.6h-3.6zM73.0 83.8h3.6v3.6h-3.6zM76.6 83.8h3.6v3.6h-3.6zM80.2 83.8h3.6v3.6h-3.6zM83.8 83.8h3.6v3.6h-3.6zM94.6 83.8h3.6v3.6h-3.6zM101.8 83.8h3.6v3.6h-3.6zM105.4 83.8h3.6v3.6h-3.6zM112.6 83.8h3.6v3.6h-3.6zM116.2 83.8h3.6v3.6h-3.6zM119.8 83.8h3.6v3.6h-3.6zM123.4 83.8h3.6v3.6h-3.6zM127.0 83.8h3.6v3.6h-3.6zM130.6 83.8h3.6v3.6h-3.6zM134.2 83.8h3.6v3.6h-3.6zM91.0 87.4h3.6v3.6h-3.6zM98.2 87.4h3.6v3.6h-3.6zM101.8 87.4h3.6v3.6h-3.6zM62.2 91.0h3.6v3.6h-3.6zM65.8 91.0h3.6v3.6h-3.6zM76.6 91.0h3.6v3.6h-3.6zM94.6 91.0h3.6v3.6h-3.6zM101.8 91.0h3.6v3.6h-3.6zM105.4 91.0h3.6v3.6h-3.6zM112.6 91.0h3.6v3.6h-3.6zM116.2 91.0h3.6v3.6h-3.6zM119.8 91.0h3.6v3.6h-3.6zM62.2 94.6h3.6v3.6h-3.6zM76.6 94.6h3.6v3.6h-3.6zM87.4 94.6h3.6v3.6h-3.6zM94.6 94.6h3.6v3.6h-3.6zM112.6 94.6h3.6v3.6h-3.6zM116.2 94.6h3.6v3.6h-3.6zM123.4 94.6h3.6v3.6h-3.6zM127.0 94.6h3.6v3.6h-3.6zM130.6 94.6h3.6v3.6h-3.6zM134.2 94.6h3.6v3.6h-3.6zM62.2 98.2h3.6v3.6h-3.6zM69.4 98.2h3.6v3.6h-3.6zM73.0 98.2h3.6v3.6h-3.6zM76.6 98.2h3.6v3.6h-3.6zM83.8 98.2h3.6v3.6h-3.6zM87.4 98.2h3.6v3.6h-3.6zM105.4 98.2h3.6v3.6h-3.6zM109.0 98.2h3.6v3.6h-3.6zM112.6 98.2h3.6v3.6h-3.6zM123.4 98.2h3.6v3.6h-3.6zM127.0 98.2h3.6v3.6h-3.6zM130.6 98.2h3.6v3.6h-3.6zM134.2 98.2h3.6v3.6h-3.6zM62.2 101.8h3.6v3.6h-3.6zM69.4 101.8h3.6v3.6h-3.6zM73.0 101.8h3.6v3.6h-3.6zM76.6 101.8h3.6v3.6h-3.6zM80.2 101.8h3.6v3.6h-3.6zM105.4 101.8h3.6v3.6h-3.6zM123.4 101.8h3.6v3.6h-3.6zM127.0 101.8h3.6v3.6h-3.6zM130.6 101.8h3.6v3.6h-3.6zM62.2 105.4h3.6v3.6h-3.6zM65.8 105.4h3.6v3.6h-3.6zM69.4 105.4h3.6v3.6h-3.6zM73.0 105.4h3.6v3.6h-3.6zM76.6 105.4h3.6v3.6h-3.6zM80.2 105.4h3.6v3.6h-3.6zM83.8 105.4h3.6v3.6h-3.6zM87.4 105.4h3.6v3.6h-3.6zM91.0 105.4h3.6v3.6h-3.6zM94.6 105.4h3.6v3.6h-3.6zM98.2 105.4h3.6v3.6h-3.6zM109.0 105.4h3.6v3.6h-3.6zM112.6 105.4h3.6v3.6h-3.6zM116.2 105.4h3.6v3.6h-3.6zM119.8 105.4h3.6v3.6h-3.6zM123.4 105.4h3.6v3.6h-3.6zM134.2 105.4h3.6v3.6h-3.6zM91.0 109.0h3.6v3.6h-3.6zM94.6 109.0h3.6v3.6h-3.6zM98.2 109.0h3.6v3.6h-3.6zM101.8 109.0h3.6v3.6h-3.6zM105.4 109.0h3.6v3.6h-3.6zM112.6 109.0h3.6v3.6h-3.6zM116.2 109.0h3.6v3.6h-3.6zM127.0 109.0h3.6v3.6h-3.6zM134.2 109.0h3.6v3.6h-3.6zM62.2 112.6h3.6v3.6h-3.6zM65.8 112.6h3.6v3.6h-3.6zM69.4 112.6h3.6v3.6h-3.6zM73.0 112.6h3.6v3.6h-3.6zM76.6 112.6h3.6v3.6h-3.6zM80.2 112.6h3.6v3.6h-3.6zM83.8 112.6h3.6v3.6h-3.6zM105.4 112.6h3.6v3.6h-3.6zM109.0 112.6h3.6v3.6h-3.6zM112.6 112.6h3.6v3.6h-3.6zM127.0 112.6h3.6v3.6h-3.6zM130.6 112.6h3.6v3.6h-3.6zM62.2 116.2h3.6v3.6h-3.6zM83.8 116.2h3.6v3.6h-3.6zM109.0 116.2h3.6v3.6h-3.6zM116.2 116.2h3.6v3.6h-3.6zM119.8 116.2h3.6v3.6h-3.6zM123.4 116.2h3.6v3.6h-3.6zM127.0 116.2h3.6v3.6h-3.6zM130.6 116.2h3.6v3.6h-3.6zM62.2 119.8h3.6v3.6h-3.6zM69.4 119.8h3.6v3.6h-3.6zM73.0 119.8h3.6v3.6h-3.6zM76.6 119.8h3.6v3.6h-3.6zM83.8 119.8h3.6v3.6h-3.6zM94.6 119.8h3.6v3.6h-3.6zM109.0 119.8h3.6v3.6h-3.6zM112.6 119.8h3.6v3.6h-3.6zM116.2 119.8h3.6v3.6h-3.6zM119.8 119.8h3.6v3.6h-3.6zM123.4 119.8h3.6v3.6h-3.6zM62.2 123.4h3.6v3.6h-3.6zM69.4 123.4h3.6v3.6h-3.6zM73.0 123.4h3.6v3.6h-3.6zM76.6 123.4h3.6v3.6h-3.6zM83.8 123.4h3.6v3.6h-3.6zM91.0 123.4h3.6v3.6h-3.6zM101.8 123.4h3.6v3.6h-3.6zM119.8 123.4h3.6v3.6h-3.6zM123.4 123.4h3.6v3.6h-3.6zM130.6 123.4h3.6v3.6h-3.6zM62.2 127.0h3.6v3.6h-3.6zM69.4 127.0h3.6v3.6h-3.6zM73.0 127.0h3.6v3.6h-3.6zM76.6 127.0h3.6v3.6h-3.6zM83.8 127.0h3.6v3.6h-3.6zM94.6 127.0h3.6v3.6h-3.6zM98.2 127.0h3.6v3.6h-3.6zM109.0 127.0h3.6v3.6h-3.6zM112.6 127.0h3.6v3.6h-3.6zM116.2 127.0h3.6v3.6h-3.6zM127.0 127.0h3.6v3.6h-3.6zM62.2 130.6h3.6v3.6h-3.6zM83.8 130.6h3.6v3.6h-3.6zM94.6 130.6h3.6v3.6h-3.6zM101.8 130.6h3.6v3.6h-3.6zM105.4 130.6h3.6v3.6h-3.6zM123.4 130.6h3.6v3.6h-3.6zM134.2 130.6h3.6v3.6h-3.6zM62.2 134.2h3.6v3.6h-3.6zM65.8 134.2h3.6v3.6h-3.6zM69.4 134.2h3.6v3.6h-3.6zM73.0 134.2h3.6v3.6h-3.6zM76.6 134.2h3.6v3.6h-3.6zM80.2 134.2h3.6v3.6h-3.6zM83.8 134.2h3.6v3.6h-3.6zM91.0 134.2h3.6v3.6h-3.6zM94.6 134.2h3.6v3.6h-3.6zM98.2 134.2h3.6v3.6h-3.6zM105.4 134.2h3.6v3.6h-3.6zM109.0 134.2h3.6v3.6h-3.6zM112.6 134.2h3.6v3.6h-3.6zM119.8 134.2h3.6v3.6h-3.6zM123.4 134.2h3.6v3.6h-3.6zM134.2 134.2h3.6v3.6h-3.6z" fill="#2E3060"/></g>
+          </svg>
+          <div class="hx-fine">Students scan one QR code and check in on their own phones. Sample code.</div>
+        </div>
+        <div class="hx-panel is-on" id="hx-p2" aria-labelledby="hx-t2">
+          <div class="hx-class-top"><strong>What feels heavy in class</strong><span>18 checked in</span></div>
+          <div class="hx-bars">
         <span>Emotional</span><i class="d-emotional" style="width:88%"></i>
         <span>Financial</span><i class="d-financial" style="width:74%"></i>
         <span>Physical</span><i class="d-physical" style="width:56%"></i>
         <span>Social</span><i class="d-social" style="width:41%"></i>
         <span>Occupational</span><i class="d-occupational" style="width:30%"></i>
       </div>
-      <div class="hx-fine">Sample class totals. Shown only after 5 students check in.</div>
+          <div class="hx-fine">Sample class totals. Shown only after 5 students check in.</div>
+        </div>
+        <div class="hx-panel" id="hx-p3" aria-labelledby="hx-t3">
+          <div class="hx-class-top"><strong>Start the conversation</strong></div>
+          <div class="hx-q">What helps you when a week feels like too much?</div>
+          <div class="hx-fine">Sample question. Sharing out loud is always optional.</div>
+        </div>
+      </div>
     </div>
   </div>
 </section>
+<script>
+(function(){
+  var r=document.getElementById('cm-home-class');if(!r||r.classList.contains('hx-live'))return;
+  var t=[].slice.call(r.querySelectorAll('[role=tab]')),p=[].slice.call(r.querySelectorAll('.hx-panel'));
+  function pick(i){t.forEach(function(x,k){x.setAttribute('aria-selected',k===i?'true':'false');x.tabIndex=k===i?0:-1});p.forEach(function(x,k){x.classList.toggle('is-on',k===i)})}
+  p.forEach(function(x){x.setAttribute('role','tabpanel')});
+  t.forEach(function(b,i){
+    b.addEventListener('click',function(){pick(i)});
+    b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();var n=(i+d+t.length)%t.length;pick(n);t[n].focus()});
+  });
+  r.querySelector('[role=tablist]').hidden=false;r.classList.add('hx-live');
+})();
+</script>
