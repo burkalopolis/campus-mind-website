@@ -1,4 +1,4 @@
--- Campus Mind · campus pilot and founding pricing requests from campusmind.org/campuses
+-- Campus Mind · campus pilot and founding pricing requests from campusmind.org/campus
 -- Written only by the campus-request edge function (service role). RLS on, no public policies.
 create table if not exists public.campus_requests (
   id uuid primary key default gen_random_uuid(),

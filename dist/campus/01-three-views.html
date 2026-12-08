@@ -564,41 +564,61 @@
 .cmw .wrap .wh-cards .card .who{font-size:15px;font-weight:700;letter-spacing:0;text-transform:none}
 .cmw .wrap .wh-fan{max-width:352px}
 .cmw .wrap .wh-viz{overflow:visible}
+.cmw .cx-tabs{max-width:520px;margin:28px 0 36px;background:var(--white)}.cmw [role=tablist][hidden],.cmw .cx-view[hidden]{display:none !important}
+.cmw .cx-view + .cx-view{margin-top:48px}.cmw .cx-view[hidden] + .cx-view{margin-top:0}
+.cmw .wrap .cx-h3{font-size:28px;font-weight:800;margin-bottom:16px !important}
+.cmw .cx-pts{margin:0 0 20px !important;padding:0 0 0 22px !important;list-style:disc !important;font-size:18px}.cmw .cx-pts li{margin:0 0 10px !important}
+.cmw .cx-view .hs-rec>i{position:absolute;left:0;top:0;bottom:0;width:5px}
+.cmw .cx-use{list-style:none !important;margin:0 !important;padding:0 !important;display:grid;gap:18px}.cmw .cx-use li{display:flex;align-items:center;gap:14px;margin:0 !important}
+.cmw .cx-use li>i{flex:0 0 14px;height:14px;border-radius:99px}.cmw .cx-use li>div{flex:1;min-width:0}.cmw .cx-use b{display:block;font-size:16px;line-height:1.3;margin:0 0 6px}.cmw .cx-use strong{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:24px;font-weight:800;min-width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.cmw .cx-track{display:block;height:10px;border-radius:99px;background:var(--mist)}.cmw .cx-track span{display:block;height:10px;border-radius:99px}
+.cmw .cx-learn{margin-top:32px !important}.cmw .cx-learn .cx-pill{align-self:flex-start;background:var(--mist)}
+.cmw .cx-stack{list-style:none !important;margin:0 auto !important;padding:0 !important;max-width:860px;display:grid;gap:16px}
+.cmw .cx-stack li{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 !important;padding:26px 28px;border-radius:16px;background:var(--white)}.cmw .wrap .cx-stack h3{font-size:22px;font-weight:800;margin:0 0 4px !important}.cmw .cx-stack .btn{flex:none;min-width:226px}
+.cmw .cx-stack li.cx-lead{background:var(--blue);color:#fff}.cmw .cx-stack .cx-lead h3{color:#fff}.cmw .cx-stack .cx-white{background:#fff;color:var(--blue-h);border-color:#fff}.cmw .cx-stack .cx-white:hover{background:var(--mist)}
+@media (max-width:760px){.cmw .cx-stack li{flex-direction:column;align-items:stretch;gap:16px;padding:22px}.cmw .cx-stack .btn{min-width:0}.cmw .wrap .cx-h3{font-size:24px}}
 </style>
-<section class="cmw bg-mist" id="cm-campuses-05-faq" aria-labelledby="cm-campuses-faq-title">
+<section class="cmw bg-mist" id="cm-campus-views" aria-labelledby="cm-campus-views-title">
   <div class="wrap">
-    <p class="eyebrow">FAQ</p>
-    <h2 id="cm-campuses-faq-title">Questions campuses ask.</h2>
-    <div class="faq">
-      <details>
-        <summary>Who is the campus pilot for?</summary>
-        <p>Colleges and universities ready to start with about 10 faculty and roughly 1,000 students in winter/spring 2027. One faculty champion and one student support contact are enough to begin.</p>
-      </details>
-      <details>
-        <summary>What does it cost?</summary>
-        <p>The winter/spring 2027 campus pilot is free. Founding pricing for 2027–28 is set with each campus in a letter of intent.</p>
-      </details>
-      <details>
-        <summary>How much class time does it take?</summary>
-        <p>The class activity takes 5 minutes at most. Students checking in on their own take about two minutes.</p>
-      </details>
-      <details>
-        <summary>Is it a mental health screening?</summary>
-        <p>No. It&#x27;s a whole-person check-in across the eight dimensions of wellbeing that points students to campus resources. It doesn&#x27;t diagnose, and it isn&#x27;t a crisis service. Anyone in crisis can call or text 988.</p>
-      </details>
-      <details>
-        <summary>Who sees what?</summary>
-        <p>Students see their own results. Faculty and campus leaders see anonymous totals only, and only for groups of 5 or more. No one sees names or individual answers, and no one is flagged.</p>
-      </details>
-      <details>
-        <summary>Can one instructor start without a campus pilot?</summary>
-        <p>Yes. Any instructor can join the free class pilot today at <a class="link" href="https://campusmind.io/joinpilot" target="_top">campusmind.io/joinpilot</a>.</p>
-      </details>
-      <details>
-        <summary>What is the campus view?</summary>
-        <p>A cohort-level view of anonymous totals across classes, planned for 2027–28. Pilot campuses help shape what it shows.</p>
-      </details>
+    <p class="eyebrow">How it works</p>
+    <h2 id="cm-campus-views-title" class="hx-h2">One check-in. Three views.</h2>
+    <p class="lead">Students find support. Faculty start the conversation. Your campus learns what's helping.</p>
+    <div class="hx-tabs cx-tabs" role="tablist" aria-label="Who sees what" hidden><button type="button" role="tab" id="cx-t-students" aria-controls="cx-students">Students</button><button type="button" role="tab" id="cx-t-faculty" aria-controls="cx-faculty">Faculty</button><button type="button" role="tab" id="cx-t-campus" aria-controls="cx-campus">Campus</button></div>
+    <div class="hx-split cx-view" role="tabpanel" id="cx-students" aria-labelledby="cx-t-students">
+      <div>
+        <h3 class="cx-h3">Students find support that fits.</h3>
+        <ul class="cx-pts"><li>A private check-in, about 2 minutes on any phone.</li><li>Results show what's heavy, what's steady and where to start.</li><li>Their results are theirs to keep, and theirs to share.</li></ul>
+        <a class="link" href="/students/#check-in" target="_top">Try the check-in →</a>
+      </div>
+      <div class="hx-class" role="img" aria-label="Sample student results: CSU Basic Needs and Resolving Roommate Conflict, picked for them."><div class="hx-class-top"><strong>Picked for you</strong></div><div class="hs-rec"><i class="d-environmental"></i><div class="hs-kick"><b>Environmental</b></div><div class="hs-t">CSU Basic Needs</div><div class="hs-p">Find your campus food pantry, emergency housing and CalFresh help.</div></div><div class="hs-rec"><i class="d-environmental"></i><div class="hs-kick"><b>Environmental</b></div><div class="hs-t">Resolving Roommate Conflict</div><div class="hs-p">Four steps for working it out, from talking to getting help.</div></div><div class="hx-fine">Sample results</div></div>
+    </div>
+    <div class="hx-split cx-view" role="tabpanel" id="cx-faculty" aria-labelledby="cx-t-faculty">
+      <div>
+        <h3 class="cx-h3">Faculty start the conversation.</h3>
+        <ul class="cx-pts"><li>A 5-minute class check-in with one QR code.</li><li>Class totals appear once 5 students check in.</li><li>No individual answers, ever.</li></ul>
+        <a class="link" href="/faculty/" target="_top">More for faculty →</a>
+      </div>
+      <div class="hx-class" role="img" aria-label="Sample class screen: 18 checked in. Emotional and Financial feel heavy for the most students."><div class="hx-class-top"><strong>What feels heavy in class</strong><span>18 checked in</span></div><div class="hx-bars"><span>Emotional</span><i class="d-emotional" style="width:88%"></i><span>Financial</span><i class="d-financial" style="width:74%"></i><span>Physical</span><i class="d-physical" style="width:56%"></i><span>Social</span><i class="d-social" style="width:41%"></i><span>Occupational</span><i class="d-occupational" style="width:30%"></i></div><div class="hx-fine">Sample class totals</div></div>
+    </div>
+    <div class="hx-split cx-view" role="tabpanel" id="cx-campus" aria-labelledby="cx-t-campus">
+      <div>
+        <h3 class="cx-h3">Your campus learns what's helping.</h3>
+        <ul class="cx-pts"><li>See which support students turn to, in anonymous totals.</li><li>Use it to plan, promote and protect what works.</li><li>Never names, answers or what feels heavy for a student.</li></ul>
+        <a class="link" href="#request-pilot">Bring it to your campus ↓</a>
+      </div>
+      <div class="hx-class"><div class="hx-class-top"><strong>Support students turn to</strong><span>This term</span></div><ol class="cx-use"><li><i class="d-financial"></i><div><b>Basic needs center</b><span class="cx-track"><span class="d-financial" style="width:100%"></span></span></div><strong>128</strong></li><li><i class="d-intellectual"></i><div><b>Study tips and tools</b><span class="cx-track"><span class="d-intellectual" style="width:75%"></span></span></div><strong>96</strong></li><li><i class="d-environmental"></i><div><b>Roommate help</b><span class="cx-track"><span class="d-environmental" style="width:48%"></span></span></div><strong>61</strong></li><li><i class="d-occupational"></i><div><b>Career exploration</b><span class="cx-track"><span class="d-occupational" style="width:34%"></span></span></div><strong>44</strong></li></ol><div class="hx-fine">Preview with sample numbers. Pilot campuses help shape this view.</div></div>
     </div>
   </div>
 </section>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Who is the campus pilot for?", "acceptedAnswer": {"@type": "Answer", "text": "Colleges and universities ready to start with about 10 faculty and roughly 1,000 students in winter/spring 2027. One faculty champion and one student support contact are enough to begin."}}, {"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The winter/spring 2027 campus pilot is free. Founding pricing for 2027–28 is set with each campus in a letter of intent."}}, {"@type": "Question", "name": "How much class time does it take?", "acceptedAnswer": {"@type": "Answer", "text": "The class activity takes 5 minutes at most. Students checking in on their own take about two minutes."}}, {"@type": "Question", "name": "Is it a mental health screening?", "acceptedAnswer": {"@type": "Answer", "text": "No. It's a whole-person check-in across the eight dimensions of wellbeing that points students to campus resources. It doesn't diagnose, and it isn't a crisis service. Anyone in crisis can call or text 988."}}, {"@type": "Question", "name": "Who sees what?", "acceptedAnswer": {"@type": "Answer", "text": "Students see their own results. Faculty and campus leaders see anonymous totals only, and only for groups of 5 or more. No one sees names or individual answers, and no one is flagged."}}, {"@type": "Question", "name": "Can one instructor start without a campus pilot?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Any instructor can join the free class pilot today at campusmind.io/joinpilot."}}, {"@type": "Question", "name": "What is the campus view?", "acceptedAnswer": {"@type": "Answer", "text": "A cohort-level view of anonymous totals across classes, planned for 2027–28. Pilot campuses help shape what it shows."}}]}</script>
+<script>
+(function(){
+  var s=document.getElementById('cm-campus-views');if(!s)return;
+  var l=s.querySelector('[role=tablist]'),t=[].slice.call(s.querySelectorAll('[role=tab]')),p=[].slice.call(s.querySelectorAll('[role=tabpanel]'));
+  function pick(i){t.forEach(function(x,k){x.setAttribute('aria-selected',k===i?'true':'false');x.tabIndex=k===i?0:-1});p.forEach(function(x,k){x.hidden=k!==i})}
+  t.forEach(function(b,i){
+    b.addEventListener('click',function(){pick(i)});
+    b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();var n=(i+d+t.length)%t.length;pick(n);t[n].focus()});
+  });
+  l.hidden=false;pick(2);
+})();
+</script>

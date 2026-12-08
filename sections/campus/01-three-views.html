@@ -1,0 +1,44 @@
+<section class="cmw bg-mist" id="cm-campus-views" aria-labelledby="cm-campus-views-title">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2 id="cm-campus-views-title" class="hx-h2">One check-in. Three views.</h2>
+    <p class="lead">Students find support. Faculty start the conversation. Your campus learns what's helping.</p>
+    <div class="hx-tabs cx-tabs" role="tablist" aria-label="Who sees what" hidden><button type="button" role="tab" id="cx-t-students" aria-controls="cx-students">Students</button><button type="button" role="tab" id="cx-t-faculty" aria-controls="cx-faculty">Faculty</button><button type="button" role="tab" id="cx-t-campus" aria-controls="cx-campus">Campus</button></div>
+    <div class="hx-split cx-view" role="tabpanel" id="cx-students" aria-labelledby="cx-t-students">
+      <div>
+        <h3 class="cx-h3">Students find support that fits.</h3>
+        <ul class="cx-pts"><li>A private check-in, about 2 minutes on any phone.</li><li>Results show what's heavy, what's steady and where to start.</li><li>Their results are theirs to keep, and theirs to share.</li></ul>
+        <a class="link" href="/students/#check-in" target="_top">Try the check-in →</a>
+      </div>
+      <div class="hx-class" role="img" aria-label="Sample student results: CSU Basic Needs and Resolving Roommate Conflict, picked for them."><div class="hx-class-top"><strong>Picked for you</strong></div><div class="hs-rec"><i class="d-environmental"></i><div class="hs-kick"><b>Environmental</b></div><div class="hs-t">CSU Basic Needs</div><div class="hs-p">Find your campus food pantry, emergency housing and CalFresh help.</div></div><div class="hs-rec"><i class="d-environmental"></i><div class="hs-kick"><b>Environmental</b></div><div class="hs-t">Resolving Roommate Conflict</div><div class="hs-p">Four steps for working it out, from talking to getting help.</div></div><div class="hx-fine">Sample results</div></div>
+    </div>
+    <div class="hx-split cx-view" role="tabpanel" id="cx-faculty" aria-labelledby="cx-t-faculty">
+      <div>
+        <h3 class="cx-h3">Faculty start the conversation.</h3>
+        <ul class="cx-pts"><li>A 5-minute class check-in with one QR code.</li><li>Class totals appear once 5 students check in.</li><li>No individual answers, ever.</li></ul>
+        <a class="link" href="/faculty/" target="_top">More for faculty →</a>
+      </div>
+      <div class="hx-class" role="img" aria-label="Sample class screen: 18 checked in. Emotional and Financial feel heavy for the most students."><div class="hx-class-top"><strong>What feels heavy in class</strong><span>18 checked in</span></div><div class="hx-bars"><span>Emotional</span><i class="d-emotional" style="width:88%"></i><span>Financial</span><i class="d-financial" style="width:74%"></i><span>Physical</span><i class="d-physical" style="width:56%"></i><span>Social</span><i class="d-social" style="width:41%"></i><span>Occupational</span><i class="d-occupational" style="width:30%"></i></div><div class="hx-fine">Sample class totals</div></div>
+    </div>
+    <div class="hx-split cx-view" role="tabpanel" id="cx-campus" aria-labelledby="cx-t-campus">
+      <div>
+        <h3 class="cx-h3">Your campus learns what's helping.</h3>
+        <ul class="cx-pts"><li>See which support students turn to, in anonymous totals.</li><li>Use it to plan, promote and protect what works.</li><li>Never names, answers or what feels heavy for a student.</li></ul>
+        <a class="link" href="#request-pilot">Bring it to your campus ↓</a>
+      </div>
+      <div class="hx-class"><div class="hx-class-top"><strong>Support students turn to</strong><span>This term</span></div><ol class="cx-use"><li><i class="d-financial"></i><div><b>Basic needs center</b><span class="cx-track"><span class="d-financial" style="width:100%"></span></span></div><strong>128</strong></li><li><i class="d-intellectual"></i><div><b>Study tips and tools</b><span class="cx-track"><span class="d-intellectual" style="width:75%"></span></span></div><strong>96</strong></li><li><i class="d-environmental"></i><div><b>Roommate help</b><span class="cx-track"><span class="d-environmental" style="width:48%"></span></span></div><strong>61</strong></li><li><i class="d-occupational"></i><div><b>Career exploration</b><span class="cx-track"><span class="d-occupational" style="width:34%"></span></span></div><strong>44</strong></li></ol><div class="hx-fine">Preview with sample numbers. Pilot campuses help shape this view.</div></div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  var s=document.getElementById('cm-campus-views');if(!s)return;
+  var l=s.querySelector('[role=tablist]'),t=[].slice.call(s.querySelectorAll('[role=tab]')),p=[].slice.call(s.querySelectorAll('[role=tabpanel]'));
+  function pick(i){t.forEach(function(x,k){x.setAttribute('aria-selected',k===i?'true':'false');x.tabIndex=k===i?0:-1});p.forEach(function(x,k){x.hidden=k!==i})}
+  t.forEach(function(b,i){
+    b.addEventListener('click',function(){pick(i)});
+    b.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;e.preventDefault();var n=(i+d+t.length)%t.length;pick(n);t[n].focus()});
+  });
+  l.hidden=false;pick(2);
+})();
+</script>

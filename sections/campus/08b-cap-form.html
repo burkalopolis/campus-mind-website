@@ -1,0 +1,41 @@
+<section class="cmw bg-mist" id="join-CAP" aria-label="Apply to join the Campus Advisory Panel">
+  <div class="wrap" style="padding-top:16px">
+    <form class="form-card" novalidate>
+      <div class="fields">
+        <div class="field"><label for="cap-first">First name<span class="req" aria-hidden="true">*</span></label><input id="cap-first" name="first_name" autocomplete="given-name" required></div>
+        <div class="field"><label for="cap-last">Last name <span class="opt">(optional)</span></label><input id="cap-last" name="last_name" autocomplete="family-name"></div>
+        <div class="field full"><label for="cap-email">Work email<span class="req" aria-hidden="true">*</span></label><input id="cap-email" name="email" type="email" autocomplete="email" placeholder="name@campus.edu" required></div>
+        <div class="field"><label for="cap-role">Role</label>
+          <select id="cap-role" name="role"><option value="">Choose one</option><option>Faculty</option><option>Department chair</option><option>Staff</option><option>Teaching center or faculty development</option><option>Student affairs</option><option>Administrator</option><option>Other</option></select></div>
+        <div class="field"><label for="cap-college">College or university</label><input id="cap-college" name="college" autocomplete="organization"></div>
+        <div class="field full"><label for="cap-msg">Why are you interested?<span class="req" aria-hidden="true">*</span></label><textarea id="cap-msg" name="message" maxlength="2000" placeholder="A sentence or two is plenty." required></textarea></div>
+      </div>
+      <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button type="submit" class="btn btn-primary">Apply to join</button>
+      <div class="form-msg" role="status" aria-live="polite"></div>
+      <div class="fine">We review requests in the order they arrive and reply within 3 business days. <a href="/privacy/" target="_top">Privacy</a></div>
+    </form>
+  </div>
+</section>
+<script>
+(function(){
+  var s=document.getElementById('join-CAP'); if(!s) return;
+  var f=s.querySelector('form'), msg=s.querySelector('.form-msg'), btn=f.querySelector('button');
+  var URL='https://yiiploottsvkhnkvgbqf.supabase.co/functions/v1/cap-apply';
+  function say(t,ok){msg.textContent=t;msg.className='form-msg '+(ok?'ok':'err');}
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=function(n){return f[n].value.trim();};
+    if(!v('first_name')){say('Please add your first name.',false);f.first_name.focus();return;}
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))){say('Please enter a valid email address.',false);f.email.focus();return;}
+    if(!v('message')){say('Please add a short message.',false);f.message.focus();return;}
+    var body={first_name:v('first_name'),last_name:v('last_name'),email:v('email'),role:f.role.value,college:v('college'),message:v('message'),website:f.website.value,referrer:document.referrer||null,landing_path:location.pathname};
+    btn.disabled=true; say('Sending…',true);
+    fetch(URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
+      .then(function(x){if(x.ok){f.reset();say("Thanks! Your application is in. Check your email for a confirmation.",true);if(window.gtag)gtag('event','generate_lead',{form:'campus_advisory_panel'});}else{say(x.j.error||'Something went wrong. Please try again.',false);}})
+      .catch(function(){say('Something went wrong. Please try again, or email Info@campusmind.io.',false);})
+      .then(function(){btn.disabled=false;});
+  });
+})();
+</script>

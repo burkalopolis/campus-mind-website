@@ -54,7 +54,7 @@ Calls to action on Home: Hero (Try it in your class), Section 4 (Try it in your 
 
 ### New Home by audience, `/` (folder `home-audience/`, not live)
 
-Needs /faculty first (a duplicate of today's Home). Campus buttons go to /faculty/ until /campuses/ is live.
+Needs /faculty first (a duplicate of today's Home). Campus buttons go to /faculty/ until /campus/ is live.
 
 | Section | File | ID | Background |
 |---|---|---|---|
@@ -140,14 +140,19 @@ One block: `terms/00-terms-of-use.html` (id cm-terms, white). Replaces the whole
 - Media page (new), redirects for old pages (/demo, /framework, /institution, /aboutold), Resend automation for the syllabus statement, hosting `cm-web.css` on campusmind.io.
 
 
-## Campuses (`/campuses/`), draft
+## Campus (`/campus/`), ready to paste
 
-| # | File | ID | Background |
-|---|---|---|---|
-| Hero | 00-hero.html | cm-campuses-00-hero | white |
-| 1 | 01-in-action.html | cm-campuses-01-action | mist |
-| 2 | 02-compare.html | cm-campuses-02-compare | white |
-| 3 | 03-rollout.html | cm-campuses-03-rollout | cream |
-| 4 | 04-trust.html | cm-campuses-04-trust | white |
-| 5 | 05-faq.html (with FAQ markup for Google) | cm-campuses-05-faq | mist |
-| 6 | 06-request.html (posts to `campus-request`) | request-pilot | white |
+The request form needs the `campus_requests` table and `campus-request` function (both in `supabase/`, neither deployed). Campus sees which support is used, never what feels heavy.
+
+| Section | File | Background |
+|---|---|---|
+| Hero | 00-hero | white |
+| 1 | 01-three-views | mist |
+| 2 | 02-what-helps | cream |
+| 3 | 03-compare | white |
+| 4 | 04-rollout | mist |
+| 5 | 05-faq | white |
+| 6 | 06-start | cream |
+| 7 | 07-request (#request-pilot) | white |
+| 8 | 08-advisory-panel | mist |
+| 8b | 08b-cap-form (#join-CAP) | mist |

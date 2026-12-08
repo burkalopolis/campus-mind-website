@@ -564,72 +564,41 @@
 .cmw .wrap .wh-cards .card .who{font-size:15px;font-weight:700;letter-spacing:0;text-transform:none}
 .cmw .wrap .wh-fan{max-width:352px}
 .cmw .wrap .wh-viz{overflow:visible}
+.cmw .cx-tabs{max-width:520px;margin:28px 0 36px;background:var(--white)}.cmw [role=tablist][hidden],.cmw .cx-view[hidden]{display:none !important}
+.cmw .cx-view + .cx-view{margin-top:48px}.cmw .cx-view[hidden] + .cx-view{margin-top:0}
+.cmw .wrap .cx-h3{font-size:28px;font-weight:800;margin-bottom:16px !important}
+.cmw .cx-pts{margin:0 0 20px !important;padding:0 0 0 22px !important;list-style:disc !important;font-size:18px}.cmw .cx-pts li{margin:0 0 10px !important}
+.cmw .cx-view .hs-rec>i{position:absolute;left:0;top:0;bottom:0;width:5px}
+.cmw .cx-use{list-style:none !important;margin:0 !important;padding:0 !important;display:grid;gap:18px}.cmw .cx-use li{display:flex;align-items:center;gap:14px;margin:0 !important}
+.cmw .cx-use li>i{flex:0 0 14px;height:14px;border-radius:99px}.cmw .cx-use li>div{flex:1;min-width:0}.cmw .cx-use b{display:block;font-size:16px;line-height:1.3;margin:0 0 6px}.cmw .cx-use strong{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:24px;font-weight:800;min-width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.cmw .cx-track{display:block;height:10px;border-radius:99px;background:var(--mist)}.cmw .cx-track span{display:block;height:10px;border-radius:99px}
+.cmw .cx-learn{margin-top:32px !important}.cmw .cx-learn .cx-pill{align-self:flex-start;background:var(--mist)}
+.cmw .cx-stack{list-style:none !important;margin:0 auto !important;padding:0 !important;max-width:860px;display:grid;gap:16px}
+.cmw .cx-stack li{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 !important;padding:26px 28px;border-radius:16px;background:var(--white)}.cmw .wrap .cx-stack h3{font-size:22px;font-weight:800;margin:0 0 4px !important}.cmw .cx-stack .btn{flex:none;min-width:226px}
+.cmw .cx-stack li.cx-lead{background:var(--blue);color:#fff}.cmw .cx-stack .cx-lead h3{color:#fff}.cmw .cx-stack .cx-white{background:#fff;color:var(--blue-h);border-color:#fff}.cmw .cx-stack .cx-white:hover{background:var(--mist)}
+@media (max-width:760px){.cmw .cx-stack li{flex-direction:column;align-items:stretch;gap:16px;padding:22px}.cmw .cx-stack .btn{min-width:0}.cmw .wrap .cx-h3{font-size:24px}}
 </style>
-<section class="cmw bg-mist" id="cm-campuses-01-action" aria-labelledby="cm-campuses-action-title">
+<section class="cmw bg-mist" id="cm-campus-rollout" aria-labelledby="cm-campus-rollout-title">
   <div class="wrap">
-    <p class="eyebrow">Campus Mind in action</p>
-    <h2 id="cm-campuses-action-title">One check-in. Three views.</h2>
-    <div class="measure">
-      <p>Students get support that fits. Faculty get a 5-minute class activity. Campus leaders get anonymous totals to plan with.</p>
-    </div>
-    <div class="tabs" role="tablist" aria-label="Campus Mind views" hidden>
-      <button type="button" role="tab" id="cm-cv-tab-students" aria-controls="cm-cv-students" aria-selected="true">Students</button>
-      <button type="button" role="tab" id="cm-cv-tab-faculty" aria-controls="cm-cv-faculty" aria-selected="false">Faculty</button>
-      <button type="button" role="tab" id="cm-cv-tab-leaders" aria-controls="cm-cv-leaders" aria-selected="false">Campus leaders</button>
-    </div>
-    <div class="view" role="tabpanel" id="cm-cv-students" aria-labelledby="cm-cv-tab-students">
-      <div class="frame phone-frame"><img src="https://cdn.jsdelivr.net/gh/burkalopolis/campus-mind-website@main/assets/instagram/ig-01.webp" alt="The whole-person framework: eight dimensions of wellbeing around a student" loading="lazy" width="540" height="960"></div>
-      <div>
-        <h3>For students</h3>
-        <ul>
-          <li>A quick and private whole-person check-in, about two minutes on any phone.</li>
-          <li>Results name what feels heavy and match it to your campus's resources.</li>
-          <li>Anonymous by default. Their results are theirs to keep.</li>
-        </ul>
-        <a class="link" href="https://campusmind.io" target="_top">Try the check-in →</a>
-      </div>
-    </div>
-    <div class="view" role="tabpanel" id="cm-cv-faculty" aria-labelledby="cm-cv-tab-faculty">
-      <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="https://cdn.jsdelivr.net/gh/burkalopolis/campus-mind-website@main/assets/faculty-class-checkin-demo-poster.jpg" alt="Class check-in screen with a class code, a QR code and 5 students checked in" loading="lazy" width="1280" height="720"></div>
-      <div>
-        <h3>For faculty</h3>
-        <ul>
-          <li>Lead a 5-minute class activity with a QR code or class code.</li>
-          <li>Once 5 students check in, the class sees anonymous totals with discussion topics.</li>
-          <li>No individual results, ever.</li>
-        </ul>
-        <a class="link" href="/faculty/#cm-fd-01-demo" target="_top">Watch the 35-second demo →</a>
-      </div>
-    </div>
-    <div class="view" role="tabpanel" id="cm-cv-leaders" aria-labelledby="cm-cv-tab-leaders">
-      <div class="frame"><img src="https://cdn.jsdelivr.net/gh/burkalopolis/campus-mind-website@main/assets/campuses/campus-view-preview.webp" alt="Preview of the campus view with sample data: pilot classes, check-ins, what feels heavy by cohort and the most-opened campus resources" loading="lazy" width="1600" height="1175"></div>
-      <div>
-        <span class="pill">Preview · planned for 2027–28</span>
-        <h3>For campus leaders</h3>
-        <ul>
-          <li>See what feels heavy across classes and cohorts, such as first-year and transfer students.</li>
-          <li>Track which campus resources students open, term over term.</li>
-          <li>Groups under 5 are hidden. No names, no individual answers, no flags.</li>
-        </ul>
-        <span class="muted">Sample data. Pilot campuses help shape this view.</span>
-      </div>
-    </div>
+    <p class="eyebrow">Pilot and rollout</p>
+    <h2 id="cm-campus-rollout-title">Start free this winter. Grow from there.</h2>
+    <ol class="timeline">
+      <li class="now">
+        <span class="when">Winter/spring 2027 · Free</span>
+        <h3>Campus pilot</h3>
+        <p>About 10 faculty and 1,000 students. We onboard your faculty and, at the end of the term, share which support students turned to.</p>
+      </li>
+      <li>
+        <span class="when">Spring 2027</span>
+        <h3>Letter of intent</h3>
+        <p>If the pilot fits, sign a letter of intent for 2027–28 to hold your place and founding pricing.</p>
+      </li>
+      <li class="next">
+        <span class="when">2027–28</span>
+        <h3>Campus rollout</h3>
+        <p>Bring in more classes and departments, plus the campus view, at founding pricing for early partners.</p>
+      </li>
+    </ol>
+    <p class="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/></svg>Founding pricing is set with each campus. Ask about it in the request form.</p>
   </div>
 </section>
-<script>
-(function(){
-  var s=document.getElementById('cm-campuses-01-action'); if(!s) return;
-  var list=s.querySelector('[role=tablist]'), tabs=s.querySelectorAll('[role=tab]'), panels=s.querySelectorAll('[role=tabpanel]');
-  /* Without this script all three views show, one after another. With it, one view at a time. */
-  list.hidden=false;
-  function pick(t){
-    tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on?'true':'false');x.tabIndex=on?0:-1;});
-    panels.forEach(function(p){p.hidden=p.id!==t.getAttribute('aria-controls');});
-  }
-  tabs.forEach(function(t,i){
-    t.addEventListener('click',function(){pick(t);if(window.gtag)gtag('event','campus_view_tab',{view:t.textContent});});
-    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();pick(n);}});
-  });
-  pick(tabs[0]);
-})();
-</script>

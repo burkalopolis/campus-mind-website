@@ -564,58 +564,56 @@
 .cmw .wrap .wh-cards .card .who{font-size:15px;font-weight:700;letter-spacing:0;text-transform:none}
 .cmw .wrap .wh-fan{max-width:352px}
 .cmw .wrap .wh-viz{overflow:visible}
+.cmw .cx-tabs{max-width:520px;margin:28px 0 36px;background:var(--white)}.cmw [role=tablist][hidden],.cmw .cx-view[hidden]{display:none !important}
+.cmw .cx-view + .cx-view{margin-top:48px}.cmw .cx-view[hidden] + .cx-view{margin-top:0}
+.cmw .wrap .cx-h3{font-size:28px;font-weight:800;margin-bottom:16px !important}
+.cmw .cx-pts{margin:0 0 20px !important;padding:0 0 0 22px !important;list-style:disc !important;font-size:18px}.cmw .cx-pts li{margin:0 0 10px !important}
+.cmw .cx-view .hs-rec>i{position:absolute;left:0;top:0;bottom:0;width:5px}
+.cmw .cx-use{list-style:none !important;margin:0 !important;padding:0 !important;display:grid;gap:18px}.cmw .cx-use li{display:flex;align-items:center;gap:14px;margin:0 !important}
+.cmw .cx-use li>i{flex:0 0 14px;height:14px;border-radius:99px}.cmw .cx-use li>div{flex:1;min-width:0}.cmw .cx-use b{display:block;font-size:16px;line-height:1.3;margin:0 0 6px}.cmw .cx-use strong{font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-size:24px;font-weight:800;min-width:52px;text-align:right;font-variant-numeric:tabular-nums}
+.cmw .cx-track{display:block;height:10px;border-radius:99px;background:var(--mist)}.cmw .cx-track span{display:block;height:10px;border-radius:99px}
+.cmw .cx-learn{margin-top:32px !important}.cmw .cx-learn .cx-pill{align-self:flex-start;background:var(--mist)}
+.cmw .cx-stack{list-style:none !important;margin:0 auto !important;padding:0 !important;max-width:860px;display:grid;gap:16px}
+.cmw .cx-stack li{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 !important;padding:26px 28px;border-radius:16px;background:var(--white)}.cmw .wrap .cx-stack h3{font-size:22px;font-weight:800;margin:0 0 4px !important}.cmw .cx-stack .btn{flex:none;min-width:226px}
+.cmw .cx-stack li.cx-lead{background:var(--blue);color:#fff}.cmw .cx-stack .cx-lead h3{color:#fff}.cmw .cx-stack .cx-white{background:#fff;color:var(--blue-h);border-color:#fff}.cmw .cx-stack .cx-white:hover{background:var(--mist)}
+@media (max-width:760px){.cmw .cx-stack li{flex-direction:column;align-items:stretch;gap:16px;padding:22px}.cmw .cx-stack .btn{min-width:0}.cmw .wrap .cx-h3{font-size:24px}}
 </style>
-<section class="cmw bg-white" id="request-pilot" aria-labelledby="cm-campuses-request-title">
-  <div class="wrap">
-    <p class="eyebrow">Request a campus pilot</p>
-    <h2 id="cm-campuses-request-title">Bring Campus Mind to your campus.</h2>
-    <div class="measure">
-      <p>Tell us a little about your campus. You'll get an email right away with next steps, and we'll follow up within 3 business days.</p>
-    </div>
-    <form class="form-card wide" novalidate>
-      <fieldset class="choices">
-        <legend>I'm interested in<span class="req" aria-hidden="true">*</span></legend>
-        <label class="choice"><input type="radio" name="path" value="pilot" checked><span><strong>A free campus pilot</strong><span>Winter/spring 2027, about 10 faculty and 1,000 students.</span></span></label>
-        <label class="choice"><input type="radio" name="path" value="founding"><span><strong>Founding pricing</strong><span>A campus rollout for 2027–28, with a letter of intent.</span></span></label>
-      </fieldset>
+<section class="cmw bg-mist" id="join-CAP" aria-label="Apply to join the Campus Advisory Panel">
+  <div class="wrap" style="padding-top:16px">
+    <form class="form-card" novalidate>
       <div class="fields">
-        <div class="field"><label for="cr-first">First name<span class="req" aria-hidden="true">*</span></label><input id="cr-first" name="first_name" autocomplete="given-name" required></div>
-        <div class="field"><label for="cr-last">Last name <span class="opt">(optional)</span></label><input id="cr-last" name="last_name" autocomplete="family-name"></div>
-        <div class="field full"><label for="cr-email">Work email<span class="req" aria-hidden="true">*</span></label><input id="cr-email" name="email" type="email" autocomplete="email" placeholder="name@campus.edu" required></div>
-        <div class="field"><label for="cr-role">Role</label>
-          <select id="cr-role" name="role"><option value="">Choose one</option><option>Faculty</option><option>Department chair or dean</option><option>Teaching center or faculty development</option><option>Student affairs</option><option>Health and wellness services</option><option>Basic needs or CARE</option><option>Administrator</option><option>Other</option></select></div>
-        <div class="field"><label for="cr-college">College or university<span class="req" aria-hidden="true">*</span></label><input id="cr-college" name="college" autocomplete="organization" required></div>
-        <div class="field"><label for="cr-faculty">Faculty who could take part</label>
-          <select id="cr-faculty" name="faculty_count"><option value="">Choose one</option><option>1–4</option><option>5–10</option><option>11–25</option><option>26 or more</option><option>Not sure yet</option></select></div>
-        <div class="field"><label for="cr-students">Students they teach</label>
-          <select id="cr-students" name="student_count"><option value="">Choose one</option><option>Under 500</option><option>500–1,000</option><option>1,000–5,000</option><option>Over 5,000</option><option>Not sure yet</option></select></div>
-        <div class="field full"><label for="cr-msg">Anything else? <span class="opt">(optional)</span></label><textarea id="cr-msg" name="message" maxlength="2000" placeholder="Goals, timing or questions."></textarea></div>
+        <div class="field"><label for="cap-first">First name<span class="req" aria-hidden="true">*</span></label><input id="cap-first" name="first_name" autocomplete="given-name" required></div>
+        <div class="field"><label for="cap-last">Last name <span class="opt">(optional)</span></label><input id="cap-last" name="last_name" autocomplete="family-name"></div>
+        <div class="field full"><label for="cap-email">Work email<span class="req" aria-hidden="true">*</span></label><input id="cap-email" name="email" type="email" autocomplete="email" placeholder="name@campus.edu" required></div>
+        <div class="field"><label for="cap-role">Role</label>
+          <select id="cap-role" name="role"><option value="">Choose one</option><option>Faculty</option><option>Department chair</option><option>Staff</option><option>Teaching center or faculty development</option><option>Student affairs</option><option>Administrator</option><option>Other</option></select></div>
+        <div class="field"><label for="cap-college">College or university</label><input id="cap-college" name="college" autocomplete="organization"></div>
+        <div class="field full"><label for="cap-msg">Why are you interested?<span class="req" aria-hidden="true">*</span></label><textarea id="cap-msg" name="message" maxlength="2000" placeholder="A sentence or two is plenty." required></textarea></div>
       </div>
       <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-      <button type="submit" class="btn btn-primary">Send request</button>
+      <button type="submit" class="btn btn-primary">Apply to join</button>
       <div class="form-msg" role="status" aria-live="polite"></div>
-      <div class="fine">We'll only use this to follow up about Campus Mind. <a href="/privacy/" target="_top">Privacy</a></div>
+      <div class="fine">We review requests in the order they arrive and reply within 3 business days. <a href="/privacy/" target="_top">Privacy</a></div>
     </form>
   </div>
 </section>
 <script>
 (function(){
-  var s=document.getElementById('request-pilot'); if(!s) return;
+  var s=document.getElementById('join-CAP'); if(!s) return;
   var f=s.querySelector('form'), msg=s.querySelector('.form-msg'), btn=f.querySelector('button');
-  var URL='https://yiiploottsvkhnkvgbqf.supabase.co/functions/v1/campus-request';
+  var URL='https://yiiploottsvkhnkvgbqf.supabase.co/functions/v1/cap-apply';
   function say(t,ok){msg.textContent=t;msg.className='form-msg '+(ok?'ok':'err');}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var v=function(n){return f[n].value.trim();};
     if(!v('first_name')){say('Please add your first name.',false);f.first_name.focus();return;}
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))){say('Please enter a valid email address.',false);f.email.focus();return;}
-    if(!v('college')){say('Please add your college or university.',false);f.college.focus();return;}
-    var path=(f.querySelector('input[name=path]:checked')||{}).value||'pilot';
-    var body={path:path,first_name:v('first_name'),last_name:v('last_name'),email:v('email'),role:f.role.value,college:v('college'),faculty_count:f.faculty_count.value,student_count:f.student_count.value,message:v('message'),website:f.website.value,referrer:document.referrer||null,landing_path:location.pathname};
+    if(!v('message')){say('Please add a short message.',false);f.message.focus();return;}
+    var body={first_name:v('first_name'),last_name:v('last_name'),email:v('email'),role:f.role.value,college:v('college'),message:v('message'),website:f.website.value,referrer:document.referrer||null,landing_path:location.pathname};
     btn.disabled=true; say('Sending…',true);
     fetch(URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)})
       .then(function(r){return r.json().then(function(j){return {ok:r.ok,j:j};});})
-      .then(function(x){if(x.ok){f.reset();say("Thanks! Your request is in. Check your email for next steps.",true);if(window.gtag)gtag('event','generate_lead',{form:'campus_request',path:path});}else{say(x.j.error||'Something went wrong. Please try again.',false);}})
+      .then(function(x){if(x.ok){f.reset();say("Thanks! Your application is in. Check your email for a confirmation.",true);if(window.gtag)gtag('event','generate_lead',{form:'campus_advisory_panel'});}else{say(x.j.error||'Something went wrong. Please try again.',false);}})
       .catch(function(){say('Something went wrong. Please try again, or email Info@campusmind.io.',false);})
       .then(function(){btn.disabled=false;});
   });

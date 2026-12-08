@@ -1,5 +1,5 @@
 // Campus Mind · campus-request
-// Receives the campus pilot / founding pricing form on campusmind.org/campuses,
+// Receives the campus pilot / founding pricing form on campusmind.org/campus,
 // saves the request, emails the requester next steps and alerts the admin.
 // Deployed with "Verify JWT" OFF (the form is public). Uses the existing RESEND_API_KEY secret.
 import { createClient } from "npm:@supabase/supabase-js@2.45.4";
@@ -57,10 +57,10 @@ function confirmEmail(first: string, college: string, path: string) {
   ${P("Here's what happens next:")}
   <ol style="margin:0 0 16px;padding-left:22px">
     <li style="margin:0 0 8px"><b>We reply within 3 business days</b> to set up a short call.</li>
-    <li style="margin:0 0 8px"><b>On the call</b>, we'll talk through your goals, which faculty might take part and the campus resources students should see.</li>
-    <li style="margin:0"><b>Then we plan your start</b>, from onboarding faculty to sharing anonymous totals at the end of the term.</li>
+    <li style="margin:0 0 8px"><b>On the call</b>, we'll talk through your goals, which faculty might take part and the support you want students to find.</li>
+    <li style="margin:0"><b>Then we plan your start</b>, from onboarding faculty to sharing which support students turned to, in anonymous totals.</li>
   </ol>
-  ${P(`In the meantime, try the student check-in yourself at ${A("https://campusmind.io", "campusmind.io")} (about two minutes), or watch the ${A("https://www.campusmind.org/faculty/#cm-fd-01-demo", "35-second class demo")}. Faculty can also start on their own today: ${A("https://campusmind.io/joinpilot", "campusmind.io/joinpilot")}.`)}
+  ${P(`In the meantime, try the student check-in yourself at ${A("https://campusmind.io", "campusmind.io")} (about two minutes), or watch the ${A("https://www.campusmind.org/faculty/#cm-fd-01-demo", "30-second class demo")}. Faculty can also start on their own today: ${A("https://campusmind.io/joinpilot", "campusmind.io/joinpilot")}.`)}
   ${P("Questions before then? Just reply. I read every message.")}
   ${SIGN}`);
 }
