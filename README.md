@@ -27,7 +27,7 @@ Why each block carries its own styles: Grigora's Custom HTML block doesn't pick 
 - Put each block in a full-width Section with 0 padding and no frame.
 - Grigora overrides margins on `<p>` elements (v1.12 forces paragraph spacing inside `.wrap`). Use `<div>` (or `!important`) for anything that needs outer spacing or centering.
 - Links that leave the page use `target="_top"`.
-- Custom HTML blocks render straight into the page (no frame; checked live Nov 27), so an ID inside the block is enough for jump links. Grigora builds the page after the browser tries the jump, so arriving from another page needs a small jump-on-load script (see `sections/facultydevelopment/01-demo.html`).
+- Custom HTML blocks render straight into the page (no frame; checked live Nov 27), so an ID inside the block is enough for jump links. Grigora builds the page after the browser tries the jump, so arriving from another page needs a small jump-on-load script (see `sections/faculty/01-demo.html`).
 - Files (PDFs) live in Grigora Files, root-files/. GA4 counts `.pdf` link clicks as `file_download`; PDF links also carry a small onclick that sends the event to the parent page when the block runs in a frame (no double count otherwise).
 - Icons are inline SVG, outlined at a 2px stroke, drawn for Campus Mind.
 - Iframes only for the app (the check-in at campusmind.io). Words go in coded sections so Google indexes them.
@@ -41,7 +41,7 @@ Status (Nov 27, 2026): Home, Students, About and Faculty Development are live as
 
 | Name | File | ID | Background | Status |
 |---|---|---|---|---|
-| Hero | `00-hero.html` | cm-home-01-hero | white | Live. "Watch the 35-second demo →" goes to /facultydevelopment/#cm-fd-01-demo |
+| Hero | `00-hero.html` | cm-home-01-hero | white | Live. "Watch the 35-second demo →" goes to /faculty/#cm-fd-01-demo |
 | Section 1 | `01-familiar.html` | cm-home-02-familiar | cream | Live |
 | Section 2 | `02-how-it-works.html` | cm-home-03-how | white | Live |
 | Section 3 | `03-who-sees-what.html` | cm-home-04-who-sees | mist | Live |
@@ -54,7 +54,7 @@ Calls to action on Home: Hero (Try it in your class), Section 4 (Try it in your 
 
 ### New Home by audience, `/` (folder `home-audience/`, not live)
 
-Needs /faculty first (a duplicate of today's Home). Campus buttons go to /facultydevelopment/ until /campuses/ is live.
+Needs /faculty first (a duplicate of today's Home). Campus buttons go to /faculty/ until /campuses/ is live.
 
 | Section | File | ID | Background |
 |---|---|---|---|
@@ -91,7 +91,7 @@ Revision v2 (Nov 29, company first; preview, not yet live). Old Section 1 kept i
 | Section 4 | `04-who-we-are.html` | cm-about-04-team | white | Founder, then CAP founding members (Reva, Lorenzo), then advisors (Mario, Obi) |
 | Section 5 | `05-lets-talk.html` | cm-about-05-contact | cream | Programs paragraph moved into the journey |
 
-### Faculty Development, `/facultydevelopment/`
+### Faculty Development, `/faculty/`
 
 | Name | File | ID | Background | Notes | Status |
 |---|---|---|---|---|---|
