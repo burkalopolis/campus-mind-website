@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Eight-parts student handout rebuilt in code: `assets/students/eight-parts.html` prints to a two-page Letter PDF (`campus-mind-eight-parts.pdf`, same name as the one in Grigora Files). Same wording. Not uploaded yet.
 - 2026-12-08: Faculty Development renamed Faculty (`/faculty/`); folder is now `faculty/` and all section links point to `/faculty/`. Hero: "For faculty", 30-second demo. Redirect from /facultydevelopment pending. Not live yet.
 - 2026-12-08: New audience Home (styles v1.42), six sections in `home-audience/`: hero with three paths, faculty, students, campuses, privacy, where to start. The campus view shows which support is used, never what feels heavy. Not live yet; `home/` stays as the source of today's Home and the future /faculty page.
 - 2026-12-08: Students check-in now says about 2 minutes, go with your first thought (class time stays 5). Live.
