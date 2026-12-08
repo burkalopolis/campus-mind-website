@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: "Heavy" wording replaced across Campus, Home, Students, Faculty, About and the blog CTA with positive wording (find the right help, tailored suggestions to try, what helps). Left as is: the Faculty hero's sample app screens (they match the app), the privacy policy and the founder quote.
 - 2026-12-08: Campus hero map: Spiritual now leads to a success advisor (purpose).
 - 2026-12-08: Campus hero option `00-hero-journey.html` (v1.48): eight pathways in a student's mind open into an interactive hex-tile campus. For review; the live hero is still `00-hero.html`.
 - 2026-12-08: Campus hero headline runs full width on one line on desktop (v1.47).

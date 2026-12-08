@@ -3,9 +3,9 @@
     <div>
       <p class="eyebrow">For students</p>
       <h1 id="cm-students-hero-title">College is more than classes.</h1>
-      <p class="lead">Sleep, money, family, feeling behind: it all shows up in how you learn. Name what feels heavy, then find who on campus can help.</p>
+      <p class="lead">Sleep, money, family, feeling behind: it all shows up in how you learn. Find who on campus can help, and what to try first.</p>
       <div class="actions">
-        <a class="btn btn-primary" href="/students/#check-in" target="_top">Start with what feels heavy</a>
+        <a class="btn btn-primary" href="/students/#check-in" target="_top">Find the right help</a>
         <a class="btn btn-secondary" href="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/root-files/campus-mind-eight-parts.pdf" target="_blank" rel="noopener" onclick="try{if(window!==top&amp;&amp;top.gtag)top.gtag('event','file_download',{file_name:'campus-mind-eight-parts.pdf',file_extension:'pdf',link_url:this.href})}catch(e){}">Download the eight parts (PDF)</a>
       </div>
       <div class="muted">Free and private. Nothing here asks for your name.</div>
@@ -25,7 +25,7 @@
           <g class="wz-center"><text x="250" y="244" class="w-center">Whole</text><text x="250" y="266" class="w-center">person</text></g>
         </svg>
       <figcaption class="wz-cap" aria-live="polite">
-        <div class="wz-idle"><div class="wz-cue" hidden>Tap what feels heavy.</div><div class="wz-note">The whole-person framework: eight parts of college life, all connected.</div></div>
+        <div class="wz-idle"><div class="wz-cue" hidden>Tap what's on your mind.</div><div class="wz-note">The whole-person framework: eight parts of college life, all connected.</div></div>
         <div class="wz-pick" hidden>
           <div class="wz-line"></div>
           <div class="wz-links"><a class="link wz-res" href="https://campusmind.io/resources" target="_blank" rel="noopener"></a><a class="link" href="#check-in">Take the check-in ↓</a></div>
@@ -42,7 +42,7 @@
   var prompts={"Physical": "Running low on sleep or energy? Start small.", "Emotional": "Carrying a lot of stress? You don't have to carry it alone.", "Intellectual": "Feeling behind in class? It's okay to ask for help.", "Social": "Feeling a bit alone? Many students do.", "Spiritual": "Looking for more purpose? Start with what matters to you.", "Environmental": "Is home or your study space wearing on you? There's help for that.", "Occupational": "Juggling work and school? Make a plan that fits you.", "Financial": "Money feeling tight? You're not the only one."};
   var q=function(c){return w.querySelector(c)};
   var svg=q('svg'),slices=[].slice.call(w.querySelectorAll('.wz-slice')),mid=w.querySelectorAll('.wz-center text'),current='';
-  svg.setAttribute('role','group');svg.removeAttribute('aria-labelledby');svg.setAttribute('aria-label','Eight parts of life. Choose what feels heavy.');
+  svg.setAttribute('role','group');svg.removeAttribute('aria-labelledby');svg.setAttribute('aria-label','Eight parts of life. Choose what is on your mind.');
   var t=svg.querySelector('title');if(t)t.remove();
   q('.wz-cue').hidden=false;
   function show(part){
