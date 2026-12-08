@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Campus hero map: Spiritual now leads to a success advisor (purpose).
 - 2026-12-08: Campus hero option `00-hero-journey.html` (v1.48): eight pathways in a student's mind open into an interactive hex-tile campus. For review; the live hero is still `00-hero.html`.
 - 2026-12-08: Campus hero headline runs full width on one line on desktop (v1.47).
 - 2026-12-08: Campus page (`/campus/`, folder renamed from `campuses/`) rebuilt to follow the new Home (styles v1.46): mind map hero, three views, what helps, comparison, pilot, FAQ, stacked calls to action, request form, Campus Advisory Panel. The campus sees which support is used, never what feels heavy. The request form's Supabase table and function are live.
