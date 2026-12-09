@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Students hero: "Tap what's on your mind." shows even before the script runs (Grigora editor preview).
 - 2026-12-08: Home hero compact picks on tablets too, up to 900px (v1.52).
 - 2026-12-08: Home hero phone layout made to win over the CSS copies in later blocks (v1.51).
 - 2026-12-08: Home hero picks on phones: icon and title share a row, link follows the sentence (v1.50). Student line matches the live wording.
