@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Students Section 2 and Home Section 2 headline: "How's life outside class?"
 - 2026-12-08: Students hero: "Tap what's on your mind." shows even before the script runs (Grigora editor preview).
 - 2026-12-08: Home hero compact picks on tablets too, up to 900px (v1.52).
 - 2026-12-08: Home hero phone layout made to win over the CSS copies in later blocks (v1.51).
