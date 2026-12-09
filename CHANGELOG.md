@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Home hero phone layout made to win over the CSS copies in later blocks (v1.51).
 - 2026-12-08: Home hero picks on phones: icon and title share a row, link follows the sentence (v1.50). Student line matches the live wording.
 - 2026-12-08: Campus FAQ reorganized into Getting started, The fall campus pilot, Privacy and setup, For faculty; planned features marked (v1.49).
 - 2026-12-08: "Heavy" wording replaced across Campus, Home, Students, Faculty, About and the blog CTA with positive wording (find the right help, tailored suggestions to try, what helps). Left as is: the Faculty hero's sample app screens (they match the app), the privacy policy and the founder quote.
