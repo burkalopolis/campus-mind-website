@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Blog CTA student card: check-in button goes to /students/#check-in; new "Explore resources" link to /students/#explore-resources.
 - 2026-12-08: Campus Section 1: tabs and the Campus view show before the script runs (Grigora editor).
 - 2026-12-08: Students Section 2 and Home Section 2 headline: "How's life outside class?"
 - 2026-12-08: Students hero: "Tap what's on your mind." shows even before the script runs (Grigora editor preview).
