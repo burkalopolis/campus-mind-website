@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-08: Blog post bar (`blog/post-bar.html`, v1.54): theme label on the left, a line and link on the right, picked by each post's theme (list in `docs/blog-bar-themes.md`).
 - 2026-12-08: Blog CTA: both cards keep button and link on one row, aligned at the bottom; faculty button now "Try it in your class" (v1.53).
 - 2026-12-08: Blog CTA student card: check-in button goes to /students/#check-in; new "Explore resources" link to /students/#explore-resources.
 - 2026-12-08: Campus Section 1: tabs and the Campus view show before the script runs (Grigora editor).

@@ -156,3 +156,7 @@ The request form saves to `campus_requests` through the `campus-request` functio
 | 7 | 07-request (#request-pilot) | white |
 | 8 | 08-advisory-panel | mist |
 | 8b | 08b-cap-form (#join-CAP) | mist |
+
+## Blog post bar (`blog/post-bar.html`)
+
+One Custom HTML block at the top of the blog post template, under the header. Label on the left, line and link on the right, by each post's theme. Themes: `docs/blog-bar-themes.md` (the map is inside the block). New posts not in the map get a theme from words in their title.
