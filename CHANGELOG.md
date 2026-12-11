@@ -1,5 +1,7 @@
 # Changelog
 
+- 2026-12-11: Students: "parts" → "dimensions" (hero, 01, wheel labels, PDF buttons); 03 professor sees totals "once enough students have checked in (at least 5)"; 04 student check-in "about 2 minutes" (text and share email), professor link "Try the live class check-in demo →" (was Join the pilot).
+- 2026-12-11: Semester Challenge "opens in January" (Faculty 05b, 06, syllabus-signup email).
 - 2026-12-11: Blog end-of-post box: faculty button "Lead a free class check-in" goes straight to campusmind.io/launch/ (event `blog_faculty_launch`); "Try the demo →" to the Faculty page demo; "Free for faculty, no account needed." Post bar: faculty line "Try the demo →", campus leaders line "See what support works →".
 - 2026-12-11: Home 03 and 05: campus button "See what support works"; start-card buttons centered and wrap cleanly on tablet, "check-in" no longer breaks at the hyphen (v1.56).
 - 2026-12-11: Home 01, 04, 05: "Lead a free class check-in" (campusmind.io/launch/), "Watch the demo"; campus card lowered to /campus/; privacy minimum wording; Home 02 wheel label "dimensions".

@@ -48,7 +48,7 @@ const A = (href: string, text: string) => `<a href="${href}" style="color:#4A6FA
 
 function statementEmail(firstName: string, pilot: boolean) {
   const pilotPara = pilot
-    ? `Thanks for your interest in the Semester Challenge. It opens this spring, and we'll let you know. You can start now: ${A("https://campusmind.io/launch/", "lead a free class check-in")}. It takes about 5 minutes of class time, students check in privately, and your class sees anonymous totals with discussion topics. No account needed; save your class with one email to keep it.`
+    ? `Thanks for your interest in the Semester Challenge. It opens in January, and we'll let you know. You can start now: ${A("https://campusmind.io/launch/", "lead a free class check-in")}. It takes about 5 minutes of class time, students check in privately, and your class sees anonymous totals with discussion topics. No account needed; save your class with one email to keep it.`
     : `When you're ready, try it live: ${A("https://campusmind.io/launch/", "lead a free class check-in")}. It takes about 5 minutes of class time, students check in privately, and your class sees anonymous totals with discussion topics. No account needed, and you can ${A("https://campusmind.io/demo/", "try the demo first")}.`;
   return `<div style="background:#F7F4EE;padding:32px 16px;font-family:Arial,sans-serif;color:#2E3060">
   <div style="max-width:560px;margin:0 auto;background:#fff;border-radius:16px;padding:32px;font-size:16px;line-height:1.6">

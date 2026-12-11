@@ -6,13 +6,13 @@
       <p class="lead">Sleep, money, family, feeling behind: it all shows up in how you learn. Find who on campus can help, and what to try first.</p>
       <div class="actions">
         <a class="btn btn-primary" href="/students/#check-in" target="_top">Find the right help</a>
-        <a class="btn btn-secondary" href="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/root-files/campus-mind-eight-parts.pdf" target="_blank" rel="noopener" onclick="try{if(window!==top&amp;&amp;top.gtag)top.gtag('event','file_download',{file_name:'campus-mind-eight-parts.pdf',file_extension:'pdf',link_url:this.href})}catch(e){}">Download the eight parts (PDF)</a>
+        <a class="btn btn-secondary" href="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/root-files/campus-mind-eight-parts.pdf" target="_blank" rel="noopener" onclick="try{if(window!==top&amp;&amp;top.gtag)top.gtag('event','file_download',{file_name:'campus-mind-eight-parts.pdf',file_extension:'pdf',link_url:this.href})}catch(e){}">Download the eight dimensions (PDF)</a>
       </div>
       <div class="muted">Free and private. Nothing here asks for your name.</div>
     </div>
     <figure class="wheel wz" id="cm-wheel">
         <svg viewBox="-14 -14 528 528" role="img" aria-labelledby="cm-wheel-title">
-          <title id="cm-wheel-title">Eight parts of life: Physical: sleep, food, movement; Emotional: stress, mood, coping; Intellectual: learning, curiosity; Social: friends, belonging; Spiritual: purpose, values; Environmental: where you live and study; Occupational: work, career, your time; Financial: money, basic needs</title>
+          <title id="cm-wheel-title">Eight dimensions of wellbeing: Physical: sleep, food, movement; Emotional: stress, mood, coping; Intellectual: learning, curiosity; Social: friends, belonging; Spiritual: purpose, values; Environmental: where you live and study; Occupational: work, career, your time; Financial: money, basic needs</title>
           <g class="wz-slice" data-part="Physical" style="--x:0.0px;--y:-12.0px;--i:0"><path stroke="#FFFFFF" stroke-width="3" d="M156.6 24.6A244 244 0 0 1 343.4 24.6L279.8 177.9A78 78 0 0 0 220.2 177.9Z" fill="#D4897A"/><text x="250.0" y="70.0" class="w-name">Physical</text><text x="250.0" y="88.0" class="w-def">sleep, food,</text><text x="250.0" y="104.0" class="w-def">movement</text></g>
           <g class="wz-slice" data-part="Emotional" style="--x:8.5px;--y:-8.5px;--i:1"><path stroke="#FFFFFF" stroke-width="3" d="M343.4 24.6A244 244 0 0 1 475.4 156.6L322.1 220.2A78 78 0 0 0 279.8 177.9Z" fill="#E8B484"/><text x="367.4" y="118.6" class="w-name">Emotional</text><text x="367.4" y="136.6" class="w-def">stress, mood,</text><text x="367.4" y="152.6" class="w-def">coping</text></g>
           <g class="wz-slice" data-part="Intellectual" style="--x:12.0px;--y:-0.0px;--i:2"><path stroke="#FFFFFF" stroke-width="3" d="M475.4 156.6A244 244 0 0 1 475.4 343.4L322.1 279.8A78 78 0 0 0 322.1 220.2Z" fill="#E8D98A"/><text x="416.0" y="236.0" class="w-name">Intellectual</text><text x="416.0" y="254.0" class="w-def">learning,</text><text x="416.0" y="270.0" class="w-def">curiosity</text></g>
@@ -25,7 +25,7 @@
           <g class="wz-center"><text x="250" y="244" class="w-center">Whole</text><text x="250" y="266" class="w-center">person</text></g>
         </svg>
       <figcaption class="wz-cap" aria-live="polite">
-        <div class="wz-idle"><div class="wz-cue">Tap what's on your mind.</div><div class="wz-note">The whole-person framework: eight parts of college life, all connected.</div></div>
+        <div class="wz-idle"><div class="wz-cue">Tap what's on your mind.</div><div class="wz-note">The whole-person framework: eight dimensions of wellbeing, all connected.</div></div>
         <div class="wz-pick" hidden>
           <div class="wz-line"></div>
           <div class="wz-links"><a class="link wz-res" href="https://campusmind.io/resources" target="_blank" rel="noopener"></a><a class="link" href="#check-in">Take the check-in ↓</a></div>
@@ -42,7 +42,7 @@
   var prompts={"Physical": "Running low on sleep or energy? Start small.", "Emotional": "Carrying a lot of stress? You don't have to carry it alone.", "Intellectual": "Feeling behind in class? It's okay to ask for help.", "Social": "Feeling a bit alone? Many students do.", "Spiritual": "Looking for more purpose? Start with what matters to you.", "Environmental": "Is home or your study space wearing on you? There's help for that.", "Occupational": "Juggling work and school? Make a plan that fits you.", "Financial": "Money feeling tight? You're not the only one."};
   var q=function(c){return w.querySelector(c)};
   var svg=q('svg'),slices=[].slice.call(w.querySelectorAll('.wz-slice')),mid=w.querySelectorAll('.wz-center text'),current='';
-  svg.setAttribute('role','group');svg.removeAttribute('aria-labelledby');svg.setAttribute('aria-label','Eight parts of life. Choose what is on your mind.');
+  svg.setAttribute('role','group');svg.removeAttribute('aria-labelledby');svg.setAttribute('aria-label','Eight dimensions of wellbeing. Choose what is on your mind.');
   var t=svg.querySelector('title');if(t)t.remove();
   q('.wz-cue').hidden=false;
   function show(part){
