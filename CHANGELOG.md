@@ -43,7 +43,7 @@
 - 2026-11-29: Campuses page (`/campuses/`) built as coded sections: Hero (mind map) + 6. Styles v1.31 (mind map, views, comparison table, FAQ, choice cards). Request form posts to a new `campus-request` function (written, not yet deployed).
 
 ## v1.56 (2026-12-11) Home 05
-- Campus card button: "See what support works".
+- Campus card button: "See what support works" (Home 05 and 03).
 - Start-card buttons: centered, wrap cleanly on tablet; "check-in" no longer breaks at the hyphen.
 
 ## v1.55 (2026-12-11) Free class check-in + Semester Challenge: Faculty page
