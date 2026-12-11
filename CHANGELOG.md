@@ -46,13 +46,6 @@
 - End-of-post box: faculty button "Lead a free class check-in" goes straight to campusmind.io/launch/ (event `blog_faculty_launch`); "Try the demo →" to the Faculty page demo; "Free for faculty, no account needed."
 - Post bar: faculty line "Try the demo →"; campus leaders line "See what support works →".
 
-## v1.56 (2026-12-11) Campus page: Semester Challenge timeline
-- 00 hero caption: "dimension". 02: faculty never ranked or compared.
-- 04 rollout: Spring 2027 Semester Challenge (free) → letter of intent → Fall 2027 campus pilot.
-- 05 FAQ: free class check-in and Semester Challenge wording, chosen minimum (5 to 25), Watch the demo, new question on instructors' results (also in FAQ structured data).
-- 06: start line and share email. 07: request choices "Start this spring" / "A fall campus pilot" (values unchanged: pilot, founding).
-- campus-request email: new wording and links (needs redeploy).
-
 ## v1.56 (2026-12-11) Home 05
 - Campus card button: "See what support works" (Home 05 and 03).
 - Start-card buttons: centered, wrap cleanly on tablet; "check-in" no longer breaks at the hyphen.
