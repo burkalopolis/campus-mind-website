@@ -42,6 +42,13 @@
 - 2026-11-29: Brand data for Google (`snippets/brand-schema.html`), for the site-wide head.
 - 2026-11-29: Campuses page (`/campuses/`) built as coded sections: Hero (mind map) + 6. Styles v1.31 (mind map, views, comparison table, FAQ, choice cards). Request form posts to a new `campus-request` function (written, not yet deployed).
 
+## v1.56 (2026-12-11) Campus page: Semester Challenge timeline
+- 00 hero caption: "dimension". 02: faculty never ranked or compared.
+- 04 rollout: Spring 2027 Semester Challenge (free) → letter of intent → Fall 2027 campus pilot.
+- 05 FAQ: free class check-in and Semester Challenge wording, chosen minimum (5 to 25), Watch the demo, new question on instructors' results (also in FAQ structured data).
+- 06: start line and share email. 07: request choices "Start this spring" / "A fall campus pilot" (values unchanged: pilot, founding).
+- campus-request email: new wording and links (needs redeploy).
+
 ## v1.56 (2026-12-11) Home 05
 - Campus card button: "See what support works" (Home 05 and 03).
 - Start-card buttons: centered, wrap cleanly on tablet; "check-in" no longer breaks at the hyphen.
