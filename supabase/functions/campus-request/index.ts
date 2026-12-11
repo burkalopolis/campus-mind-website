@@ -45,13 +45,13 @@ async function sendEmail(msg: Record<string, unknown>) {
 const P = (s: string) => `<p style="margin:0 0 16px">${s}</p>`;
 const A = (href: string, text: string) => `<a href="${href}" style="color:#4A6FA5;font-weight:700">${text}</a>`;
 const SIGN = `<p style="margin:0">Stephen Burke<br>Founder and CEO, Campus Mind<br>${A("https://www.campusmind.org", "campusmind.org")}</p>
-  <p style="margin:28px 0 0;padding-top:16px;border-top:1px solid #DCE3EC;color:#5B5E7A;font-size:12px;line-height:1.5">You're receiving this because you requested a campus pilot at campusmind.org.<br>Campus Mind Inc. · 2108 N St, Ste N, Sacramento, CA 95816 · ${A("https://www.campusmind.org/privacy/", "Privacy")}</p>`;
+  <p style="margin:28px 0 0;padding-top:16px;border-top:1px solid #DCE3EC;color:#5B5E7A;font-size:12px;line-height:1.5">You're receiving this because you contacted Campus Mind about a campus pilot at campusmind.org.<br>Campus Mind Inc. · 2108 N St, Ste N, Sacramento, CA 95816 · ${A("https://www.campusmind.org/privacy/", "Privacy")}</p>`;
 
 function confirmEmail(first: string, college: string, path: string) {
   const c = college ? ` for ${esc(college)}` : "";
   const intro = path === "founding"
-    ? `Thanks for asking about founding pricing${c}. Founding pricing is for campuses that start a campus rollout in 2027–28, and we set it with each campus in a letter of intent.`
-    : `Thanks for requesting a free campus pilot${c}. The winter/spring 2027 pilot starts with about 10 faculty and 1,000 students.`;
+    ? `Thanks for asking about founding pricing${c}. Founding pricing is for campuses that start a fall 2027 campus pilot, and we set it with each campus in a letter of intent.`
+    : `Thanks for joining the fall campus pilot interest list${c}. A good first step: invite your faculty to the free Semester Challenge in January. Each faculty member leads a class check-in twice in the semester. There's a ready-to-send faculty invite at ${A("https://www.campusmind.org/campus/#faculty-invite", "campusmind.org/campus")}.`;
   return layout(`${P(`Hi ${esc(first)},`)}
   ${P(intro)}
   ${P("Here's what happens next:")}
@@ -60,7 +60,7 @@ function confirmEmail(first: string, college: string, path: string) {
     <li style="margin:0 0 8px"><b>On the call</b>, we'll talk through your goals, which faculty might take part and the support you want students to find.</li>
     <li style="margin:0"><b>Then we plan your start</b>, from onboarding faculty to sharing which support students turned to, in anonymous totals.</li>
   </ol>
-  ${P(`In the meantime, try the student check-in yourself at ${A("https://campusmind.io", "campusmind.io")} (about two minutes), or watch the ${A("https://www.campusmind.org/faculty/#cm-fd-01-demo", "30-second class demo")}. Faculty can also start on their own today: ${A("https://campusmind.io/joinpilot", "campusmind.io/joinpilot")}.`)}
+  ${P(`In the meantime, try the student check-in yourself at ${A("https://campusmind.io", "campusmind.io")} (about two minutes), or try the ${A("https://campusmind.io/campus-demo/", "campus demo")}. Faculty can also start on their own today: ${A("https://campusmind.io/launch/", "lead a free class check-in")}.`)}
   ${P("Questions before then? Just reply. I read every message.")}
   ${SIGN}`);
 }
@@ -114,12 +114,12 @@ Deno.serve(async (req) => {
   const sent = await sendEmail({
     to: [email],
     reply_to: INFO,
-    subject: path === "founding" ? "Campus Mind founding pricing: next steps" : "Your Campus Mind campus pilot request: next steps",
+    subject: path === "founding" ? "Campus Mind founding pricing: next steps" : "You're on the Campus Mind fall pilot interest list",
     html: confirmEmail(first, college, path),
   });
   if (sent && row) await db.from("campus_requests").update({ confirmation_sent_at: new Date().toISOString() }).eq("id", row.id);
 
-  const label = path === "founding" ? "Founding pricing" : "Free campus pilot";
+  const label = path === "founding" ? "Founding pricing" : "Fall pilot interest list";
   await sendEmail({
     to: [ADMIN],
     reply_to: email,

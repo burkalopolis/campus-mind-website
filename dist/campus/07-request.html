@@ -619,19 +619,40 @@
 .cmw .ws-hub{fill:var(--blue)}
 @media (max-width:760px){.cmw .fd-steps{grid-template-columns:1fr;gap:16px}.cmw .fd-demo-frame iframe{height:820px}}
 .cmw .hx-start .btn{text-align:center !important;line-height:1.25 !important;padding:10px 18px !important}
+.cmw .cx-qs{list-style:none !important;margin:20px 0 0 !important;padding:0 !important;display:flex;flex-wrap:wrap;gap:10px}
+.cmw .cx-qs li{margin:0 !important;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-weight:800;font-size:15px;color:var(--night)}
+.cmw .cx-demo{margin:28px 0 32px}
+.cmw .cx-demo-frame{border-radius:16px;overflow:hidden;background:var(--mist);border:1px solid var(--line);box-shadow:0 8px 32px rgba(46,48,96,.12)}
+.cmw .cx-demo-frame iframe{display:block;width:100%;height:1100px;border:0}
+.cmw .cx-demo figcaption{margin-top:8px;font-size:13px;color:var(--ink);text-align:right}
+.cmw .cx-learn .cx-planned{background:#fff;border:1.5px dashed var(--line)}
+.cmw .cx-private{margin-top:24px}
+.cmw .cx-cap-note{margin-top:16px}
+.cmw .cx-star{color:var(--gold);font-size:18px;line-height:1}
+.cmw .compare thead th.cm{background:var(--blue) !important;color:#fff !important;border-radius:12px 12px 0 0;border-bottom-color:var(--blue) !important}
+.cmw .compare td.cm{background:#E6EDF7 !important;color:var(--night);border-left:3px solid var(--blue);border-right:3px solid var(--blue)}
+.cmw .compare tbody tr:first-child td.cm{border-top-left-radius:0 !important;border-top-right-radius:0 !important}
+.cmw .compare tbody tr:last-child td.cm{border-bottom:3px solid var(--blue);border-radius:0 0 12px 12px}
+.cmw .cx-invite{max-width:860px;margin:40px auto 0;padding:28px;border-radius:16px;background:#fff;border:1px solid var(--line);scroll-margin-top:24px}
+.cmw .cx-invite h3{margin:0 0 4px;font-size:22px;font-weight:800}
+.cmw .cx-mail{margin:16px 0 8px;border:1px solid var(--line);border-radius:12px;background:var(--cream);overflow:hidden}
+.cmw .cx-mail-subj{padding:12px 16px;border-bottom:1px solid var(--line);font-weight:700;color:var(--night)}
+.cmw .cx-mail-subj span:first-child{color:var(--ink);font-weight:600;margin-right:6px}
+.cmw .cx-mail-body{margin:0;padding:16px;white-space:pre-wrap;font-family:"Nunito Sans",Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--night)}
+@media (max-width:760px){.cmw .cx-demo-frame iframe{height:1000px}.cmw .compare td.cm{border-left:4px solid var(--gold);border-right:0;border-bottom:0}.cmw .compare tbody tr:last-child td.cm{border-bottom:0;border-radius:0}.cmw .cx-invite{padding:20px}}
 </style>
 <section class="cmw bg-white" id="request-pilot" aria-labelledby="cm-campus-request-title">
   <div class="wrap">
-    <p class="eyebrow">Bring it to your campus</p>
-    <h2 id="cm-campus-request-title">Tell us about your campus.</h2>
+    <p class="eyebrow">Fall 2027 campus pilot</p>
+    <h2 id="cm-campus-request-title">Join the fall pilot interest list.</h2>
     <div class="measure">
       <p>You'll get an email right away with next steps, and we'll follow up within 3 business days.</p>
     </div>
     <form class="form-card wide" novalidate>
       <fieldset class="choices">
         <legend>I'm interested in<span class="req" aria-hidden="true">*</span></legend>
-        <label class="choice"><input type="radio" name="path" value="pilot" checked><span><strong>A free campus pilot</strong><span>Winter/spring 2027, about 10 faculty and 1,000 students.</span></span></label>
-        <label class="choice"><input type="radio" name="path" value="founding"><span><strong>Founding pricing</strong><span>A campus rollout for 2027–28, with a letter of intent.</span></span></label>
+        <label class="choice"><input type="radio" name="path" value="pilot" checked><span><strong>The fall pilot interest list</strong><span>Hear first when fall campus pilots open, and get help inviting faculty in January.</span></span></label>
+        <label class="choice"><input type="radio" name="path" value="founding"><span><strong>A founding pricing conversation</strong><span>For campuses ready to talk about a fall pilot and a letter of intent.</span></span></label>
       </fieldset>
       <div class="fields">
         <div class="field"><label for="cr-first">First name<span class="req" aria-hidden="true">*</span></label><input id="cr-first" name="first_name" autocomplete="given-name" required></div>
@@ -647,7 +668,7 @@
         <div class="field full"><label for="cr-msg">Anything else? <span class="opt">(optional)</span></label><textarea id="cr-msg" name="message" maxlength="2000" placeholder="Goals, timing or questions."></textarea></div>
       </div>
       <div class="hp" aria-hidden="true"><label>Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-      <button type="submit" class="btn btn-primary">Send request</button>
+      <button type="submit" class="btn btn-primary">Join the interest list</button>
       <div class="form-msg" role="status" aria-live="polite"></div>
       <div class="fine">We'll only use this to follow up about Campus Mind. <a href="/privacy/" target="_top">Privacy</a></div>
     </form>

@@ -619,14 +619,78 @@
 .cmw .ws-hub{fill:var(--blue)}
 @media (max-width:760px){.cmw .fd-steps{grid-template-columns:1fr;gap:16px}.cmw .fd-demo-frame iframe{height:820px}}
 .cmw .hx-start .btn{text-align:center !important;line-height:1.25 !important;padding:10px 18px !important}
+.cmw .cx-qs{list-style:none !important;margin:20px 0 0 !important;padding:0 !important;display:flex;flex-wrap:wrap;gap:10px}
+.cmw .cx-qs li{margin:0 !important;padding:8px 16px;border-radius:999px;background:#fff;border:1px solid var(--line);font-family:Nunito,"Nunito Sans",Arial,sans-serif;font-weight:800;font-size:15px;color:var(--night)}
+.cmw .cx-demo{margin:28px 0 32px}
+.cmw .cx-demo-frame{border-radius:16px;overflow:hidden;background:var(--mist);border:1px solid var(--line);box-shadow:0 8px 32px rgba(46,48,96,.12)}
+.cmw .cx-demo-frame iframe{display:block;width:100%;height:1100px;border:0}
+.cmw .cx-demo figcaption{margin-top:8px;font-size:13px;color:var(--ink);text-align:right}
+.cmw .cx-learn .cx-planned{background:#fff;border:1.5px dashed var(--line)}
+.cmw .cx-private{margin-top:24px}
+.cmw .cx-cap-note{margin-top:16px}
+.cmw .cx-star{color:var(--gold);font-size:18px;line-height:1}
+.cmw .compare thead th.cm{background:var(--blue) !important;color:#fff !important;border-radius:12px 12px 0 0;border-bottom-color:var(--blue) !important}
+.cmw .compare td.cm{background:#E6EDF7 !important;color:var(--night);border-left:3px solid var(--blue);border-right:3px solid var(--blue)}
+.cmw .compare tbody tr:first-child td.cm{border-top-left-radius:0 !important;border-top-right-radius:0 !important}
+.cmw .compare tbody tr:last-child td.cm{border-bottom:3px solid var(--blue);border-radius:0 0 12px 12px}
+.cmw .cx-invite{max-width:860px;margin:40px auto 0;padding:28px;border-radius:16px;background:#fff;border:1px solid var(--line);scroll-margin-top:24px}
+.cmw .cx-invite h3{margin:0 0 4px;font-size:22px;font-weight:800}
+.cmw .cx-mail{margin:16px 0 8px;border:1px solid var(--line);border-radius:12px;background:var(--cream);overflow:hidden}
+.cmw .cx-mail-subj{padding:12px 16px;border-bottom:1px solid var(--line);font-weight:700;color:var(--night)}
+.cmw .cx-mail-subj span:first-child{color:var(--ink);font-weight:600;margin-right:6px}
+.cmw .cx-mail-body{margin:0;padding:16px;white-space:pre-wrap;font-family:"Nunito Sans",Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--night)}
+@media (max-width:760px){.cmw .cx-demo-frame iframe{height:1000px}.cmw .compare td.cm{border-left:4px solid var(--gold);border-right:0;border-bottom:0}.cmw .compare tbody tr:last-child td.cm{border-bottom:0;border-radius:0}.cmw .cx-invite{padding:20px}}
 </style>
 <section class="cmw bg-cream" id="cm-campus-start" aria-labelledby="cm-campus-start-title">
   <div class="wrap">
-    <h2 id="cm-campus-start-title" class="hx-mid">Where would you like to start?</h2>
+    <h2 id="cm-campus-start-title" class="hx-mid">Bring it to your campus.</h2>
     <ul class="cx-stack">
-      <li class="cx-lead"><div><h3>Bring it to your campus</h3><div>Start a free pilot this winter/spring with your faculty and support teams.</div></div><a class="btn cx-white hx-btn" href="#request-pilot">Request a campus pilot</a></li>
-      <li class=""><div><h3>Help shape it</h3><div>Join the Campus Advisory Panel. About 1 hour a month.</div></div><a class="btn btn-primary hx-btn" href="#join-CAP">Join the panel</a></li>
-      <li class=""><div><h3>Know someone who should see this?</h3><div>Share it with a colleague in one click.</div></div><a class="btn btn-secondary hx-btn" href="mailto:?subject=Campus%20Mind%20for%20our%20campus&amp;body=Hi%2C%0A%0AI%20found%20Campus%20Mind%2C%20a%202-minute%20check-in%20that%20helps%20students%20find%20campus%20support%20early.%20The%20winter/spring%20pilot%20is%20free%20for%20campuses.%20I%20thought%20of%20you%3A%0A%0Ahttps%3A//www.campusmind.org/campus/">Share with a colleague</a></li>
+      <li class="cx-lead"><div><h3>Invite faculty to lead a class check-in</h3><div>A ready-to-send email for your faculty mailing list. It introduces Campus Mind and the January Semester Challenge.</div></div><a class="btn cx-white hx-btn" href="#faculty-invite">Get the faculty invite</a></li>
+      <li><div><h3>Join the fall pilot interest list</h3><div>Tell us about your campus, and we'll follow up within 3 business days.</div></div><a class="btn btn-primary hx-btn" href="#request-pilot">Join the interest list</a></li>
+      <li><div><h3>Help shape it</h3><div>Join the Campus Advisory Panel. About 1 hour a month.</div></div><a class="btn btn-secondary hx-btn" href="#join-CAP">Join the panel</a></li>
+      <li><div><h3>Know someone who should see this?</h3><div>Share it with a colleague in one click.</div></div><a class="btn btn-secondary hx-btn" href="mailto:?subject=Campus%20Mind%20for%20our%20campus&amp;body=Hi%2C%0A%0AI%20found%20Campus%20Mind%2C%20a%202-minute%20check-in%20that%20helps%20students%20find%20campus%20support%20early.%20Faculty%20can%20try%20it%20free%20today%2C%20and%20there%27s%20an%20interactive%20campus%20demo%3A%0A%0Ahttps%3A%2F%2Fwww.campusmind.org%2Fcampus%2F">Share with a colleague</a></li>
     </ul>
+    <div class="cx-invite" id="faculty-invite">
+      <h3>Faculty invite email</h3>
+      <p class="muted">Copy it into your faculty mailing list or newsletter. Edit anything you like.</p>
+      <div class="cx-mail">
+        <div class="cx-mail-subj"><span>Subject</span> <span class="cx-subj-text">A free 5-minute class check-in for your students</span></div>
+        <pre class="cx-mail-body">Hi everyone,
+
+Our students bring more than coursework to class: sleep, money, family, work. Campus Mind is a free, private check-in that helps them find support that fits.
+
+You can lead it in about 5 minutes of class time:
+1. Go to campusmind.io/launch, name your class and put the QR code on the screen.
+2. Students check in privately on their phones in about 2 minutes. No names.
+3. Your class sees anonymous totals, with discussion prompts and resources to try.
+
+No account is needed to try it. Save your class with one email to keep the results.
+
+In January, join the Semester Challenge: lead a class check-in twice in the semester and see how your class changed.
+
+Try the demo first: campusmind.org/faculty
+
+[Your name]</pre>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-primary cx-copy">Copy the email</button>
+        <a class="link" href="mailto:?subject=A%20free%205-minute%20class%20check-in%20for%20your%20students&amp;body=Hi%20everyone%2C%0A%0AOur%20students%20bring%20more%20than%20coursework%20to%20class%3A%20sleep%2C%20money%2C%20family%2C%20work.%20Campus%20Mind%20is%20a%20free%2C%20private%20check-in%20that%20helps%20them%20find%20support%20that%20fits.%0A%0AYou%20can%20lead%20it%20in%20about%205%20minutes%20of%20class%20time%3A%0A1.%20Go%20to%20campusmind.io%2Flaunch%2C%20name%20your%20class%20and%20put%20the%20QR%20code%20on%20the%20screen.%0A2.%20Students%20check%20in%20privately%20on%20their%20phones%20in%20about%202%20minutes.%20No%20names.%0A3.%20Your%20class%20sees%20anonymous%20totals%2C%20with%20discussion%20prompts%20and%20resources%20to%20try.%0A%0ANo%20account%20is%20needed%20to%20try%20it.%20Save%20your%20class%20with%20one%20email%20to%20keep%20the%20results.%0A%0AIn%20January%2C%20join%20the%20Semester%20Challenge%3A%20lead%20a%20class%20check-in%20twice%20in%20the%20semester%20and%20see%20how%20your%20class%20changed.%0A%0ATry%20the%20demo%20first%3A%20campusmind.org%2Ffaculty%0A%0A%5BYour%20name%5D" data-cta="campus_invite_mail">Open in my email →</a>
+      </div>
+      <div class="form-msg cx-copy-msg" role="status" aria-live="polite"></div>
+    </div>
   </div>
 </section>
+<script>
+(function(){
+  var s=document.getElementById('faculty-invite');if(!s)return;
+  var b=s.querySelector('.cx-copy'),m=s.querySelector('.cx-copy-msg');
+  function track(n){if(window.gtag)gtag('event','campus_invite',{action:n});}
+  b.addEventListener('click',function(){
+    var t='Subject: '+s.querySelector('.cx-subj-text').textContent+'\n\n'+s.querySelector('.cx-mail-body').textContent;
+    function ok(){m.textContent='Copied. Paste it into your email.';m.className='form-msg cx-copy-msg ok';track('copy');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){m.textContent='Select the text above and copy it.';m.className='form-msg cx-copy-msg err';});}
+    else{m.textContent='Select the text above and copy it.';m.className='form-msg cx-copy-msg err';}
+  });
+  s.querySelector('[data-cta]').addEventListener('click',function(){track('mail');});
+})();
+</script>
