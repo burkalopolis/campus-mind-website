@@ -42,6 +42,10 @@
 - 2026-11-29: Brand data for Google (`snippets/brand-schema.html`), for the site-wide head.
 - 2026-11-29: Campuses page (`/campuses/`) built as coded sections: Hero (mind map) + 6. Styles v1.31 (mind map, views, comparison table, FAQ, choice cards). Request form posts to a new `campus-request` function (written, not yet deployed).
 
+## v1.56 (2026-12-11) Blog
+- End-of-post box: faculty button "Lead a free class check-in" goes straight to campusmind.io/launch/ (event `blog_faculty_launch`); "Try the demo →" to the Faculty page demo; "Free for faculty, no account needed."
+- Post bar: faculty line "Try the demo →"; campus leaders line "See what support works →".
+
 ## v1.56 (2026-12-11) Campus page: Semester Challenge timeline
 - 00 hero caption: "dimension". 02: faculty never ranked or compared.
 - 04 rollout: Spring 2027 Semester Challenge (free) → letter of intent → Fall 2027 campus pilot.
