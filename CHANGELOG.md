@@ -50,6 +50,7 @@
 - Faculty 06b: checkbox "Tell me when the Semester Challenge opens" (same `pilot` field).
 - syllabus-signup email: invites faculty to lead a free class check-in (needs redeploy).
 - Styles: fd-account, fd-demo, fd-steps, ws-two, ws-camp.
+- Home 01, 03, 04, 05: Lead a free class check-in (/launch/), Watch the demo; campus ask lowered to "See what your campus learns" (/campus/); privacy minimum wording; 02 wheel label "dimensions".
 - Faculty hero and 01: "parts" → "dimensions" (Reva's feedback).
 
 ## 2026-11-27
