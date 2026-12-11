@@ -3,32 +3,28 @@
     <p class="eyebrow">See it in a class</p>
     <h2 id="cm-fd-demo-title">Check in together. See that no one is alone.</h2>
     <div class="measure">
-      <p class="lead">In about 5 minutes of class time, students check in privately on their phones. Once at least 5 have checked in, your screen shows anonymous class totals, so everyone sees they're not alone.</p>
+      <p class="lead">In about 5 minutes of class time, students check in privately on their phones. Once the minimum you choose has checked in, your screen shows anonymous class totals, so everyone sees they're not alone.</p>
     </div>
-    <div class="split-video">
-      <div>
-        <span class="pill">Live now · free during the winter/spring pilot</span>
-        <ol class="checklist">
-          <li><span class="num">1</span><div><h3>Create a class code</h3><p>Pilot faculty make one in My classes. It takes a minute.</p></div></li>
-          <li><span class="num">2</span><div><h3>Students scan and check in</h3><p>One QR code on the projector. 40 quick statements, no names.</p></div></li>
-          <li><span class="num">3</span><div><h3>Talk about what helps</h3><p>Class totals come with prompts and campus resources to start the conversation.</p></div></li>
-        </ol>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://campusmind.io/joinpilot" target="_top">Try it in your class</a>
-        </div>
-        <div class="muted">You see class totals only, never anyone's answers.</div>
+    <figure class="fd-demo">
+      <div class="fd-demo-frame">
+        <iframe src="https://campusmind.io/demo/?embed=1" title="Interactive demo: a sample Campus Mind class check-in" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
       </div>
-      <figure class="video">
-        <video src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/videos/2026/12/1/slide4howitworksv9-p71smrsh.mp4#t=0.1" autoplay muted loop playsinline controls preload="metadata" aria-label="30-second demo of the Campus Mind class check-in: students join with a QR code, and the class sees anonymous totals once 5 have checked in."></video>
-        <figcaption>Sample data · 30 seconds · captions, no sound</figcaption>
-      </figure>
+      <figcaption>Try it: a sample class on a made-up campus. <a class="link" href="https://campusmind.io/demo/" target="_blank" rel="noopener">Open the demo full screen ↗</a></figcaption>
+    </figure>
+    <span class="pill">Live now · free for faculty</span>
+    <ol class="fd-steps">
+      <li><span class="num">1</span><div><h3>Launch your class check-in</h3><p>Name your class, pick a privacy minimum and get a QR code. About a minute, no account.</p></div></li>
+      <li><span class="num">2</span><div><h3>Students scan and check in</h3><p>One QR code on the screen. 40 quick statements, no names.</p></div></li>
+      <li><span class="num">3</span><div><h3>Talk about what helps</h3><p>Class totals come with prompts and campus resources to start the conversation.</p></div></li>
+    </ol>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://campusmind.io/launch/" target="_top">Lead a free class check-in</a>
     </div>
+    <div class="muted">You see class totals only, never anyone's answers. Want to keep them? Save your class with one email and find it in My classes.</div>
   </div>
 </section>
 <script>
 (function(){
-  var v=document.querySelector('#cm-fd-01-demo video');
-  if(v&&window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();}
   /* Grigora builds the page after the browser tries the jump, so retry it once the page has loaded. Works for any #section link to this page. */
   function jump(){var id=decodeURIComponent(location.hash.slice(1));var s=id&&document.getElementById(id);if(s)s.scrollIntoView({block:'start'});}
   window.addEventListener('load',function(){setTimeout(jump,300);});

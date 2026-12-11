@@ -48,8 +48,8 @@ const A = (href: string, text: string) => `<a href="${href}" style="color:#4A6FA
 
 function statementEmail(firstName: string, pilot: boolean) {
   const pilotPara = pilot
-    ? `Thanks for your interest in the pilot. It's live now and free: ${A("https://campusmind.io/joinpilot", "join here")} to get a class code. In a 5-minute class activity, students check in privately, and once 5 have checked in, the class sees anonymous totals with discussion topics.`
-    : `Want to go a step further? Our class check-in pilot is live and free. Lead a 5-minute class activity and see anonymous totals with discussion topics. ${A("https://campusmind.io/joinpilot", "Join anytime")}.`;
+    ? `Thanks for your interest in the Semester Challenge. It opens this spring, and we'll let you know. You can start now: ${A("https://campusmind.io/launch/", "lead a free class check-in")}. It takes about 5 minutes of class time, students check in privately, and your class sees anonymous totals with discussion topics. No account needed; save your class with one email to keep it.`
+    : `When you're ready, try it live: ${A("https://campusmind.io/launch/", "lead a free class check-in")}. It takes about 5 minutes of class time, students check in privately, and your class sees anonymous totals with discussion topics. No account needed, and you can ${A("https://campusmind.io/demo/", "try the demo first")}.`;
   return `<div style="background:#F7F4EE;padding:32px 16px;font-family:Arial,sans-serif;color:#2E3060">
   <div style="max-width:560px;margin:0 auto;background:#fff;border-radius:16px;padding:32px;font-size:16px;line-height:1.6">
   <div style="font-weight:800;font-size:18px;margin-bottom:20px"><span style="color:#4A6FA5">Campus</span> <span style="color:#D4A030">Mind</span></div>
@@ -124,9 +124,9 @@ Deno.serve(async (req) => {
   await sendEmail({
     to: [ADMIN],
     reply_to: email,
-    subject: `New syllabus statement sign-up${pilot ? " (pilot interest)" : ""}: ${firstName ? firstName + ", " : ""}${email}`,
+    subject: `New syllabus statement sign-up${pilot ? " (Semester Challenge interest)" : ""}: ${firstName ? firstName + ", " : ""}${email}`,
     html: layout(`<p style="margin:0 0 16px"><b>${esc(firstName || "Someone")}</b> (${esc(email)}) asked for the syllabus statement on campusmind.org.</p>
-      <p style="margin:0 0 16px">Interested in the pilot: <b>${pilot ? "Yes" : "No"}</b></p>
+      <p style="margin:0 0 16px">Interested in the Semester Challenge: <b>${pilot ? "Yes" : "No"}</b></p>
       <p style="margin:0;color:#5B5E7A;font-size:14px">${sent ? "The statement was emailed automatically." : "The automatic email failed. Please send the statement by reply."}</p>`),
   });
 

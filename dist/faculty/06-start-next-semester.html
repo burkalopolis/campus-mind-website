@@ -601,17 +601,40 @@
 #cm-blog-bar .cm-bar-say{margin:0 !important;text-align:right;font-size:16px;line-height:1.45;color:var(--night)}
 #cm-blog-bar .cm-bar-go{font-weight:800;color:var(--blue-h) !important;text-decoration:none !important;white-space:nowrap}#cm-blog-bar .cm-bar-go:hover{text-decoration:underline !important}
 @media (max-width:700px){#cm-blog-bar .cm-bar-in{flex-direction:column;align-items:flex-start;padding:12px 16px;gap:6px}#cm-blog-bar .cm-bar-say{text-align:left;font-size:15px}}
+.cmw .fd-account{font-size:14px;color:var(--ink);margin-top:4px}
+.cmw .fd-demo{margin:32px 0 28px}
+.cmw .fd-demo-frame{border-radius:16px;overflow:hidden;background:var(--mist);border:1px solid var(--line);box-shadow:0 8px 32px rgba(46,48,96,.12)}
+.cmw .fd-demo-frame iframe{display:block;width:100%;height:900px;border:0}
+.cmw .fd-demo figcaption{margin-top:8px;font-size:13px;color:var(--ink);text-align:right}
+.cmw .fd-steps{list-style:none;padding:0;margin:16px 0 24px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.cmw .fd-steps li{display:flex;gap:12px;align-items:flex-start;text-align:left}
+.cmw .fd-steps .num{flex:0 0 32px;width:32px;height:32px;border-radius:999px;background:var(--blue);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif}
+.cmw .fd-steps h3{font-size:17px;margin:2px 0 4px}
+.cmw .fd-steps p{margin:0;font-size:15px}
+.cmw .fd-steps-center{max-width:860px;margin-left:auto;margin-right:auto}
+.cmw .ws-two,.cmw .ws-camp{width:200px;height:100px}
+.cmw .ws-num{font:800 16px Nunito,sans-serif;fill:var(--night)}
+.cmw .ws-arrow{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.cmw .ws-links path{stroke:var(--line);stroke-width:3}
+.cmw .ws-hub{fill:var(--blue)}
+@media (max-width:760px){.cmw .fd-steps{grid-template-columns:1fr;gap:16px}.cmw .fd-demo-frame iframe{height:820px}}
 </style>
-<section class="cmw bg-white" id="cm-fd-start" aria-labelledby="cm-fd-start-title">
+<section class="cmw bg-white" id="cm-fd-start" aria-labelledby="cm-fd-challenge-title">
   <div class="wrap center flush-bottom">
-    <p class="eyebrow">Winter/spring pilot</p>
-    <h2 id="cm-fd-start-title">Start next semester with a class check-in.</h2>
-    <p class="lead">Free during the winter/spring pilot. About 5 minutes of class time, and you see class totals only.</p>
+    <p class="eyebrow">Semester Challenge · coming this spring</p>
+    <h2 id="cm-fd-challenge-title">Check in twice this semester. <span class="accent">See what changed.</span></h2>
+    <p class="lead">Lead a class check-in early in the term and again later on. Two check-ins show how your class changed, and challenge faculty are first in line for recognition and rewards.</p>
+    <ol class="fd-steps fd-steps-center">
+      <li><span class="num">1</span><div><h3>Lead a check-in</h3><p>Early in the term, about 5 minutes.</p></div></li>
+      <li><span class="num">2</span><div><h3>Save your class</h3><p>One email keeps it in My classes.</p></div></li>
+      <li><span class="num">3</span><div><h3>Lead it again</h3><p>Later in the same semester.</p></div></li>
+    </ol>
     <div class="actions">
-      <a class="btn btn-primary" href="https://campusmind.io/joinpilot" target="_top">Join the pilot</a>
-      <a class="btn btn-secondary" href="https://www.campusmind.org/students/" target="_top">Try the check-in yourself</a>
+      <a class="btn btn-primary" href="https://campusmind.io/launch/" target="_top">Lead a free class check-in</a>
+      <a class="btn btn-secondary" href="https://campusmind.io/signin/" target="_top">Faculty sign in</a>
     </div>
+    <p class="muted">Know a colleague or campus leader who should see this? <a class="link" href="mailto:?subject=A%20free%20class%20check-in%20for%20your%20students&amp;body=Hi%2C%0A%0AI%20found%20Campus%20Mind%2C%20a%20free%205-minute%20class%20check-in.%20Students%20check%20in%20privately%2C%20and%20the%20class%20sees%20anonymous%20totals%20and%20campus%20resources.%20No%20account%20needed%20to%20try%20it%3A%0A%0Ahttps%3A//www.campusmind.org/faculty/" target="_top">Share Campus Mind →</a></p>
     <hr class="rule">
-    <p class="muted"><strong>Prefer to start small?</strong> Get the free syllabus statement to introduce the check-in to your students.</p>
+    <p class="muted"><strong>Prefer to start with your syllabus?</strong> Get the free syllabus statement. It introduces the check-in to your students, and when you're ready, your class can check in together.</p>
   </div>
 </section>

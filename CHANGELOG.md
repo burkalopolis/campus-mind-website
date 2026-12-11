@@ -42,6 +42,15 @@
 - 2026-11-29: Brand data for Google (`snippets/brand-schema.html`), for the site-wide head.
 - 2026-11-29: Campuses page (`/campuses/`) built as coded sections: Hero (mind map) + 6. Styles v1.31 (mind map, views, comparison table, FAQ, choice cards). Request form posts to a new `campus-request` function (written, not yet deployed).
 
+## v1.55 (2026-12-11) Free class check-in + Semester Challenge: Faculty page
+- Faculty hero: "Lead a free class check-in" (campusmind.io/launch/), Faculty sign in and Request to join links; pilot line removed.
+- Faculty 02: interactive demo (campusmind.io/demo/?embed=1) replaces the video; steps match the app.
+- Faculty 05b: path is class check-in → Semester Challenge (coming this spring) → campus; syllabus statement and handout as links.
+- Faculty 06: Semester Challenge card with share link; syllabus nudge leads into the form. Fixed duplicate heading id.
+- Faculty 06b: checkbox "Tell me when the Semester Challenge opens" (same `pilot` field).
+- syllabus-signup email: invites faculty to lead a free class check-in (needs redeploy).
+- Styles: fd-account, fd-demo, fd-steps, ws-two, ws-camp.
+
 ## 2026-11-27
 
 - Section system started. Home page rebuilt as coded sections: Hero, Sections 1 to 6. The syllabus form stays a native Grigora form.
