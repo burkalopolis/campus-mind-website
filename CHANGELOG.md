@@ -1,5 +1,12 @@
 # Changelog
 
+- 2026-12-11: Blog end-of-post box: faculty button "Lead a free class check-in" goes straight to campusmind.io/launch/ (event `blog_faculty_launch`); "Try the demo →" to the Faculty page demo; "Free for faculty, no account needed." Post bar: faculty line "Try the demo →", campus leaders line "See what support works →".
+- 2026-12-11: Home 03 and 05: campus button "See what support works"; start-card buttons centered and wrap cleanly on tablet, "check-in" no longer breaks at the hyphen (v1.56).
+- 2026-12-11: Home 01, 04, 05: "Lead a free class check-in" (campusmind.io/launch/), "Watch the demo"; campus card lowered to /campus/; privacy minimum wording; Home 02 wheel label "dimensions".
+- 2026-12-11: Faculty hero and 01: "parts" → "dimensions" (Reva's feedback).
+- 2026-12-11: Faculty page for the free class check-in and Semester Challenge (v1.55): hero button to campusmind.io/launch/ with Faculty sign in and Request to join links; 02 embeds the interactive demo (campusmind.io/demo/?embed=1) in place of the video; 05b path check-in → Semester Challenge → campus; 06 Semester Challenge card; 06b checkbox "Tell me when the Semester Challenge opens". Styles fd-account, fd-demo, fd-steps, ws-two, ws-camp.
+- 2026-12-11: syllabus-signup email invites faculty to lead a free class check-in (not yet redeployed).
+- 2026-12-11: Campus changes (v1.56) built and then reverted; Campus is on hold until the campus demo is embedded.
 - 2026-12-08: Blog post bar (`blog/post-bar.html`, v1.54): theme label on the left, a line and link on the right, picked by each post's theme (list in `docs/blog-bar-themes.md`).
 - 2026-12-08: Blog CTA: both cards keep button and link on one row, aligned at the bottom; faculty button now "Try it in your class" (v1.53).
 - 2026-12-08: Blog CTA student card: check-in button goes to /students/#check-in; new "Explore resources" link to /students/#explore-resources.
@@ -41,25 +48,6 @@
 - 2026-11-30: Blog post call to action now points to Faculty Development (pilot, demo) and the Students page (check-in), with click tracking.
 - 2026-11-29: Brand data for Google (`snippets/brand-schema.html`), for the site-wide head.
 - 2026-11-29: Campuses page (`/campuses/`) built as coded sections: Hero (mind map) + 6. Styles v1.31 (mind map, views, comparison table, FAQ, choice cards). Request form posts to a new `campus-request` function (written, not yet deployed).
-
-## v1.56 (2026-12-11) Blog
-- End-of-post box: faculty button "Lead a free class check-in" goes straight to campusmind.io/launch/ (event `blog_faculty_launch`); "Try the demo →" to the Faculty page demo; "Free for faculty, no account needed."
-- Post bar: faculty line "Try the demo →"; campus leaders line "See what support works →".
-
-## v1.56 (2026-12-11) Home 05
-- Campus card button: "See what support works" (Home 05 and 03).
-- Start-card buttons: centered, wrap cleanly on tablet; "check-in" no longer breaks at the hyphen.
-
-## v1.55 (2026-12-11) Free class check-in + Semester Challenge: Faculty page
-- Faculty hero: "Lead a free class check-in" (campusmind.io/launch/), Faculty sign in and Request to join links; pilot line removed.
-- Faculty 02: interactive demo (campusmind.io/demo/?embed=1) replaces the video; steps match the app.
-- Faculty 05b: path is class check-in → Semester Challenge (coming this spring) → campus; syllabus statement and handout as links.
-- Faculty 06: Semester Challenge card with share link; syllabus nudge leads into the form. Fixed duplicate heading id.
-- Faculty 06b: checkbox "Tell me when the Semester Challenge opens" (same `pilot` field).
-- syllabus-signup email: invites faculty to lead a free class check-in (needs redeploy).
-- Styles: fd-account, fd-demo, fd-steps, ws-two, ws-camp.
-- Home 01, 03, 04, 05: Lead a free class check-in (/launch/), Watch the demo; campus ask lowered to "See what your campus learns" (/campus/); privacy minimum wording; 02 wheel label "dimensions".
-- Faculty hero and 01: "parts" → "dimensions" (Reva's feedback).
 
 ## 2026-11-27
 
