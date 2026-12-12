@@ -640,63 +640,55 @@
 .cmw .cx-mail-subj span:first-child{color:var(--ink);font-weight:600;margin-right:6px}
 .cmw .cx-mail-body{margin:0;padding:16px;white-space:pre-wrap;font-family:"Nunito Sans",Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--night)}
 @media (max-width:760px){.cmw .cx-demo-frame iframe{height:1000px}.cmw .compare td.cm{border-left:4px solid var(--gold);border-right:0;border-bottom:0}.cmw .compare tbody tr:last-child td.cm{border-bottom:0;border-radius:0}.cmw .cx-invite{padding:20px}}
+
+.cmw .ab-video{margin:32px 0 0}
+.cmw .ab-video-frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--night);box-shadow:0 8px 32px rgba(46,48,96,.18)}
+.cmw .ab-video-frame iframe,.cmw .ab-video-frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cmw .ab-video-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;background:linear-gradient(135deg,#2E3060,#4A6FA5)}
+.cmw .ab-play{width:72px;height:72px;border-radius:999px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+.cmw .ab-play svg{width:32px;height:32px;fill:#fff;margin-left:4px}
+.cmw .ab-ph-title{font:800 22px Nunito,"Nunito Sans",Arial,sans-serif}
+.cmw .ab-ph-note{font-size:14px;opacity:.8}
+.cmw .ab-video figcaption{margin-top:8px;font-size:13px;color:var(--ink);text-align:right}
+.cmw .ab-lanes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+.cmw .ab-lane{border-radius:16px;padding:24px 28px;background:#fff;border:1px solid var(--line)}
+.cmw .ab-lane h3{margin:0 0 12px;font-size:20px;font-weight:800}
+.cmw .ab-lane ol{list-style:none !important;margin:0 !important;padding:0 !important;counter-reset:ab}
+.cmw .ab-lane li{counter-increment:ab;position:relative;margin:0 0 12px !important;padding-left:40px;line-height:1.5}
+.cmw .ab-lane li::before{content:counter(ab);position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 14px Nunito,sans-serif;background:var(--mist);color:var(--ink)}
+.cmw .ab-lane-today{color:var(--ink)}
+.cmw .ab-lane-cm{background:#E6EDF7;border:3px solid var(--blue)}
+.cmw .ab-lane-cm h3{color:var(--blue)}
+.cmw .ab-lane-cm li::before{background:var(--blue);color:#fff}
+.cmw .ab-attr{display:block;margin-top:8px;font-size:14px;font-weight:700;color:var(--blue);font-style:normal}
+@media (max-width:760px){.cmw .ab-lanes{grid-template-columns:1fr}.cmw .ab-lane{padding:20px}}
 </style>
-<section class="cmw bg-white" id="cm-about-04-team" aria-labelledby="cm-about-team-title">
+<section class="cmw bg-cream" id="cm-about-01-pattern" aria-labelledby="cm-about-pattern-title">
   <div class="wrap">
-    <p class="eyebrow">Who we are</p>
-    <h2 id="cm-about-team-title">A founder who lived it, with campus leaders and advisors beside him.</h2>
-    <div class="founder">
-      <img class="avatar lg" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/picture1-o1ch2p.avif" alt="Stephen Burke" loading="lazy">
-      <div>
-        <div class="person-name">Stephen Burke</div>
-        <div class="person-role">Founder and CEO</div>
-        <p>Stephen started his first business young and has worked on people problems ever since, as a systems engineer, a yoga teacher and a shared-housing manager in Sacramento. Campus Mind is where those threads meet.</p>
-        <div class="quote">"I started Campus Mind because of my own move from home to college. Asking for help didn't feel familiar, so I waited until things reached a breaking point before looking for answers. If I'd had a way to see myself as a whole person, check in privately on what felt heavy and find support that fit, I would have acted long before then."</div>
+    <p class="eyebrow">Why we exist</p>
+    <h2 id="cm-about-pattern-title">Help is already on campus. <span class="accent">It usually arrives too late.</span></h2>
+    <div class="measure">
+      <p>Students struggle quietly. Parents and faculty notice late and respond in a rush. Campus support works hard, but in silos, so it often meets students at the crisis instead of before it.</p>
+    </div>
+    <div class="ab-lanes">
+      <div class="ab-lane ab-lane-today">
+        <h3>The usual path</h3>
+        <ol>
+          <li>A student struggles quietly</li>
+          <li>Faculty or family notice late</li>
+          <li>A rushed response, office by office</li>
+          <li>Support meets the student at the crisis</li>
+        </ol>
+      </div>
+      <div class="ab-lane ab-lane-cm">
+        <h3><span class="cx-star" aria-hidden="true">★</span> With Campus Mind</h3>
+        <ol>
+          <li>Week one: a 5-minute class check-in</li>
+          <li>Each student gets private suggestions to try</li>
+          <li>The class sees it's normal to ask early</li>
+          <li>The campus sees which support is helping</li>
+        </ol>
       </div>
     </div>
-    <div class="group-head">
-      <h3>Campus Advisory Panel · founding members</h3>
-      <span class="muted">Faculty, staff and administrators who shape Campus Mind as it's built. <a class="link" href="/faculty/#cm-fd-06-cap" target="_top">Apply to join →</a></span>
-    </div>
-    <ul class="cards people two">
-      <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/11/29/rwittenberg-9hrfv1.avif" alt="Reva Wittenberg" loading="lazy">
-        <div>
-          <div class="person-name">Reva Wittenberg</div>
-          <div class="person-role">Founding member</div>
-          <p>Former associate director for campus wellness at Sacramento State, where she led Wellness in the Classroom, a program that helped faculty support students' wellbeing.</p>
-        </div>
-      </li>
-      <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/lortega-wyb7ui.avif" alt="Lorenzo Ortega" loading="lazy">
-        <div>
-          <div class="person-name">Lorenzo Ortega</div>
-          <div class="person-role">Founding member · Compliance advisor</div>
-          <p>Brings a healthcare-faculty background and keeps student privacy at the center of what we build.</p>
-        </div>
-      </li>
-    </ul>
-    <div class="group-head">
-      <h3>Advisors</h3>
-    </div>
-    <ul class="cards people two">
-      <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/mcorito-koniws.avif" alt="Mario Gorito" loading="lazy" style="filter:brightness(1.08)">
-        <div>
-          <div class="person-name">Mario Gorito</div>
-          <div class="person-role">Marketing advisor, The Mighty Quill</div>
-          <p>Leads our writing on advising, retention and student support.</p>
-        </div>
-      </li>
-      <li class="card">
-        <img class="avatar" src="https://prod.grigora-cdn.com/projects/937b6570-2ff5-40bb-9eab-cf1750675050/images/2026/10/29/obib-12jxlu.avif" alt="Obi Baratt" loading="lazy">
-        <div>
-          <div class="person-name">Obi Baratt</div>
-          <div class="person-role">Technology advisor</div>
-          <p>Guides our product and technical decisions.</p>
-        </div>
-      </li>
-    </ul>
-    <div class="muted" style="margin-top:24px">Lorenzo, Mario and Obi have each worked with Campus Mind for more than a year.</div>
   </div>
 </section>

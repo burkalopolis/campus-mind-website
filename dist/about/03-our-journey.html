@@ -640,34 +640,61 @@
 .cmw .cx-mail-subj span:first-child{color:var(--ink);font-weight:600;margin-right:6px}
 .cmw .cx-mail-body{margin:0;padding:16px;white-space:pre-wrap;font-family:"Nunito Sans",Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--night)}
 @media (max-width:760px){.cmw .cx-demo-frame iframe{height:1000px}.cmw .compare td.cm{border-left:4px solid var(--gold);border-right:0;border-bottom:0}.cmw .compare tbody tr:last-child td.cm{border-bottom:0;border-radius:0}.cmw .cx-invite{padding:20px}}
+
+.cmw .ab-video{margin:32px 0 0}
+.cmw .ab-video-frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--night);box-shadow:0 8px 32px rgba(46,48,96,.18)}
+.cmw .ab-video-frame iframe,.cmw .ab-video-frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cmw .ab-video-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;background:linear-gradient(135deg,#2E3060,#4A6FA5)}
+.cmw .ab-play{width:72px;height:72px;border-radius:999px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+.cmw .ab-play svg{width:32px;height:32px;fill:#fff;margin-left:4px}
+.cmw .ab-ph-title{font:800 22px Nunito,"Nunito Sans",Arial,sans-serif}
+.cmw .ab-ph-note{font-size:14px;opacity:.8}
+.cmw .ab-video figcaption{margin-top:8px;font-size:13px;color:var(--ink);text-align:right}
+.cmw .ab-lanes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+.cmw .ab-lane{border-radius:16px;padding:24px 28px;background:#fff;border:1px solid var(--line)}
+.cmw .ab-lane h3{margin:0 0 12px;font-size:20px;font-weight:800}
+.cmw .ab-lane ol{list-style:none !important;margin:0 !important;padding:0 !important;counter-reset:ab}
+.cmw .ab-lane li{counter-increment:ab;position:relative;margin:0 0 12px !important;padding-left:40px;line-height:1.5}
+.cmw .ab-lane li::before{content:counter(ab);position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 14px Nunito,sans-serif;background:var(--mist);color:var(--ink)}
+.cmw .ab-lane-today{color:var(--ink)}
+.cmw .ab-lane-cm{background:#E6EDF7;border:3px solid var(--blue)}
+.cmw .ab-lane-cm h3{color:var(--blue)}
+.cmw .ab-lane-cm li::before{background:var(--blue);color:#fff}
+.cmw .ab-attr{display:block;margin-top:8px;font-size:14px;font-weight:700;color:var(--blue);font-style:normal}
+@media (max-width:760px){.cmw .ab-lanes{grid-template-columns:1fr}.cmw .ab-lane{padding:20px}}
 </style>
-<section class="cmw bg-cream" id="cm-about-03-journey" aria-labelledby="cm-about-journey-title">
+<section class="cmw bg-mist" id="cm-about-03-journey" aria-labelledby="cm-about-journey-title">
   <div class="wrap">
-    <p class="eyebrow">Our journey</p>
-    <h2 id="cm-about-journey-title">We started by listening. Now we're in classrooms.</h2>
+    <p class="eyebrow">How we built it</p>
+    <h2 id="cm-about-journey-title">We started by listening. <span class="accent">We keep listening.</span></h2>
     <div class="measure">
-      <p>Faculty were already checking in on students, often on their own time. What was missing was anything that lasted. Campus Mind is built to turn what faculty already do into something their campus can keep.</p>
+      <p>Campus Mind is built with faculty, program administrators and campus leaders, and their feedback shapes each release. One thing they taught us: faculty are already there in week one, with every student, and can help widely with very little effort.</p>
     </div>
     <ol class="timeline">
       <li>
-        <span class="when">2026</span>
-        <h3>NSF I-Corps, UC Davis Regional Hub</h3>
-        <p>Through the National Science Foundation's I-Corps program, we interviewed faculty and administrators across Northern California about what they already do for student wellbeing, and what gets in the way.</p>
+        <span class="when">Summer 2026</span>
+        <h3>Listening: NSF I-Corps, UC Davis Regional Hub</h3>
+        <p>We interviewed faculty, staff and administrators about what they already do for student wellbeing, and what gets in the way.</p>
       </li>
       <li>
         <span class="when">Fall 2026</span>
         <h3>USI CDFI Bootcamp &amp; Pitch Challenge, Sacramento</h3>
-        <p>Completed the program in November, sharpening how Campus Mind grows and sustains itself.</p>
+        <p>Completed in November, sharpening how Campus Mind grows and sustains itself.</p>
       </li>
       <li class="now">
-        <span class="when">Now · Winter/spring 2027</span>
-        <h3>The class check-in is live</h3>
-        <p>Faculty in our free pilot run a quick and private class check-in, and students check in on their own any time. <a class="link" href="https://campusmind.io/joinpilot" target="_top">Join the pilot →</a></p>
+        <span class="when">Now · December 2026</span>
+        <h3>Free for faculty, and a campus dashboard</h3>
+        <p>Any instructor can lead a free class check-in, and campus leaders can try the campus dashboard. Our Campus Advisory Panel reviews each step.</p>
+      </li>
+      <li>
+        <span class="when">January 2027</span>
+        <h3>The Semester Challenge opens</h3>
+        <p>Faculty lead a class check-in twice in one semester and see how their class changed.</p>
       </li>
       <li class="next">
-        <span class="when">Next · 2027–28</span>
-        <h3>A full campus pilot</h3>
-        <p>A ready-to-use program for faculty courses, and our first campus-wide pilot.</p>
+        <span class="when">Fall 2027</span>
+        <h3>Our first campus pilots</h3>
+        <p>A check-in built around each campus's own support, with the campus view.</p>
       </li>
     </ol>
   </div>

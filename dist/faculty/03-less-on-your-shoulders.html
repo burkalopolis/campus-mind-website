@@ -640,6 +640,28 @@
 .cmw .cx-mail-subj span:first-child{color:var(--ink);font-weight:600;margin-right:6px}
 .cmw .cx-mail-body{margin:0;padding:16px;white-space:pre-wrap;font-family:"Nunito Sans",Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--night)}
 @media (max-width:760px){.cmw .cx-demo-frame iframe{height:1000px}.cmw .compare td.cm{border-left:4px solid var(--gold);border-right:0;border-bottom:0}.cmw .compare tbody tr:last-child td.cm{border-bottom:0;border-radius:0}.cmw .cx-invite{padding:20px}}
+
+.cmw .ab-video{margin:32px 0 0}
+.cmw .ab-video-frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--night);box-shadow:0 8px 32px rgba(46,48,96,.18)}
+.cmw .ab-video-frame iframe,.cmw .ab-video-frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cmw .ab-video-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;background:linear-gradient(135deg,#2E3060,#4A6FA5)}
+.cmw .ab-play{width:72px;height:72px;border-radius:999px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+.cmw .ab-play svg{width:32px;height:32px;fill:#fff;margin-left:4px}
+.cmw .ab-ph-title{font:800 22px Nunito,"Nunito Sans",Arial,sans-serif}
+.cmw .ab-ph-note{font-size:14px;opacity:.8}
+.cmw .ab-video figcaption{margin-top:8px;font-size:13px;color:var(--ink);text-align:right}
+.cmw .ab-lanes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+.cmw .ab-lane{border-radius:16px;padding:24px 28px;background:#fff;border:1px solid var(--line)}
+.cmw .ab-lane h3{margin:0 0 12px;font-size:20px;font-weight:800}
+.cmw .ab-lane ol{list-style:none !important;margin:0 !important;padding:0 !important;counter-reset:ab}
+.cmw .ab-lane li{counter-increment:ab;position:relative;margin:0 0 12px !important;padding-left:40px;line-height:1.5}
+.cmw .ab-lane li::before{content:counter(ab);position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 14px Nunito,sans-serif;background:var(--mist);color:var(--ink)}
+.cmw .ab-lane-today{color:var(--ink)}
+.cmw .ab-lane-cm{background:#E6EDF7;border:3px solid var(--blue)}
+.cmw .ab-lane-cm h3{color:var(--blue)}
+.cmw .ab-lane-cm li::before{background:var(--blue);color:#fff}
+.cmw .ab-attr{display:block;margin-top:8px;font-size:14px;font-weight:700;color:var(--blue);font-style:normal}
+@media (max-width:760px){.cmw .ab-lanes{grid-template-columns:1fr}.cmw .ab-lane{padding:20px}}
 </style>
 <section class="cmw bg-mist" id="cm-fd-matters" aria-labelledby="cm-fd-matters-title">
   <div class="wrap">

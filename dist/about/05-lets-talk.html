@@ -640,16 +640,37 @@
 .cmw .cx-mail-subj span:first-child{color:var(--ink);font-weight:600;margin-right:6px}
 .cmw .cx-mail-body{margin:0;padding:16px;white-space:pre-wrap;font-family:"Nunito Sans",Arial,sans-serif;font-size:15px;line-height:1.6;color:var(--night)}
 @media (max-width:760px){.cmw .cx-demo-frame iframe{height:1000px}.cmw .compare td.cm{border-left:4px solid var(--gold);border-right:0;border-bottom:0}.cmw .compare tbody tr:last-child td.cm{border-bottom:0;border-radius:0}.cmw .cx-invite{padding:20px}}
+
+.cmw .ab-video{margin:32px 0 0}
+.cmw .ab-video-frame{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:var(--night);box-shadow:0 8px 32px rgba(46,48,96,.18)}
+.cmw .ab-video-frame iframe,.cmw .ab-video-frame video{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cmw .ab-video-ph{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;background:linear-gradient(135deg,#2E3060,#4A6FA5)}
+.cmw .ab-play{width:72px;height:72px;border-radius:999px;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+.cmw .ab-play svg{width:32px;height:32px;fill:#fff;margin-left:4px}
+.cmw .ab-ph-title{font:800 22px Nunito,"Nunito Sans",Arial,sans-serif}
+.cmw .ab-ph-note{font-size:14px;opacity:.8}
+.cmw .ab-video figcaption{margin-top:8px;font-size:13px;color:var(--ink);text-align:right}
+.cmw .ab-lanes{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:32px}
+.cmw .ab-lane{border-radius:16px;padding:24px 28px;background:#fff;border:1px solid var(--line)}
+.cmw .ab-lane h3{margin:0 0 12px;font-size:20px;font-weight:800}
+.cmw .ab-lane ol{list-style:none !important;margin:0 !important;padding:0 !important;counter-reset:ab}
+.cmw .ab-lane li{counter-increment:ab;position:relative;margin:0 0 12px !important;padding-left:40px;line-height:1.5}
+.cmw .ab-lane li::before{content:counter(ab);position:absolute;left:0;top:-2px;width:28px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:800 14px Nunito,sans-serif;background:var(--mist);color:var(--ink)}
+.cmw .ab-lane-today{color:var(--ink)}
+.cmw .ab-lane-cm{background:#E6EDF7;border:3px solid var(--blue)}
+.cmw .ab-lane-cm h3{color:var(--blue)}
+.cmw .ab-lane-cm li::before{background:var(--blue);color:#fff}
+.cmw .ab-attr{display:block;margin-top:8px;font-size:14px;font-weight:700;color:var(--blue);font-style:normal}
+@media (max-width:760px){.cmw .ab-lanes{grid-template-columns:1fr}.cmw .ab-lane{padding:20px}}
 </style>
-<section class="cmw bg-cream" id="cm-about-05-contact" aria-labelledby="cm-about-contact-title">
+<section class="cmw bg-cream" id="cm-about-05-talk" aria-labelledby="cm-about-talk-title">
   <div class="wrap">
-    <h2 id="cm-about-contact-title">Let's talk.</h2>
-    <p class="lead">Teaching this winter or spring? Try the class check-in free during the pilot.</p>
-    <div class="actions">
-      <a class="btn btn-primary" href="https://campusmind.io/joinpilot" target="_top">Join the pilot</a>
-      <a class="btn btn-secondary" href="/faculty/#get-started" target="_top">Get the free syllabus statement</a>
-    </div>
-    <div class="muted">Already doing something for students? <a class="link" href="mailto:Info@campusmind.io?subject=What%20I'm%20already%20doing" target="_top">Share what you're doing →</a></div>
-    <div class="muted" style="margin-top:8px">Campus or partner? <a class="link" href="mailto:Info@campusmind.io?subject=Pilot%20conversation" target="_top">Talk with us about a campus pilot →</a></div>
+    <h2 id="cm-about-talk-title" class="hx-mid">Where would you like to start?</h2>
+    <ul class="hx-start">
+      <li><h3>I teach</h3><div>Lead a 5-minute check-in with your class. Free for faculty, no account needed.</div><a class="btn btn-primary hx-btn" href="https://campusmind.io/launch/" target="_top">Lead a free class check&#8209;in</a></li>
+      <li><h3>I lead a campus</h3><div>See where students turn for help, and what's helping on your campus.</div><a class="btn btn-secondary hx-btn" href="/campus/#cm-campus-helps" target="_top">Try the campus dashboard</a></li>
+      <li><h3>Help shape it</h3><div>Join the Campus Advisory Panel, or reach us for press and partnerships.</div><a class="btn btn-secondary hx-btn" href="/campus/#join-CAP" target="_top">Join the panel</a></li>
+    </ul>
+    <p class="muted center" style="margin-top:24px">Press or partnerships? <a class="link" href="/media/" target="_top">Visit our media page →</a></p>
   </div>
 </section>
